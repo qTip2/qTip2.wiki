@@ -1,5 +1,5 @@
 The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
-This is especially useful in conjunction with the [Modal plugin](./modal.md) to create modal dialogues with minimal effort, such as login forms.
+This is especially useful in conjunction with the [Modal plugin](./modal) to create modal dialogues with minimal effort, such as login forms.
 
 ***
 <a name="basics"></a>
@@ -22,8 +22,8 @@ $('.selector').qtip({
 What you see above is the very basic setup for an AJAX call using qTip. The AJAX object itself is simply an embedded version of the same object used
 in the original [jQuery.ajax](http://api.jquery.com/jQuery.ajax) call.
 
-qTip<sup>2</sup> will automatically take the response from the request and set the [content.text](../content.md#text) for you if you don't override the default success handler.
-However, if you intend on using your own [success callback](http://api.jquery.com/jQuery.ajax), you'll need to set it yourself using the [set](../api.md#set) method i.e.
+qTip<sup>2</sup> will automatically take the response from the request and set the [content.text](../content#text) for you if you don't override the default success handler.
+However, if you intend on using your own [success callback](http://api.jquery.com/jQuery.ajax), you'll need to set it yourself using the [set](../api#set) method i.e.
 
 ```js
 $('.selector').qtip({
@@ -44,7 +44,7 @@ $('.selector').qtip({
 });
 ```
 **Note:** Access to the API inside $.ajax callbacks is achieved via the 'this' variable e.g. this.set(), as opposed to it being passed as an argument like in the API
-[events](../events.md).
+[events](../events).
 
 **Note:** If you wish to simply filter the returned content before it gets set as the content, use the [dataFilter](http://api.jquery.com/jQuery.ajax/) callback.
 
@@ -118,7 +118,7 @@ $('.selector').qtip({
 </div>
 
 As you can see, processing the data is very simple. We take the parsed JSON string returned from the server, use its attributes to create the
-new [content](../content.md#text) of the tooltip, and call the API's [set](../api.md#set) method to replace the tooltip contents with it. Easy peasy!
+new [content](../content#text) of the tooltip, and call the API's [set](../api#set) method to replace the tooltip contents with it. Easy peasy!
 
 **Note:** Unfortunately, the [dataFilter](http://api.jquery.com/jQuery.ajax) callback cannot be used to filter the JSON **object** like in the [HTML](#html) example above, only the unparsed JSON **string**.
 
@@ -161,7 +161,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [content.text](../content.md#text)
+* [content.text](../content#text)
 
 ### Notes
 * Before the AJAX content loads, regular content.text/attr options are used for the tooltip content.
@@ -222,7 +222,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [content.text](../content.md#text)
+* [content.text](../content#text)
 
 ### Notes
 * Even though the content.text will not be used, it must be set to something valid i.e. non-blank, so that the qTip will be considered valid and rendered.

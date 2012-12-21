@@ -65,7 +65,7 @@ $('.selector').qtip({
 * [hide.event](#event)
 
 ### Notes
-* Setting a different hide target **does not** effect the positioning, which is controlled via the [position.target](./position.md/#target) option.
+* Setting a different hide target **does not** effect the positioning, which is controlled via the [position.target](./position/#target) option.
 
 
 ***
@@ -165,11 +165,11 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [inactiveEvents](./global.md#inactiveEvents)
+* [inactiveEvents](./global#inactiveEvents)
 * [hide.event](#event)
 
 ### Notes
-* Inactivity is judged by the absense of any of the defined [inactive events](./global.md#inactiveEvents), which are a global property.
+* Inactivity is judged by the absense of any of the defined [inactive events](./global#inactiveEvents), which are a global property.
 * In 1.0 the inactive event was applied via the [hide.event](#event) option and used the [hide.delay](#delay) to define the duration of inactivity needed.
 
 
@@ -268,11 +268,11 @@ $('.selector').qtip({
 
 ### See also
 * [hide.event](#event)
-* [show.target](./show.md#target)
-* [position.target](./position.md#target)
+* [show.target](./show#target)
+* [position.target](./position#target)
 
 ### Notes
-* The event itself is classed as a hide option, but the initial position of the mouse on the [show.target](./show.md#target) is what determines the coordinates used
+* The event itself is classed as a hide option, but the initial position of the mouse on the [show.target](./show#target) is what determines the coordinates used
 to calculate the distance.
 
 
@@ -303,7 +303,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [show.effect](./show.md#effect)
+* [show.effect](./show#effect)
 
 ### Notes
 * By default a fadeOut animation takes place with a duration of 90ms.

@@ -1,6 +1,6 @@
 # qTip<sup>2</sup> - Options - Style
 
-The style object allows you to assign custom classes to the main qTip element, as well as [Themeroller](http://jqueryui.com/themeroller/) and tip options when using the [tips plugin](./tips.md)
+The style object allows you to assign custom classes to the main qTip element, as well as [Themeroller](http://jqueryui.com/themeroller/) and tip options when using the [tips plugin](./tips)
 
 <a name="classes"></a>
 ## style.classes
@@ -111,4 +111,4 @@ This propery allows you to override all applied CSS height styles for the toolti
 ## style.tip
 
 ### Overview
-Defines the tooltip's [tip](./tips.md) properties. See the [plugin documentation](./tips.md) for more information.
+Defines the tooltip's [tip](./tips) properties. See the [plugin documentation](./tips) for more information.

@@ -1,7 +1,7 @@
 # qTip<sup>2</sup> - Plugins - Tips
 
 The speech bubble tips plugin allows you to add nifty callout pointers to your tooltips. A wide range of options are available to style the tips, including height and width,
-colour and orientation/position on the tooltip. They even adjust with your tooltip when [viewport adjustment](../position.md#viewport) is enabled!
+colour and orientation/position on the tooltip. They even adjust with your tooltip when [viewport adjustment](../position#viewport) is enabled!
 
 ***
 <a name="elements"></a>
@@ -62,13 +62,13 @@ to it visually, such as rgb(0,0,1) or #000001.
 ## style.tip.corner
 
 ### Values
-true, [&quot;Corner&quot;](../position.md#basics), false *(Default: true)*
+true, [&quot;Corner&quot;](../position#basics), false *(Default: true)*
 
 ### Overview
-Defines where in relation to the **tooltip** the speech bubble tip is applied. Check-out the [positioning docs](../position.md#basics) for a full set of corner strings.
+Defines where in relation to the **tooltip** the speech bubble tip is applied. Check-out the [positioning docs](../position#basics) for a full set of corner strings.
 
 ### Examples
-Let's create a regular qTip with a tip whose corner is inherited from the [position.my](../position.md#my) option:
+Let's create a regular qTip with a tip whose corner is inherited from the [position.my](../position#my) option:
 
 ```js
 $('.selector').qtip({
@@ -83,7 +83,7 @@ $('.selector').qtip({
 });
 ```
 
-We can also manually specify a different corner like so (if [viewport adjustment](../position.md#viewport) is enabled, the tip position *will not* be adjusted):
+We can also manually specify a different corner like so (if [viewport adjustment](../position#viewport) is enabled, the tip position *will not* be adjusted):
 
 ```js
 $('.selector').qtip({
@@ -99,11 +99,11 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [position.viewport](../position.md#viewport)
-* [position.my](../position.md#my)
+* [position.viewport](../position#viewport)
+* [position.my](../position#my)
 
 ### Notes
-* When set to true, the tip position will be inherited from the [position.my](../position.md#my) property and adjusted automatically if [viewport adjustment](../position.md#viewport) is enabled.
+* When set to true, the tip position will be inherited from the [position.my](../position#my) property and adjusted automatically if [viewport adjustment](../position#viewport) is enabled.
 * The positioning values of 'center' and 'center center' are not valid positioning values in this plugin.
 
 
@@ -112,14 +112,14 @@ $('.selector').qtip({
 ## style.tip.mimic
 
 ### Values
-[&quot;Corner&quot;](../position.md#basics), false *(Default: false)*
+[&quot;Corner&quot;](../position#basics), false *(Default: false)*
 
 ### Overview
-Used in conjunction with [style.tip.corner](#corner), this option overrides what corner type is rendered. Specifying a [corner string](../position.md#basics) here will
+Used in conjunction with [style.tip.corner](#corner), this option overrides what corner type is rendered. Specifying a [corner string](../position#basics) here will
 cause the tip to render as this corner type, regardless of its position in relation to the tooltip.
 
 You can also specify a single corner property e.g. &quot;left&quot; or &quot;center&quot;, which will cause the tip to inherit it's other properties from the corner string. This is
-primarily useful when using mimic with the [position.viewport](../position.md#viewport) functionality.
+primarily useful when using mimic with the [position.viewport](../position#viewport) functionality.
 
 ### Examples
 Let's create a qTip with a similar tip style to <a href="http://plugins.learningjquery.com/cluetip/demo/" target="_blank">ClueTip</a>, whose tip arrow is equilateral and placed toward the top of the tooltip.

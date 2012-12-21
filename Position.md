@@ -17,7 +17,7 @@ $('.selector').qtip({
 });
 ```
 
-Notice how reading down the object you begin to see a logical plain English pattern emerge. Much easier than using x and y coordinates! Here's a diagram of all valid corner values for use with [position.my](#my) and  [position.at](#at) options as well as the tips plugin [corner](./tips.md#corner) and [mimic](./tips.md#styletipmimic) options.
+Notice how reading down the object you begin to see a logical plain English pattern emerge. Much easier than using x and y coordinates! Here's a diagram of all valid corner values for use with [position.my](#my) and  [position.at](#at) options as well as the tips plugin [corner](./tips#corner) and [mimic](./tips#styletipmimic) options.
 
 ![Corner string types](http://media2.juggledesign.com/qtip2/images/corners.jpg)
 
@@ -34,7 +34,7 @@ jQuery([ ]), [x, y], "mouse", "event", false *(Default: false)*
 ### Overview
 HTML element the tooltip will be positioned in relation to. Can also be set to 'mouse' or the 'event' (position at target that triggered the tooltip), or an array containing an absolute x/y position on the page.
 
-If you also have [position.adjust.mouse](#adjustmouse) set to true, the qTip will follow the mouse until a [hide event](./hide.md#hideevent) is triggered on the [hide.target](./hide.md#hidetarget)
+If you also have [position.adjust.mouse](#adjustmouse) set to true, the qTip will follow the mouse until a [hide event](./hide#hideevent) is triggered on the [hide.target](./hide#hidetarget)
 
 ### Examples
 Let's position our tooltip in relation to the last LI element of the first UL element in our document:
@@ -202,7 +202,7 @@ $('.selector').qtip({
 ## position.viewport
 
 ### Overview
-Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./viewport.md) for more information.
+Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./viewport) for more information.
 
 
 ***
@@ -337,7 +337,7 @@ $('.selector').qtip({
 true, false *(Default: true)*
 
 ### Overview
-When the [position.target](#target) is set to **mouse**, this option determines whether the tooltip  follows the mouse when hovering over the [show.target](./show.md#showtarget).
+When the [position.target](#target) is set to **mouse**, this option determines whether the tooltip  follows the mouse when hovering over the [show.target](./show#showtarget).
 
 ### Examples
 Let's make a tooltip which follows our mouse when visible
@@ -431,4 +431,4 @@ $('.selector').qtip({
 ## position.adjust.method
 
 ### Overview
-Determines the type of [viewport positioning](./viewport.md) used. See the [plugin documentation](./viewport.md) for more information.
+Determines the type of [viewport positioning](./viewport) used. See the [plugin documentation](./viewport) for more information.

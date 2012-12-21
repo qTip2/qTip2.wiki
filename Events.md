@@ -123,8 +123,8 @@ $('.selector').qtip({
 Update another element e.g. a cart total, when this tooltip is rendered
 
 ### See also
-* [prerender](./core.md#prerender)
-* [show.ready](./show.md#ready)
+* [prerender](./core#prerender)
+* [show.ready](./show#ready)
 
 ### Notes
 * The rendering process cannot be interrupted using the [event.preventDefault()](#preventDefault) described above.
@@ -137,7 +137,7 @@ Update another element e.g. a cart total, when this tooltip is rendered
 ## events.show
 
 ### Overview
-Fired when the tooltip is shown either by the library itself, or by the user calling the appropriate [toggle](./api.mdmethods/#toggle) or [show](./api.mdmethods/#show) API methods.
+Fired when the tooltip is shown either by the library itself, or by the user calling the appropriate [toggle](./apimethods/#toggle) or [show](./apimethods/#show) API methods.
 
 ### Examples
 Lets hide another element whenever this tooltip is shown
@@ -156,7 +156,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [Show options](./show.md)
+* [Show options](./show)
 
 ### Notes
 * Using [event.preventDefault()](#preventDefault) described above, will prevent the tooltip from showing.
@@ -168,7 +168,7 @@ $('.selector').qtip({
 ## events.hide
 
 ### Overview
-Fired when the tooltip is hidden either by the library itself, or by the user calling the appropriate [toggle](./api.mdmethods/#toggle) or [hide](./api.mdmethods/#hide) API methods.
+Fired when the tooltip is hidden either by the library itself, or by the user calling the appropriate [toggle](./apimethods/#toggle) or [hide](./apimethods/#hide) API methods.
 
 ### Examples
 Lets show another element whenever this tooltip is hidden
@@ -187,7 +187,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [Hide options](./hide.md)
+* [Hide options](./hide)
 
 ### Notes
 * Using [event.preventDefault()](#preventDefault) described above, will prevent the tooltip from hiding.
@@ -200,7 +200,7 @@ $('.selector').qtip({
 ## events.toggle
 
 ### Overview
-Fired when the tooltip is toggled i.e. shown or hidden, by the user calling the appropriate [toggle](./api/methods.md#toggle) or [hide](./api/methods.md#hide) API methods.
+Fired when the tooltip is toggled i.e. shown or hidden, by the user calling the appropriate [toggle](./ap./methods#toggle) or [hide](./ap./methods#hide) API methods.
 This is a shortcut method for binding to both [tooltipshow](#show) and [tooltiphide](#hide) events above.
 
 ### Examples
@@ -220,8 +220,8 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [Show options](./show.md)
-* [Hide options](./hide.md)
+* [Show options](./show)
+* [Hide options](./hide)
 
 ### Notes
 * **There is no tooltiptoggle event**! This is a shortcut for binding to both [tooltipshow](#show) and [tooltiphide](#hide).
@@ -234,7 +234,7 @@ $('.selector').qtip({
 ## events.visible
 
 ### Overview
-Fired when the tooltip becomes visible i.e. immediately after the [show.effect](./show.md#effect) has finished and the qTip is visible and has dimensions. This
+Fired when the tooltip becomes visible i.e. immediately after the [show.effect](./show#effect) has finished and the qTip is visible and has dimensions. This
 is most useful for plugins and code which requires the tooltip to have layout, that is to be visible and have dimensions, if it is to function correctly.
 
 Because this event is fired **after** the tooltip is already shown, the [event.preventDefault()](#preventDefault) call will do nothing within this event, since it
@@ -258,7 +258,7 @@ $('.selector').qtip({
 
 ### See also
 * [Show event](#show)
-* [Show options](./show.md)
+* [Show options](./show)
 
 ### Notes
 * This is distinct from the [show event](#show) since it is fired *after* the show animation is complete, not before.
@@ -270,7 +270,7 @@ $('.selector').qtip({
 ## events.hidden
 
 ### Overview
-Fired when the tooltip becomes hidden i.e. immediately after the [hide.effect](./hide.md#effect) has finished, the qTip is hidden (display:none). This
+Fired when the tooltip becomes hidden i.e. immediately after the [hide.effect](./hide#effect) has finished, the qTip is hidden (display:none). This
 is most useful for plugins and code which requires the tooltip to be completely hidden, if it is to function correctly.
 
 Because this event is fired **after** the tooltip is already hidden, the [event.preventDefault()](#preventDefault) call will do nothing within this event, since it
@@ -294,7 +294,7 @@ $('.selector').qtip({
 
 ### See also
 * [Hide event](#hide)
-* [Hide options](./hide.md)
+* [Hide options](./hide)
 
 ### Notse
 * This is distinct from the [hide event](#hide) since it is fired *after* the hide animation is complete, not before.
@@ -306,7 +306,7 @@ $('.selector').qtip({
 ## events.move
 
 ### Overview
-Fired when the tooltip is repositioned, either by the library itself, or when the user calls the [reposition](./api/methods.md#reposition) API method.
+Fired when the tooltip is repositioned, either by the library itself, or when the user calls the [reposition](./ap./methods#reposition) API method.
 
 ### Examples
 Let's update another qTips position, whose position target is actually inside this tooltip.
@@ -326,7 +326,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [Position options](./position.md)
+* [Position options](./position)
 
 ### Notes
 * Using [event.preventDefault()](#preventDefault) described above, will prevent the tooltips position from being updated.
@@ -337,7 +337,7 @@ $('.selector').qtip({
 ## events.focus
 
 ### Overview
-Fired when the tooltip is focused i.e. most recently displayed or moused over, either by the library itself or the [focus](./api/methods.md#focus) API method.
+Fired when the tooltip is focused i.e. most recently displayed or moused over, either by the library itself or the [focus](./ap./methods#focus) API method.
 
 ### Examples
 Lets create a qTip whose colour is changed when focused.
@@ -368,7 +368,7 @@ $('.selector').qtip({
 ## events.blur
 
 ### Overview
-Fired when the tooltip loses focus i.e. another tooltip becomes focused (see above) by the library itself or the [focus](./api/methods.md#focus) API method.
+Fired when the tooltip loses focus i.e. another tooltip becomes focused (see above) by the library itself or the [focus](./ap./methods#focus) API method.
 
 ### Examples
 	Lets create another qTip whose colour is changed when it loses focus, similar to the example above.

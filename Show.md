@@ -43,7 +43,7 @@ $('.selector').qtip({
 * [show.event](#event)
 
 ### Notes
-* Setting a different show target **does not** effect the positioning, which is controlled via the [position.target](./position.md/#target) option.
+* Setting a different show target **does not** effect the positioning, which is controlled via the [position.target](./position/#target) option.
 
 
 ***
@@ -195,7 +195,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [content.prerender](./content.md#prerender)
+* [content.prerender](./content#prerender)
 * [document.ready()](http://docs.jquery.com/Events/ready)
 
 ### Notes
@@ -230,7 +230,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [hide.effect](./hide.md#effect)
+* [hide.effect](./hide#effect)
 
 ### Notes
 * By default a fadeIn animation takes place with a duration of 90ms.
@@ -241,4 +241,4 @@ $('.selector').qtip({
 ## show.modal
 
 ### Overview
-Defines the tooltip's [modal](./plugins/modal.md) properties. See the [plugin documentation](./plugins/modal.md) for more information.
+Defines the tooltip's [modal](./modal) properties. See the [plugin documentation](./modal) for more information.

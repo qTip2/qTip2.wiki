@@ -59,7 +59,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [show.ready](./show.md#ready)
+* [show.ready](./show#ready)
 
 ### Notes
 * Setting this to true can cause dramatic increases in page load times.

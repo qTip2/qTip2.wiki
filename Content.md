@@ -205,4 +205,4 @@ $('.selector').qtip({
 ## content.ajax
 
 ### Overview
-Defines the tooltip's [AJAX](./plugins/ajax.md) content properties. See the [plugin documentation](./plugins/ajax.md) for more information.
+Defines the tooltip's [AJAX](./ajax) content properties. See the [plugin documentation](./ajax) for more information.

@@ -126,10 +126,10 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [id option](./core.md#id)
+* [id option](./core#id)
 
 ### Notes
-* This **MUST** be an *integer only!* If you want to assign a string as an identifier, check-out the individual [id option](./core.md#id).
+* This **MUST** be an *integer only!* If you want to assign a string as an identifier, check-out the individual [id option](./core#id).
 
 
 
@@ -142,7 +142,7 @@ $('.selector').qtip({
 
 ### Overview
 An array of events which, when triggered on the qTip, cause it to become &quot;active&quot; i.e. no longer inactive, and reset the inactive timer
-assigned to it (if any) by the defined [inactive](./hide.md#inactive) option.
+assigned to it (if any) by the defined [inactive](./hide#inactive) option.
 
 ### Examples
 Let's create a tooltip which hides when it becomes inactive for 3 seconds, inactive in this case meaning when it isn't clicked.
@@ -163,7 +163,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [hide.inactive](./hide.md#inactive)
+* [hide.inactive](./hide#inactive)
 
 ### Notes
 * This effects all qTips on the page, included those already created (but only if you happen to update a setting which cause the event handlers to be rebound).
@@ -188,7 +188,7 @@ $.fn.qtip.zindex = 20000;
 ```
 
 ### See also
-* [modal.zindex](./modal.md#zindex)
+* [modal.zindex](./modal#zindex)
 
 ### Notes
 * Updating this option **after** you've already created some tooltips can have some pretty weird after-effects. Try to avoid it!

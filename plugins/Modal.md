@@ -91,10 +91,10 @@ $.fn.qtip.plugins.modal.zindex = 20000;
 ```
 
 #### See also
-* [$.fn.qtip.zindex](../global.md#zindex)
+* [$.fn.qtip.zindex](../global#zindex)
 
 #### Notes
-* Try to make sure this value stays below that of the [$.fn.qtip.zindex](../global.md#zindex) property to prevent rendering issues.
+* Try to make sure this value stays below that of the [$.fn.qtip.zindex](../global#zindex) property to prevent rendering issues.
 * Updating this option **after** you've already created some tooltips can have some pretty weird after-effects!
 
 
