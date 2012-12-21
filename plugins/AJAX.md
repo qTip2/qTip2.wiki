@@ -1,7 +1,6 @@
 The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
 This is especially useful in conjunction with the [Modal plugin](./modal) to create modal dialogues with minimal effort, such as login forms.
 
-***
 <a name="basics"></a>
 ## Basics
 Let's start off with the basic [AJAX object](./#ajax), which is used by qTip for AJAX functionality:
@@ -48,7 +47,6 @@ $('.selector').qtip({
 
 **Note:** If you wish to simply filter the returned content before it gets set as the content, use the [dataFilter](http://api.jquery.com/jQuery.ajax/) callback.
 
-***
 <a name="html"></a>
 ## HTML
 Now that we know how to setup our basic AJAX call, let's look at the different types of data that can be returned, and how to deal with them. First up is the HTML content.
@@ -57,7 +55,6 @@ This is the simplest of the lot, since the HTML is simply appended to the toolti
 All you have to do is supply the URL and request type, as well as any data you need to send along with the request, and the returned data automatically replaces the tooltip contents.
 If an error occurs during the response, the tooltip contents are replaced with a description of the error that occurred.
 
-***
 <a name="json"></a>
 ## JSON
 Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is
@@ -121,8 +118,6 @@ As you can see, processing the data is very simple. We take the parsed JSON stri
 new [content](../content#text) of the tooltip, and call the API's [set](../api#set) method to replace the tooltip contents with it. Easy peasy!
 
 **Note:** Unfortunately, the [dataFilter](http://api.jquery.com/jQuery.ajax) callback cannot be used to filter the JSON **object** like in the [HTML](#html) example above, only the unparsed JSON **string**.
-
--------------------------
 
 ***
 <a name="ajax"></a>
