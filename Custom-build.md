@@ -1,5 +1,5 @@
 ## What you need to build qTip2
-In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt][grunt], [grunt-contrib][contrib] and [grunt-text-replace][grunt-text-replace].
+In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt](https://github.com/cowboy/grunt), [grunt-contrib](https://github.com/gruntjs/grunt-contrib) and [grunt-text-replace](https://github.com/yoniholmes/grunt-text-replace).
 
 ### Installing Node.js
 Head over to [http://nodejs.org/](http://nodejs.org/) to grab the OS-specific installer for Node.js and the Node Package Manager.
@@ -45,7 +45,7 @@ If you're planning on submitting a pull request to the GitHub repository, you'll
 simply copy the `hooks` folder into the `.git` directory. Inside here is a pre-commit script that will run `grunt` for you prior to each commit call, to generate the `dist/` files.
 
 ## Choosing which features are included in your qTip<sup>2</sup> build
-By default qTip<sup>2</sup> is built with all plugins enabled. You can see an example of this in the [dist][dist] file.
+By default qTip<sup>2</sup> is built with all plugins enabled. You can see an example of this in the [dist](/Craga89/qTip2/tree/master/dist/jquery.qtip.js) file.
 If you want more control over what plugins are included, you can do so by adding some extra parameters to your build commands.
 
 For example, if you plan on using only the tips plugin, you'd specify the plugins variable as so:
@@ -63,7 +63,3 @@ By default all plugins are included in the build, so the regular `[grunt all]` c
 
 * Note: The above was correct at the time of writing. Subsequent revisions may change file names or add new plugins, so checkout the `grunt.js` file for a full up-to-date list
 of all plugins*
-
-[dist]: /Craga89/qTip2/tree/master/dist/jquery.qtip.js
-[grunt]: https://github.com/cowboy/grunt
-[contrib]: https://github.com/gruntjs/grunt-contrib
