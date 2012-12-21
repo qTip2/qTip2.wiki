@@ -42,7 +42,7 @@ Let's position our tooltip in relation to the last LI element of the first UL el
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m positioned in relation to a different element'
+		text: 'I am positioned in relation to a different element'
 	},
 	position: {
 		target: $('ul:first li:last')
@@ -55,7 +55,7 @@ We can also position the tooltip **in relation to the mouse**, so that the toolt
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m positioned in relation to the mouse'
+		text: 'I am positioned in relation to the mouse'
 	},
 	position: {
 		target: 'mouse'
@@ -87,7 +87,7 @@ And last but not least, absolute positioning via an x/y array e.g. a tooltip at 
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m absolutely positioned, but still work with the viewport property!'
+		text: 'I am absolutely positioned, but still work with the viewport property!'
 	},
 	position: {
 		target: [10, 10]
@@ -152,7 +152,7 @@ Let's create a tooltip thats positioned to the top left of our target:
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m positioned as the top left of my target'
+		text: 'I am positioned as the top left of my target'
 	},
 	position: {
 		at: 'top left'
@@ -184,7 +184,7 @@ Let's append our tooltip to a custom 'tooltips' container:
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m appended within a custom tooltips DIV'
+		text: 'I am appended within a custom tooltips DIV'
 	},
 	position: {
 		container: $('div.tooltips')
@@ -345,7 +345,7 @@ Let's make a tooltip which follows our mouse when visible
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I follow the mouse whilst I\'m visible. Weeeeee!'
+		text: 'I follow the mouse whilst I am visible. Weeeeee!'
 	},
 	position: {
 		target: 'mouse',
@@ -361,7 +361,7 @@ Alternatively, we can set it to false and make the tooltip assume the position o
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'m positioned under the mouse when first visible, but I stay here... very boring!'
+		text: 'I am positioned under the mouse when first visible, but I stay here... very boring!'
 	},
 	position: {
 		target: 'mouse',
@@ -395,7 +395,7 @@ Set this option to true to adjust the tooltips position when the window is resiz
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'If you resize your window while I\'m visible, I\'ll adjust my position accordingly.'
+		text: 'If you resize your window while I am visible, I will adjust my position accordingly.'
 	},
 	position: {
 		target: $(document),
