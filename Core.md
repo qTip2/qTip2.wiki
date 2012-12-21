@@ -2,6 +2,8 @@
 
 The core options are the options which have no parent object i.e. they are all located in the upper configuration object, as detailed below.
 
+***
+<a name="id"></a>
 ## id
 
 ### Values
@@ -34,7 +36,8 @@ $('#qtip-myTooltip');
 * If a qTip is already present with this ID, the ID will be discarded and a numeric ID used instead.
 
 
-
+***
+<a name="prerender"></a>
 ## prerender
 
 ### Values
@@ -63,7 +66,8 @@ $('.selector').qtip({
 * Setting this to true can cause dramatic increases in page load times.
 
 
-
+***
+<a name="overwrite"></a>
 ## overwrite
 
 ### Values
@@ -95,7 +99,8 @@ $('.selector').qtip({
 ### Notes
 * This option is set to false when using the [live](http://craigsworks.com/projects/qtip2/tutorials/events/#live) event delegation option
 
-
+***
+<a name="suppress"></a>
 ## suppress
 
 ### Values
@@ -127,7 +132,8 @@ $('.selector').qtip({
 ### Notes
 * This option is most useful when creating tooltips that don't trigger on mouseover/out
 
-
+***
+<a name="metadata"></a>
 ## metadata
 
 ### Overview
