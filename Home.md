@@ -21,7 +21,7 @@ Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and docu
 1. [Tips](https://github.com/Craga89/qTip2/wiki/Tips)
 1. [Modal](https://github.com/Craga89/qTip2/wiki/Modal)
 1. [Viewport positioning](https://github.com/Craga89/qTip2/wiki/Viewport)
-1. [Imagemap support](https://github.com/Craga89/qTip2/wiki/Imagemap)
+1. [Imagemap support](https://github.com/Craga89/qTip2/wiki/Image-map)
 1. [SVG support](https://github.com/Craga89/qTip2/wiki/SVG)
 1. [IE6 support](https://github.com/Craga89/qTip2/wiki/IE6)
 
