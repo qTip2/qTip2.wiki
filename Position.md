@@ -20,7 +20,7 @@ $('.selector').qtip({
 Notice how reading down the object you begin to see a logical plain English pattern emerge. Much easier than using x and y coordinates! Here's a diagram of all valid corner values for use with [position.my](#my) and  [position.at](#at) options as well as the tips plugin [corner](./plugins/tips.md#corner) and [mimic](./plugins/tips.md#styletipmimic) options.
 
 <div style="text-align: center;">
-![Corner string types](http://media2.juggledesign.com/qtip2/images/corners.jpg "Corner string types")
+![Corner string types](http://media2.juggledesign.com/qtip2/images/corners.jpg)
 </div>
 
 ### Notes
