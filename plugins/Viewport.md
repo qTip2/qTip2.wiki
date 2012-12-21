@@ -2,7 +2,6 @@
 
 The Viewport plugin allows your qTip's to adjust their positioning to keep within a specified viewport i.e. a DOM element.
 
-***
 <a name="classes"></a>
 ## Position-dependant classes
 When the [position.adjust.method](#adjustmethod) is set to either "flip" or "flipinvert" *on one or both directions* an appropriate class is applied
