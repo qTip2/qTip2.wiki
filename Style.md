@@ -2,7 +2,6 @@
 
 The style object allows you to assign custom classes to the main qTip element, as well as [Themeroller](http://jqueryui.com/themeroller/) and tip options when using the [tips plugin](./plugins/tips.md)
 
-***
 <a name="classes"></a>
 ## style.classes
 
