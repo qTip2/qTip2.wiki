@@ -188,7 +188,7 @@ $.fn.qtip.zindex = 20000;
 ```
 
 ### See also
-* [modal.zindex](./plugins/modal.md#zindex)
+* [modal.zindex](./modal.md#zindex)
 
 ### Notes
 * Updating this option **after** you've already created some tooltips can have some pretty weird after-effects. Try to avoid it!

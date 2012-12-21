@@ -17,7 +17,7 @@ $('.selector').qtip({
 });
 ```
 
-Notice how reading down the object you begin to see a logical plain English pattern emerge. Much easier than using x and y coordinates! Here's a diagram of all valid corner values for use with [position.my](#my) and  [position.at](#at) options as well as the tips plugin [corner](./plugins/tips.md#corner) and [mimic](./plugins/tips.md#styletipmimic) options.
+Notice how reading down the object you begin to see a logical plain English pattern emerge. Much easier than using x and y coordinates! Here's a diagram of all valid corner values for use with [position.my](#my) and  [position.at](#at) options as well as the tips plugin [corner](./tips.md#corner) and [mimic](./tips.md#styletipmimic) options.
 
 ![Corner string types](http://media2.juggledesign.com/qtip2/images/corners.jpg)
 
@@ -202,7 +202,7 @@ $('.selector').qtip({
 ## position.viewport
 
 ### Overview
-Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./plugins/viewport.md) for more information.
+Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./viewport.md) for more information.
 
 
 ***
@@ -431,4 +431,4 @@ $('.selector').qtip({
 ## position.adjust.method
 
 ### Overview
-Determines the type of [viewport positioning](./plugins/viewport.md) used. See the [plugin documentation](./plugins/viewport.md) for more information.
+Determines the type of [viewport positioning](./viewport.md) used. See the [plugin documentation](./viewport.md) for more information.
