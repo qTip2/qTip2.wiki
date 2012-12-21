@@ -1,6 +1,9 @@
+Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and documentation below
+
 ## Guides
 1. [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
 1. [Content types](https://github.com/Craga89/qTip2/wiki/Content-Guide)
+1. [FAQ](https://github.com/Craga89/qTip2/wiki/FAQ)
 
 ## Configuration
 1. [Core options](https://github.com/Craga89/qTip2/wiki/Core)
