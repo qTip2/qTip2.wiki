@@ -1,5 +1,3 @@
-# qTip<sup>2</sup> - Plugins - AJAX
-
 The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
 This is especially useful in conjunction with the [Modal plugin](./modal.md) to create modal dialogues with minimal effort, such as login forms.
 
