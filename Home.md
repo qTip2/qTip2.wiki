@@ -1,5 +1,9 @@
 Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and documentation below
 
+## Important note - Pull requests
+If you're planning on submitting a pull request to the GitHub repository, you'll need to make sure your local git repo rebuilds the `dist/` directory on each commit. To do this,
+simply copy the `hooks` folder into the `.git` directory. Inside here is a pre-commit script that will run `grunt` for you prior to each commit call, to generate the `dist/` files.
+
 <a name="guides"></a>
 ## Guides
 1. [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
