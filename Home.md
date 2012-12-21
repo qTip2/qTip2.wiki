@@ -1,0 +1,1 @@
+Welcome to the qTip2 wiki!
