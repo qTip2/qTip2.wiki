@@ -1,6 +1,5 @@
 # qTip<sup>2</sup> - Plugins - IE6
 
-***
 <a name="overview"></a>
 ## Overview
 This plugin is an IE6 compatibility layer that wraps around the [IE6 BGIFrame jquery plugin](http://plugins.jquery.com/project/bgiframe) by Brandon Aaron, and also simulates the [max/min]-width CSS properties applied to the tooltip (if present).
