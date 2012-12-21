@@ -3,7 +3,6 @@
 The modal plugin allows you to create tooltips which 'dim' the rest of the page when shown, drawing users attention. This is quite useful as a  simple replacement for plugins such as
 [ThickBox](http://jquery.com/demo/thickbox/) and [jQuery UI Dialog](http://jqueryui.com/demos/dialog/)
 
-***
 <a name="elements"></a>
 ## Elements
 When the modal plugin is in use on a tooltip, a new element becomes available within the API elements object, which references the overlay element used to dim the page:
