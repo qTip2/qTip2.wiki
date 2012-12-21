@@ -34,8 +34,6 @@ $.fn.qtip.plugins.modal.zindex = 14800; // Modal-specific z-index
 When overriding the normal z-index property, be sure to change the modal-specific one too, but keep in mind you'll need to set it to a value **lower than the non-modal property!**
 Otherwise you'll run into funny problems with overlapping when using several different tooltips.
 
-
-***
 <a name="css"></a>
 ## CSS
 To dim the page, the modal plugin uses fullscreen div element. You can modify the colour and other attributes of the overlay in your jquery.qtip.css CSS file.
@@ -69,11 +67,11 @@ If this isn't already present in your CSS file you'll need to add it manually.
 
 **Note:** If you need to adjust the **opacity** of the overlay, change the inner div's properties, *not the #qtip-overlay element*.
 
-----------------------
-
+***
+<a name="global"></a>
 ## Global properties
 
-<a name="modal-zindex"></a>
+<a name="global-zindex"></a>
 ### $.fn.qtip.plugins.modal.zindex
 
 #### Value
@@ -98,7 +96,7 @@ $.fn.qtip.plugins.modal.zindex = 20000;
 
 
 <br />
-<a name="modal-focusable"></a>
+<a name="global-focusable"></a>
 ### $.fn.qtip.plugins.modal.focusable
 
 #### Value

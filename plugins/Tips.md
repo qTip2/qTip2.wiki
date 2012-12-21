@@ -3,7 +3,6 @@
 The speech bubble tips plugin allows you to add nifty callout pointers to your tooltips. A wide range of options are available to style the tips, including height and width,
 colour and orientation/position on the tooltip. They even adjust with your tooltip when [viewport adjustment](../position#viewport) is enabled!
 
-***
 <a name="elements"></a>
 ## Elements
 When the tip plugin is in use on a tooltip, a new element becomes available within the API elements object, which references the newly created tip:
@@ -22,20 +21,17 @@ $('.selector').qtip({
 })
 ```
 
-***
 <a name="styling"></a>
 ## Styling
 Styling the tip's background and border colours is done via CSS, not the options below. These are detected from the styles set on the *qtip-tip* element listed above. If
 no valid style can be found for the background or border colour properties, qTip will look for styles on specific elements, depending on what it's looking for:
 
-***
 <a name="bordercolor"></a>
 #### border-color
 * qtip-tip element
 * qtip-titlebar element - If present and tip overlaps
 * qtip-content element
 
-***
 <a name="bgcolor"></a>
 #### background-color
 * qtip-tip element
@@ -46,16 +42,12 @@ no valid style can be found for the background or border colour properties, qTip
 If no valid style can be found on any of these elements, the initially detected style of the *qtip-tip* element will be used. A notable exception to the inheritance is the [border](#border)
 property, which can be used to override the detected CSS border-width.
 
---------------------
-
 ***
 <a name="000000"></a>
 ### #000000 = Invalid style!
 Since, by default, most browsers default to using pure black (rgb(0,0,0), #000 etc.) as the default colour, if qTip<sup>2</sup> detects
 this it will look elsewhere for the styles as listed above. If you need to use pure black, the best work around is to use something very close
 to it visually, such as rgb(0,0,1) or #000001.
-
---------------------
 
 ***
 <a name="corner"></a>

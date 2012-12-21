@@ -2,7 +2,6 @@
 
 The events object determines the initial event handlers which are bound to the tooltip.
 
-***
 <a name="binding"></a>
 ## Binding
 The API triggers several special events (detailed below) that allow you to bind multiple event handlers to a single qTip and react to certain events. For example,
@@ -51,8 +50,6 @@ $('.selector').qtip({
 Awesome! Binding multiple events is just as simple, and can be used on all the events listed below. Just make sure to **prepend your event name with *tooltip***
 when binding events manually.
 
-
-***
 <a name="preventDefault"></a>
 ## event.preventDefault()
 
@@ -74,8 +71,6 @@ $('.selector').qtip({
 This can be handy if you need some conditional logic that determines if the tooltip should show or not. Also be aware that
 **any of the event handlers can stop the default action**, not just the first one bound.
 
-
-***
 <a name="originalEvent"></a>
 ## event.originalEvent
 
@@ -96,8 +91,6 @@ $('.selector').qtip({
 	}
 });
 ```
-
------------
 
 ***
 <a name="render"></a>
