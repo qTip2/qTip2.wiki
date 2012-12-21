@@ -26,8 +26,6 @@ Notice how reading down the object you begin to see a logical plain English patt
 ### Notes
 * This system is heavily based upon the [jQuery UI Position plugin](http://docs.jquery.com/UI/Position)
 
----------------------------
-
 ***
 <a name="target"></a>
 ## position.target
