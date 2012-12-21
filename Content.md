@@ -2,6 +2,7 @@
 
 The content object defines what content will be displayed within the tooltip, as well as the the title of the tooltip and various other aspects.
 
+***
 <a name="text"></a>
 ## content.text
 
@@ -55,6 +56,7 @@ $('.selector').qtip({
 * [content.title.text](#titletext)
 
 
+***
 <a name="attr"></a>
 ## content.attr
 
@@ -85,6 +87,7 @@ This is useful for image galleries and other image-oriented sites that need to p
 * [content.text](#text)
 
 
+***
 <a name="titletext"></a>
 ## content.title.text
 
@@ -146,6 +149,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="titlebutton"></a>
 ## content.title.button
 
@@ -196,6 +200,7 @@ $('.selector').qtip({
 * If no valid content is provided, the button will not be created.
 
 
+***
 <a name="ajax"></a>
 ## content.ajax
 

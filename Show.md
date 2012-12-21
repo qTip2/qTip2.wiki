@@ -2,6 +2,7 @@
 
 The show object defines what events trigger the tooltip to show on which elements, as well as the initial delay and several other properties.
 
+***
 <a name="target"></a>
 ## show.target
 
@@ -45,6 +46,7 @@ $('.selector').qtip({
 * Setting a different show target **does not** effect the positioning, which is controlled via the [position.target](./position.md/#target) option.
 
 
+***
 <a name="event"></a>
 ## show.event
 
@@ -89,6 +91,7 @@ $('.selector').qtip({
 * mouseenter is the non-bubbling version of mouseover, and is the preferred event to use.
 
 
+***
 <a name="delay"></a>
 ## show.delay
 
@@ -121,6 +124,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="solo"></a>
 ## show.solo
 
@@ -165,6 +169,7 @@ $('.selector').qtip({
 * In RC3 it was possible to specify which tooltips which should be hidden. This feature is slightly different in 2.0, allowing to specify only a common parent to those tooltips instead.
 
 
+***
 <a name="ready"></a>
 ## show.ready
 
@@ -198,6 +203,7 @@ $('.selector').qtip({
 * Enabling this option on multiple tooltips which are bound on document.ready or window.load, can slow down your page load times.
 
 
+***
 <a name="effect"></a>
 ## show.effect
 
@@ -230,6 +236,7 @@ $('.selector').qtip({
 * By default a fadeIn animation takes place with a duration of 90ms.
 
 
+***
 <a name="modal"></a>
 ## show.modal
 

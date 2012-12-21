@@ -2,6 +2,7 @@
 
 The events object determines the initial event handlers which are bound to the tooltip.
 
+***
 <a name="binding"></a>
 ## Binding
 The API triggers several special events (detailed below) that allow you to bind multiple event handlers to a single qTip and react to certain events. For example,
@@ -51,6 +52,7 @@ Awesome! Binding multiple events is just as simple, and can be used on all the e
 when binding events manually.
 
 
+***
 <a name="preventDefault"></a>
 ## event.preventDefault()
 
@@ -73,6 +75,7 @@ This can be handy if you need some conditional logic that determines if the tool
 **any of the event handlers can stop the default action**, not just the first one bound.
 
 
+***
 <a name="originalEvent"></a>
 ## event.originalEvent
 
@@ -96,6 +99,7 @@ $('.selector').qtip({
 
 -----------
 
+***
 <a name="render"></a>
 ## events.render
 
@@ -128,6 +132,7 @@ Update another element e.g. a cart total, when this tooltip is rendered
 
 
 
+***
 <a name="show"></a>
 ## events.show
 
@@ -158,6 +163,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="hide"></a>
 ## events.hide
 
@@ -189,6 +195,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="toggle"></a>
 ## events.toggle
 
@@ -222,6 +229,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="visible"></a>
 ## events.visible
 
@@ -257,6 +265,7 @@ $('.selector').qtip({
 * Because of the above, the [event.preventDefault()](#preventDefault) call will do nothing within this event, since it is already shown when this event is triggered
 
 
+***
 <a name="hidden"></a>
 ## events.hidden
 
@@ -292,6 +301,7 @@ $('.selector').qtip({
 * Because of the above, the [event.preventDefault()](#preventDefault) call will do nothing within this event, since it is already shown when this event is triggered.
 
 
+***
 <a name="move"></a>
 ## events.move
 
@@ -322,6 +332,7 @@ $('.selector').qtip({
 * Using [event.preventDefault()](#preventDefault) described above, will prevent the tooltips position from being updated.
 
 
+***
 <a name="focus"></a>
 ## events.focus
 
@@ -352,6 +363,7 @@ $('.selector').qtip({
 * Using [event.preventDefault()](#preventDefault) described above, will prevent the tooltip from becoming focused.
 
 
+***
 <a name="blur"></a>
 ## events.blur
 

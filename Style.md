@@ -2,6 +2,7 @@
 
 The style object allows you to assign custom classes to the main qTip element, as well as [Themeroller](http://jqueryui.com/themeroller/) and tip options when using the [tips plugin](./plugins/tips.md)
 
+***
 <a name="classes"></a>
 ## style.classes
 
@@ -49,6 +50,7 @@ $('.selector').qtip({
 
 ------------------
 
+***
 <a name="def"></a>
 ## style.def
 
@@ -62,6 +64,7 @@ This property allows you to prevent the .qtip-default class from being applied t
 * Setting this to false will cause the tooltip to have no visual styling if you haven't applied any [custom classes](#classes)</li>
 
 
+***
 <a name="widget"></a>
 ## style.widget
 
@@ -78,6 +81,7 @@ Determines whether or not the ui-widget classes of the [Themeroller](http://jque
 * [style.classes](#classes)
 
 
+***
 <a name="width"></a>
 ## style.width
 
@@ -91,6 +95,7 @@ This property allows you to override all applied CSS width styles for the toolti
 * Again, this **does not override max/min width styles!**
 
 
+***
 <a name="height"></a>
 ## style.height
 
@@ -104,6 +109,7 @@ This propery allows you to override all applied CSS height styles for the toolti
 * Again, this **does not override max/min height styles!**
 
 
+***
 <a name="tip"></a>
 ## style.tip
 

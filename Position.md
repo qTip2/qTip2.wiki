@@ -28,6 +28,7 @@ Notice how reading down the object you begin to see a logical plain English patt
 
 ---------------------------
 
+***
 <a name="target"></a>
 ## position.target
 
@@ -106,6 +107,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="my"></a>
 ## position.my
 
@@ -138,6 +140,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="at"></a>
 ## position.at
 
@@ -169,6 +172,7 @@ $('.selector').qtip({
 * [position.target](#target)
 
 
+***
 <a name="container"></a>
 ## position.container
 
@@ -197,6 +201,7 @@ $('.selector').qtip({
 * If the containing element has overflow set to anything other than "visible" this will confine the qTip's visibility to the containers boundaries.
 
 
+***
 <a name="viewport"></a>
 ## position.viewport
 
@@ -204,6 +209,7 @@ $('.selector').qtip({
 Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./plugins/viewport.md) for more information.
 
 
+***
 <a name="effect"></a>
 ## position.effect
 
@@ -263,6 +269,7 @@ $('.selector').qtip({
 
 
 
+***
 <a name="adjustx"></a>
 ## position.adjust.x
 
@@ -294,6 +301,7 @@ $('.selector').qtip({
 * [position.adjust.y](#adjusty)
 
 
+***
 <a name="adjusty"></a>
 ## position.adjust.y
 
@@ -325,6 +333,7 @@ $('.selector').qtip({
 * [position.adjust.x](#adjustx)
 
 
+***
 <a name="adjustmouse"></a>
 ## position.adjust.mouse
 
@@ -374,6 +383,7 @@ $('.selector').qtip({
 * [position.target](#target)
 
 
+***
 <a name="adjustresize"></a>
 ## position.adjust.resize
 
@@ -420,6 +430,7 @@ $('.selector').qtip({
 * [position.target](#target)
 
 
+***
 <a name="adjustmethod"></a>
 ## position.adjust.method
 

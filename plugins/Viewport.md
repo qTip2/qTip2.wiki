@@ -2,6 +2,7 @@
 
 The Viewport plugin allows your qTip's to adjust their positioning to keep within a specified viewport i.e. a DOM element.
 
+***
 <a name="classes"></a>
 ## Position-dependant classes
 When the [position.adjust.method](#adjustmethod) is set to either "flip" or "flipinvert" *on one or both directions* an appropriate class is applied
@@ -33,6 +34,7 @@ You can use this to easily adjust the styling of your qTip's based upon their vi
 This will cause all qTips with a class (see [style.classes](../style.md#classes)) of *myStyle* to have red text when it's **top left** corner is pointing
 at the [position.target](../position.md#target).
 
+***
 <a name="viewport"></a>
 ## position.viewport
 
@@ -62,6 +64,7 @@ $('.selector').qtip({
 * If set to **true** this value will be inherited from the [position.container](../position.md#container) property.
 
 
+***
 <a name="adjustmethod"></a>
 ## position.adjust.method
 

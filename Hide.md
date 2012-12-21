@@ -21,6 +21,7 @@ $('.selector').qtip({
 
 --------------
 
+***
 <a name="target"></a>
 ## hide.target
 
@@ -67,6 +68,7 @@ $('.selector').qtip({
 * Setting a different hide target **does not** effect the positioning, which is controlled via the [position.target](./position.md/#target) option.
 
 
+***
 <a name="event"></a>
 ## hide.event
 
@@ -111,6 +113,7 @@ $('.selector').qtip({
 * *mouseleave* is the non-bubbling version of mouseout, and is the preferred event to use.
 
 
+***
 <a name="delay"></a>
 ## hide.delay
 
@@ -135,6 +138,7 @@ $('.selector').qtip({
 ```
 
 
+***
 <a name="inactive"></a>
 ## hide.inactive
 
@@ -169,6 +173,7 @@ $('.selector').qtip({
 * In 1.0 the inactive event was applied via the [hide.event](#event) option and used the [hide.delay](#delay) to define the duration of inactivity needed.
 
 
+***
 <a name="fixed"></a>
 ## hide.fixed
 
@@ -200,6 +205,7 @@ $('.selector').qtip({
 * Primarily for use in conjunction with mouseout and similar mouse-orientated hide events.
 
 
+***
 <a name="leave"></a>
 ## hide.leave
 
@@ -231,6 +237,7 @@ $('.selector').qtip({
 * **This only applies when using mouseout or mouseleave as (one of) your hide event(s)**
 
 
+***
 <a name="distance"></a>
 ## hide.distance
 
@@ -269,6 +276,7 @@ $('.selector').qtip({
 to calculate the distance.
 
 
+***
 <a name="effect"></a>
 ## hide.effect
 

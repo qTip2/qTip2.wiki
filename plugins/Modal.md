@@ -3,6 +3,7 @@
 The modal plugin allows you to create tooltips which 'dim' the rest of the page when shown, drawing users attention. This is quite useful as a  simple replacement for plugins such as
 [ThickBox](http://jquery.com/demo/thickbox/) and [jQuery UI Dialog](http://jqueryui.com/demos/dialog/)
 
+***
 <a name="elements"></a>
 ## Elements
 When the modal plugin is in use on a tooltip, a new element becomes available within the API elements object, which references the overlay element used to dim the page:
@@ -35,6 +36,7 @@ When overriding the normal z-index property, be sure to change the modal-specifi
 Otherwise you'll run into funny problems with overlapping when using several different tooltips.
 
 
+***
 <a name="css"></a>
 ## CSS
 To dim the page, the modal plugin uses fullscreen div element. You can modify the colour and other attributes of the overlay in your jquery.qtip.css CSS file.
@@ -111,6 +113,7 @@ An array of selectors used to determine which elements are considered "focusable
 
 ----------------------
 
+***
 <a name="on"></a>
 ## show.modal.on
 
@@ -210,6 +213,7 @@ $('.selector').qtip({
 will appear below and will be un-interactable whilst the blanket is visible.
 
 
+***
 <a name="escape"></a>
 ## show.modal.escape
 

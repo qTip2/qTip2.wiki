@@ -1,6 +1,7 @@
 The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
 This is especially useful in conjunction with the [Modal plugin](./modal.md) to create modal dialogues with minimal effort, such as login forms.
 
+***
 <a name="basics"></a>
 ## Basics
 Let's start off with the basic [AJAX object](./#ajax), which is used by qTip for AJAX functionality:
@@ -47,6 +48,7 @@ $('.selector').qtip({
 
 **Note:** If you wish to simply filter the returned content before it gets set as the content, use the [dataFilter](http://api.jquery.com/jQuery.ajax/) callback.
 
+***
 <a name="html"></a>
 ## HTML
 Now that we know how to setup our basic AJAX call, let's look at the different types of data that can be returned, and how to deal with them. First up is the HTML content.
@@ -55,6 +57,7 @@ This is the simplest of the lot, since the HTML is simply appended to the toolti
 All you have to do is supply the URL and request type, as well as any data you need to send along with the request, and the returned data automatically replaces the tooltip contents.
 If an error occurs during the response, the tooltip contents are replaced with a description of the error that occurred.
 
+***
 <a name="json"></a>
 ## JSON
 Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is
@@ -121,6 +124,7 @@ new [content](../content.md#text) of the tooltip, and call the API's [set](../ap
 
 -------------------------
 
+***
 <a name="ajax"></a>
 ## content.ajax
 
@@ -163,6 +167,7 @@ $('.selector').qtip({
 * Before the AJAX content loads, regular content.text/attr options are used for the tooltip content.
 
 
+***
 <a name="once"></a>
 ## content.ajax.once
 
@@ -191,6 +196,7 @@ $('.selector').qtip({
 * This option an extension of the regular [jQuery.ajax](http://api.jquery.com/jQuery.ajax/) object and **is not** a core jQuery.ajax option. It will only work with qTip<sup>2</sup>!
 
 
+***
 <a name="loading"></a>
 ## content.ajax.loading
 
