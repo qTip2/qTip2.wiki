@@ -10,7 +10,6 @@ This particular plugin requires no additional user configuration. In order to ut
 
 Note that this is a compatability plugin for IE6 only, and will have no effect in any other browser.
 
-***
 <a name="elements"></a>
 ## Elements
 **In IE6 only**, the created BGIframe element is available through the API's elements object:
