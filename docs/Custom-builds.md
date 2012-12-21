@@ -1,5 +1,3 @@
-# qTip<sup>2</sup> - Custom builds
-
 ## What you need to build qTip2
 In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt][grunt], [grunt-contrib][contrib] and [grunt-text-replace][grunt-text-replace].
 
