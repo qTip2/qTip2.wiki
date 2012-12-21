@@ -39,11 +39,6 @@ Finally, you can remove all the built files using the command:
 
 	grunt clean
 
-
-## Submitting a pull request to the qTip2 repository
-If you're planning on submitting a pull request to the GitHub repository, you'll need to make sure your local git repo rebuilds the `dist/` directory on each commit. To do this,
-simply copy the `hooks` folder into the `.git` directory. Inside here is a pre-commit script that will run `grunt` for you prior to each commit call, to generate the `dist/` files.
-
 ## Choosing which features are included in your qTip<sup>2</sup> build
 By default qTip<sup>2</sup> is built with all plugins enabled. You can see an example of this in the [dist](/Craga89/qTip2/tree/master/dist/jquery.qtip.js) file.
 If you want more control over what plugins are included, you can do so by adding some extra parameters to your build commands.
