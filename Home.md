@@ -33,4 +33,4 @@ simply copy the `hooks` folder into the `.git` directory. Inside here is a pre-c
 <a name="api"></a>
 ## API
 1. [Methods and properties](https://github.com/Craga89/qTip2/wiki/API)
-1. [Events and callbacks](https://github.com/Craga89/qTip2/wiki/API)
+1. [Events and callbacks](https://github.com/Craga89/qTip2/wiki/events)
