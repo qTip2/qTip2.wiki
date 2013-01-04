@@ -10,7 +10,7 @@ Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and docu
 ## Configuration
 1. [Core options](https://github.com/Craga89/qTip2/wiki/Core)
 1. [Content options](https://github.com/Craga89/qTip2/wiki/Content)
-1. [Positioning and corner types](https://github.com/Craga89/qTip2/wiki/Positioning)
+1. [Positioning and corner types](https://github.com/Craga89/qTip2/wiki/Position)
 1. [Show properties and effects](https://github.com/Craga89/qTip2/wiki/Show)
 1. [Hide properties and effects](https://github.com/Craga89/qTip2/wiki/Hide)
 1. [Styling properties](https://github.com/Craga89/qTip2/wiki/Style)
