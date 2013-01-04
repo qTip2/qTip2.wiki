@@ -8,15 +8,16 @@ tag as this ensures the DOM is loaded before manipulation of it occurs. This is 
 <html>
 <head>
 <title>My site</title>
-<!-- css file -->
-<link type="text/css" rel="stylesheet" href="/path/to/jquery.qtip-2.0.0.css" />
+<!-- jQuery in the head (ideally) -->
+<script type="text/javascript" src="/path/to/jquery.min.js"></script>
+
+<!-- CSS file -->
+<link type="text/css" rel="stylesheet" href="/path/to/jquery.qtip.css" />
 </head>
 <body>
-<!-- content here -->
-<script type="text/javascript" src="/path/to/jquery.1.4.2.min.js"></script>
 
-<!-- Notice we only include the minified script here. You can include the non-minified version, just don't include both! -->
-<script type="text/javascript" src="/path/to/jquery.qtip-2.0.0.min.js"></script>
+<!-- Include either the minifed or production version, not both -->
+<script type="text/javascript" src="/path/to/jquery.qtip.min.js"></script>
 </body>
 </html>
 ```
