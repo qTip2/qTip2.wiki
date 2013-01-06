@@ -14,5 +14,5 @@ a copy of the license! Check out the [jQuery licensing page][license] for more d
 I'm currently the only developer working on qTip2. If your interested in helping out, fork this repo or contact me and we can talk
 about how you can get involved.
 
-[donate]: http://craigsworks.com/projects/qtip2/donate/
+[donate]: http://qtip2.com/#donate
 [license]: http://jquery.org/license/
