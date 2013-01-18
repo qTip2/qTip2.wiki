@@ -21,5 +21,5 @@ Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include
 </html>
 ```
 
-**Note:** Make sure to include either the non-minified *or* the un-minified script, **not both!** <br/>
+**Note:** Make sure to include either the minified *or* the un-minified script, **not both!** <br/>
 **Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
