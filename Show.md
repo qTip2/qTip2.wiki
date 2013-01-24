@@ -129,11 +129,10 @@ $('.selector').qtip({
 ## show.solo
 
 ### Values
-jQuery([]), true, false *(Default: false)*
+jQuery([]), String, true, false *(Default: false)*
 
 ### Overview
-Determines whether or not the tooltip will hide all others when the [show.event](#event) is triggered on the [show.target](#target). If a jQuery object is
-used as its value, only tooltips found within that object will be hidden.
+Determines whether or not the tooltip will hide all others when the [show.event](#event) is triggered on the [show.target](#target). If a jQuery object is used as its value, only tooltips found within that object will be hidden. If a string is passed, it used as a jQuery selector to select all tooltips to be hidden.
 
 ### Examples
 Let's create a simple tooltip that hides all others when shown
