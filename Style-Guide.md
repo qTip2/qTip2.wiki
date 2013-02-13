@@ -10,7 +10,8 @@ Below is the *auto generated* HTML of tooltip. We can use each elements classes 
 	<!-- content.title.text must be set for this to be generated -->
 	<div class="qtip-titlebar">
 		<!-- Only generated when content.title.button is set to true -->
-		<a class="qtip-close qtip-icon" title="{content.title.button}" aria-label="{content.title.button}" role="button"> 
+		<a class="qtip-close qtip-icon" title="{content.title.button}" 
+			aria-label="{content.title.button}" role="button"> 
 			<span class="ui-icon ui-icon-close">&cross;</span>
 		</a>
  
