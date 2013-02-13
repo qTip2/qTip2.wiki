@@ -170,7 +170,7 @@ Lets show another element whenever this tooltip is hidden
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I cause another element to show when I\'m hidden...'
+		text: 'I cause another element to show when Im hidden...'
 	},
 	events: {
 		hide: function(event, api) {
