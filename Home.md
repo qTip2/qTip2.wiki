@@ -4,6 +4,7 @@ Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and docu
 ## Guides
 1. [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
 1. [Content types](https://github.com/Craga89/qTip2/wiki/Content-Guide)
+1. [Styling basics](https://github.com/Craga89/qTip2/wiki/Style-Guide)
 1. [FAQ](https://github.com/Craga89/qTip2/wiki/FAQ)
 
 <a name="configuration"></a>
