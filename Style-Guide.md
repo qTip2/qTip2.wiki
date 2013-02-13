@@ -5,7 +5,7 @@ Below is the *auto generated* HTML of tooltip. We can use each elements classes 
 ```html
 <!-- ARIA properties are detailed on the second line, which are applied for accessibility purposes -->
 <div id="qtip-{id}" class="qtip qtip-default qtip-pos-rc" style="z-index: 15001;" tracking="false"
-	role="alert" aria-live="polite" aria-atomic="false" aria-describedby="qtip-0-content" aria-hidden="true">
+	role="alert" aria-live="polite" aria-atomic="false" aria-describedby="qtip-0-content">
 
 	<!-- content.title.text must be set for this to be generated -->
 	<div class="qtip-titlebar">
@@ -16,7 +16,9 @@ Below is the *auto generated* HTML of tooltip. We can use each elements classes 
 		</a>
  
 		<!-- Houses the tooltip title -->
-		<div id="qtip-{id}-title" class="qtip-title">{content.title.text}</div>
+		<div id="qtip-{id}-title" class="qtip-title">
+			{content.title.text}
+		</div>
 	</div>
  
 	<!-- Houses the tooltip content -->
