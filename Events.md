@@ -35,7 +35,8 @@ $('.selector').qtip({
 
 			// Notice the 'tooltip' prefix of the event name!
 			tooltip.bind('tooltipmove', function(event, api) {
-				anotherPlugin.update(event); // Update our other plugin and pass our event object
+				// Update our other plugin and pass our event object
+				anotherPlugin.update(event); 
 			});
 
 		},
