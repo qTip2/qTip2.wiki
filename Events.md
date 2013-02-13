@@ -58,7 +58,7 @@ a show event it will stop the tooltip from showing:
 
 ```js
 $('.selector').qtip({
-	content: 'I won\'t show because one of my show event handlers returns false!',
+	content: 'I wont show because one of my show event handlers returns false!',
 	show: 'mousedown',
 	events: {
 		show: function(event, api) {
