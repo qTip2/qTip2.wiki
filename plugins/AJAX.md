@@ -49,19 +49,24 @@ $('.selector').qtip({
 
 <a name="html"></a>
 ## HTML
-Now that we know how to setup our basic AJAX call, let's look at the different types of data that can be returned, and how to deal with them. First up is the HTML content.
-This is the simplest of the lot, since the HTML is simply appended to the tooltip contents.
+Now that we know how to setup our basic AJAX call, let's look at the different types of data that can be returned, and how to deal with them. First up is the HTML content.This is the simplest of the lot, since the HTML is simply appended to the tooltip contents.
 
 All you have to do is supply the URL and request type, as well as any data you need to send along with the request, and the returned data automatically replaces the tooltip contents.
 If an error occurs during the response, the tooltip contents are replaced with a description of the error that occurred.
 
+### Using a selector to grab particular elements
+Just like the [jQuery.load](http://api.jquery.com/load/#loading-page-fragments) method you can *specify a custom selector after the URL*, delimited by a space, in order to only *return a particular sub-set of elements from the page*!. For example:
+
+```js
+url: 'myCustomPage.html a' // Return all <a> elements of the URL's HTML
+url: 'myCustomPage2.html #table5' // Return the element with an ID of 'table5'
+```
+
 <a name="json"></a>
 ## JSON
-Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is
-basically a fancy way of saying a JavaScript object.
+Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is basically a fancy way of saying a JavaScript object.
 
-Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP](http://php.net) provide ways of encoding their native data structures into JSON syntax.
-Once you have your JSON being spat out correctly (example below), take a look at how to retrieve and use the JSON using qTip:
+Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP](http://php.net) provide ways of encoding their native data structures into JSON syntax. Once you have your JSON being spat out correctly (example below), take a look at how to retrieve and use the JSON using qTip:
 
 ```js
 /* JSON string returned by the server */
