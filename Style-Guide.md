@@ -5,13 +5,13 @@ Below is the *auto generated* HTML of tooltip. We can use each elements classes 
 ```html
 <!-- ARIA properties are detailed on the second line, which are applied for accessibility purposes -->
 <div id="qtip-{id}" class="qtip qtip-default qtip-pos-rc" style="z-index: 15001;" tracking="false"
-	role="alert" aria-live="polite" aria-atomic="false" aria-describedby="qtip-0-content">
+		role="alert" aria-live="polite" aria-atomic="false" aria-describedby="qtip-0-content">
 
 	<!-- content.title.text must be set for this to be generated -->
 	<div class="qtip-titlebar">
 		<!-- Only generated when content.title.button is set to true -->
 		<a class="qtip-close qtip-icon" title="{content.title.button}" 
-			aria-label="{content.title.button}" role="button"> 
+				aria-label="{content.title.button}" role="button"> 
 			<span class="ui-icon ui-icon-close">&cross;</span>
 		</a>
  
