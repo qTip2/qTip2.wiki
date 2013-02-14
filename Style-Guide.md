@@ -83,12 +83,11 @@ Setting the `width` and `height` of a tooltip can be done in two ways:
 &hellip; or specifying it in the `style` object for specific tooltips
 ```js
 $('.selector').qtip({
-	style; {
+	style: {
 		classes: 'myCustomClass',
 		width: 500, // Overrides width set by CSS (but no max-width!)
 		height: 200 // Overrides height set by CSS (but no max-height!)
 	}
-}
 })
 ```
 However, *please note* that the **`.qtip` class has a default `max-width: 280px;` style that will limit the width!**
