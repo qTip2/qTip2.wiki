@@ -162,7 +162,7 @@ Toggles the current visibility state of the tooltip.
 			A boolean representing the the visiblility state, hiding if false, showing if true. <i>If not passed, it will invert the current visibility state</i>.
 		</p>
 		<p>
-			<b>value</b> (default: undefined)<br />
+			<b>event</b> (default: undefined)<br />
 			Type: <a href="http://api.jquery.com/Types/#Event">Event</a><br />
 			The event object, ideally passed when the method is called <i>within an event handler</i>.
 		</p>
@@ -194,7 +194,7 @@ Helper method for calling `.toggle(true)`.
 	<div class="signature">
 		<h4>.show([event])</h4>
 		<p>
-			<b>value</b> (default: undefined)<br />
+			<b>event</b> (default: undefined)<br />
 			Type: <a href="http://api.jquery.com/Types/#Event">Event</a><br />
 			The event object that caused the method call. Ideally passed when the method is called <i>within an event handler</i>.
 		</p>
@@ -212,7 +212,7 @@ Helper method for calling `.toggle(false)`.
 	<div class="signature">
 		<h4>.hide([event])</h4>
 		<p>
-			<b>value</b> (default: undefined)<br />
+			<b>event</b> (default: undefined)<br />
 			Type: <a href="http://api.jquery.com/Types/#Event">Event</a><br />
 			The event object that caused the method call. Ideally passed when the method is called <i>within an event handler</i>.
 		</p>
@@ -429,4 +429,3 @@ Object containing all options passed upon initialisation, sanitized and merged w
 
 Contains several cached properties and flags that qTip uses internally for various purposes. Great place to store custom flags or values
 when using the API.
-
