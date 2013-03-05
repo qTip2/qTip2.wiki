@@ -123,7 +123,6 @@ Sets the value of the specified option (represented in [dot notation](#dotnotati
 			A value to set the passed option name to, multiple types supported depending upon the option being set
 		</p>
 	</div>
-
 	<div class="signature">
 		<h4>.set(options)</h4>
 		<p>
