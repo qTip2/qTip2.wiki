@@ -251,7 +251,7 @@ api.disable(false);
 <a name="enable"></a>
 ## .enable()
 
-Helper method for calling `.disable(true)`.
+Helper method for calling `.disable(false)`.
 
 
 <a name="reposition"></a>
