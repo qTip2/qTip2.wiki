@@ -194,7 +194,7 @@ $('.selector').qtip({
 ```
 
 ### See also
-* [content.prerender](./content#prerender)
+* [prerender](./core#prerender)
 * [document.ready()](http://docs.jquery.com/Events/ready)
 
 ### Notes
