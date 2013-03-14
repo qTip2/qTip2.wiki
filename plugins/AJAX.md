@@ -1,4 +1,4 @@
-# Plugins - AJAX <font>Add <a href="http://api.jquery.com/jQuery.ajax/">$.ajax</a> functionality to qTip2's <a href="/options">options</a></font>
+# AJAX <font>Add <a href="http://api.jquery.com/jQuery.ajax/">$.ajax</a> functionality to qTip2's <a href="/options">options</a></font>
 
 The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
 This is especially useful in conjunction with the [Modal plugin](./modal) to create modal dialogues with minimal effort, such as login forms.
