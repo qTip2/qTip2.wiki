@@ -65,7 +65,7 @@ $('.selector').qtip({
 * [hide.event](#event)
 
 ### Notes
-* Setting a different hide target **does not** effect the positioning, which is controlled via the [position.target](./position/#target) option.
+* Setting a different hide target **does not** effect the positioning, which is controlled via the [position.target](./position#target) option.
 
 
 ***
