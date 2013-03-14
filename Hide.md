@@ -1,4 +1,4 @@
-# qTip<sup>2</sup> - Options - Hide
+# Hide <font>choose how and when your tooltips disappear from view</font>
 
 The hide object defines what events trigger the tooltip to hide on which elements, as well as the initial delay and several other properties.
 
