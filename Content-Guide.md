@@ -27,7 +27,7 @@ $('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-toolti
 })
 ```
 
-<a name="content.attribute" data-type="group">
+<a name="content.attribute" data-type="group"></a>
 ### JavaScript String
 Finally, if you just want a common piece of text shared between all your tooltips, you can supply qTip2 directly with a JavaScript String
 
