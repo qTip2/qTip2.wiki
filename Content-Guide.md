@@ -2,7 +2,7 @@
 
 qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your specific scenario, but here's some basic examples to get you started
 
-<a name="this" data-type="group"></a>
+<a name="content.this" data-type="group"></a>
 ## A note on "this" variable
 For those of you new to JavaScript/jQuery land, we'll take a small side-track here to describe a unique property of JavaScript: *the "this" variable*. Feel free to skip this is you're already familiar with it.
 
