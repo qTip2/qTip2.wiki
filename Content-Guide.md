@@ -2,7 +2,7 @@
 
 qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your specific scenario, but here's some basic examples to get you started
 
-<a name="content.text" data-type="group"></a>
+
 ## Simple text
 
 ### The *title* attribute
@@ -79,7 +79,6 @@ $('[title]').each(function() { // Grab all elements with a title attribute,and s
 });
 ```
 
-<a name="content.html" data-type="group"></a>
 ## HTML
 
 <a name="content.element" data-type="group"></a>
