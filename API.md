@@ -26,7 +26,7 @@ var api = $('#qtip-apiTest').qtip('api');
 ```
 
 <a name="api.updating" data-type="group"></a>
-## Simultaneously updating multiple API's
+## Update multiple API's
 You can call any API method (detailed [below](#methods)) on multiple tooltip APIs simply by passing the method name as the *first parameter* to the `.qtip()` method:
 ```js
 $('.selector').qtip('reposition'); // Reposition all tooltips belonging to the selected elements
