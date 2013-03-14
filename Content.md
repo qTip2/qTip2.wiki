@@ -1,6 +1,6 @@
 # Content <font>what is  going inside your tooltip? And how?</font>
 
-The content object defines what content will be displayed within the tooltip, as well as the the title of the tooltip and various other aspects.
+The content object defines what content will be displayed within the tooltip, as well as the the title of the tooltip and various other aspects. [wtf](./plugins/AJAX)
 
 <a name="text"></a>
 ## content.text
