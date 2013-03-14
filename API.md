@@ -72,6 +72,8 @@ api.get('content.text'); // Returns 'My content'
 api.get('content.title.text'); // Returns 'Sample tooltip'
 ```
 
+You'll need to use this notation when dealing with the [.get()](#get) and [.set()](#set) methods.
+
 ***
 <a name="api.methods" data-type="group"></a>
 # API Methods
