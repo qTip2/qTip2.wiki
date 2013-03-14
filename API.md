@@ -52,7 +52,7 @@ $('.selector').each(function() {
 ```
 
 ***
-<a name="methods">
+<a name="api.methods" data-type="group"></a>
 # API Methods
 
 
@@ -373,7 +373,7 @@ api.destroy(); // Destroy immediately without hide effect
 
 
 
-<a name="properties">
+<a name="api.properties" data-type="group"></a>
 # API Properties
 
 <a name="id"></a>
