@@ -2,7 +2,7 @@
 
 qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your spefific scenario, but here's some basic examples to get you started
 
-<a name="this" data-type="group">
+<a name="this" data-type="group"></a>
 ## A note on "this" variable
 For those of you new to JavaScript/jQuery land, we'll take a small side-track here to describe a unique property of JavaScript: *the "this" variable*. Feel free to skip this is you're already familiar with it.
 
@@ -41,7 +41,7 @@ $('[title]').each(function() { // Grab all elements with a title attribute,and s
 });
 ```
 
-<a name="content.text" data-type="group">
+<a name="content.text" data-type="group"></a>
 ## Simple text
 
 ### The *title* attribute
@@ -66,12 +66,12 @@ $('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-toolti
 })
 ```
 
-<a name="content.html" data-type="group">
+<a name="content.html" data-type="group"></a>
 ## HTML
 
 
 
-<a name="content.element" data-type="group">
+<a name="content.element" data-type="group"></a>
 ### A hidden element
 For complex HTML content where you require the tooltip content to be printed out alongside the element that will be displaying the qTip, the hidden element approach is best suited. When printing out your HTML, either via some server-side script like PHP or Python, or via hand in a text editor, put the tooltip contents within a `<div>` element located *directly next to* the element which requires the qTip. For example:
 
@@ -95,7 +95,7 @@ $('.hasTooltip').each(function() { // Notice the .each() loop, discussed below
 });
 ```
 
-<a name="content.ajax" data-type="group">
+<a name="content.ajax" data-type="group"></a>
 ### XHR (AJAX)
 For situations where you'd like to load in additonal content from an external page (located on the same domain, or cross-domain if you're using CORS), use the AJAX plugin. This allows you to easily pull content into your qTip's from a defined URL using regular old `$.ajax` syntax, located in the `content.ajax` object. For example, say we've got a number of elements on the page with an attribute `data-url`, which contains the URL to look for that elements tooltip content:
 
