@@ -5,6 +5,7 @@ qTip<sup>2</sup> supports the use of regular old browser text, as well as comple
 
 ## Simple text
 
+<a name="content.title" data-type="group"></a>
 ### The *title* attribute
 If you plan on using qTip<sup>2</sup> as simply a very thin replacement of the browser tooltips, the title attribute is a great way to do so. It's standards compliant, it's the expected place for tooltip text, and the plugin will automaically look there for it's content if none is given inside your `.qtip({ ... })` config object!
 
