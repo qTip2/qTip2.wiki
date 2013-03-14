@@ -2,6 +2,44 @@
 
 qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your specific scenario, but here's some basic examples to get you started
 
+<a name="content.text" data-type="group"></a>
+## Simple text
+
+### The *title* attribute
+If you plan on using qTip<sup>2</sup> as simply a very thin replacement of the browser tooltips, the title attribute is a great way to do so. It's standards compliant, it's the expected place for tooltip text, and the plugin will automaically look there for it's content if none is given inside your `.qtip({ ... })` config object!
+
+```js
+$('[title]').qtip(); // Grab all elements with a title attribute, and apply qTip!
+$('[title!=""]').qtip(); // A bit better. Grab elements with a title attribute that isn't blank.
+```
+
+This is the simplest method of using qTip<sup>2</sup>, as it requires very little setup and works to replace existing, native tooltips auto-magically!
+
+<a name="content.attribute" data-type="group"></a>
+### A custom attribute
+If for some reason you can't use the title attribute, or you'd like to use a different attribute for your tooltip text, then you can easily tell qTip<sup>2</sup> not to look in the title attribute by default, by setting the `content.attr` config property. For example, say we're using a custom *data-* attribute named `data-tooltip`:
+
+```js
+$('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-tooltip attr.
+	content: {
+		attr: 'data-tooltip' // Tell qTip2 to look inside this attr for it's content
+	}
+})
+```
+
+<a name="content.attribute" data-type="group">
+### JavaScript String
+Finally, if you just want a common piece of text shared between all your tooltips, you can supply qTip2 directly with a JavaScript String
+
+```js
+$('a').qtip({ // Grab some elements to apply the tooltip to
+	content: {
+		text: 'My common piece of text here'
+	}
+})
+```
+
+
 <a name="content.this" data-type="group"></a>
 ## A note on "this" variable
 For those of you new to JavaScript/jQuery land, we'll take a small side-track here to describe a unique property of JavaScript: *the "this" variable*. Feel free to skip this is you're already familiar with it.
@@ -41,35 +79,8 @@ $('[title]').each(function() { // Grab all elements with a title attribute,and s
 });
 ```
 
-<a name="content.text" data-type="group"></a>
-## Simple text
-
-### The *title* attribute
-If you plan on using qTip<sup>2</sup> as simply a very thin replacement of the browser tooltips, the title attribute is a great way to do so. It's standards compliant, it's the expected place for tooltip text, and the plugin will automaically look there for it's content if none is given inside your `.qtip({ ... })` config object!
-
-```js
-$('[title]').qtip(); // Grab all elements with a title attribute, and apply qTip!
-$('[title!=""]').qtip(); // A bit better. Grab elements with a title attribute that isn't blank.
-```
-
-This is the simplest method of using qTip<sup>2</sup>, as it requires very little setup and works to replace existing, native tooltips auto-magically!
-
-<a name="content.attribute" data-type="group">
-### A custom attribute
-If for some reason you can't use the title attribute, or you'd like to use a different attribute for your tooltip text, then you can easily tell qTip<sup>2</sup> not to look in the title attribute by default, by setting the `content.attr` config property. For example, say we're using a custom *data-* attribute named `data-tooltip`:
-
-```js
-$('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-tooltip attr.
-	content: {
-		attr: 'data-tooltip' // Tell qTip2 to look inside this attr for it's content
-	}
-})
-```
-
 <a name="content.html" data-type="group"></a>
 ## HTML
-
-
 
 <a name="content.element" data-type="group"></a>
 ### A hidden element
