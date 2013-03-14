@@ -1,7 +1,6 @@
-# qTip<sup>2</sup> - Plugins - Tips
+# Tips <font>Add speech bubble tips to qTip2</font>
 
-The speech bubble tips plugin allows you to add nifty callout pointers to your tooltips. A wide range of options are available to style the tips, including height and width,
-colour and orientation/position on the tooltip. They even adjust with your tooltip when [viewport adjustment](../position#viewport) is enabled!
+The speech bubble tips plugin allows you to add nifty callout pointers to your tooltips. A wide range of options are available to style the tips, including height and width, colour and orientation/position on the tooltip. They even adjust with your tooltip when [viewport adjustment](../position#viewport) is enabled!
 
 <a name="elements"></a>
 ## Elements
