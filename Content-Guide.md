@@ -2,34 +2,8 @@
 
 qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your spefific scenario, but here's some basic examples to get you started
 
-## Simple text
-
-### The *title* attribute
-If you plan on using qTip<sup>2</sup> as simply a very thin replacement of the browser tooltips, the title attribute is a great way to do so. It's standards compliant, it's the expected place for tooltip text, and the plugin will automaically look there for it's content if none is given inside your `.qtip({ ... })` config object!
-
-```js
-$('[title]').qtip(); // Grab all elements with a title attribute, and apply qTip!
-$('[title!=""]').qtip(); // A bit better. Grab elements with a title attribute that isn't blank.
-```
-
-This is the simplest method of using qTip<sup>2</sup>, as it requires very little setup and works to replace existing, native tooltips auto-magically!
-
-
-### A custom attribute
-If for some reason you can't use the title attribute, or you'd like to use a different attribute for your tooltip text, then you can easily tell qTip<sup>2</sup> not to look in the title attribute by default, by setting the `content.attr` config property. For example, say we're using a custom *data-* attribute named `data-tooltip`:
-
-```js
-$('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-tooltip attr.
-	content: {
-		attr: 'data-tooltip' // Tell qTip2 to look inside this attr for it's content
-	}
-})
-```
-
-
-## HTML
-
-### A note on "this" variable
+<a name="this" data-type="group">
+## A note on "this" variable
 For those of you new to JavaScript/jQuery land, we'll take a small side-track here to describe a unique property of JavaScript: *the "this" variable*. Feel free to skip this is you're already familiar with it.
 
 This `this` variable in JavaScript is *scope-dependant*, meaning it's value with change depending upon where abouts you access it within your code. For example, accessing the `this` keyword within the "global" scope i.e. outside any functions/scope, it will refer to the `window` element.
@@ -67,6 +41,37 @@ $('[title]').each(function() { // Grab all elements with a title attribute,and s
 });
 ```
 
+<a name="content.text" data-type="group">
+## Simple text
+
+### The *title* attribute
+If you plan on using qTip<sup>2</sup> as simply a very thin replacement of the browser tooltips, the title attribute is a great way to do so. It's standards compliant, it's the expected place for tooltip text, and the plugin will automaically look there for it's content if none is given inside your `.qtip({ ... })` config object!
+
+```js
+$('[title]').qtip(); // Grab all elements with a title attribute, and apply qTip!
+$('[title!=""]').qtip(); // A bit better. Grab elements with a title attribute that isn't blank.
+```
+
+This is the simplest method of using qTip<sup>2</sup>, as it requires very little setup and works to replace existing, native tooltips auto-magically!
+
+<a name="content.attribute" data-type="group">
+### A custom attribute
+If for some reason you can't use the title attribute, or you'd like to use a different attribute for your tooltip text, then you can easily tell qTip<sup>2</sup> not to look in the title attribute by default, by setting the `content.attr` config property. For example, say we're using a custom *data-* attribute named `data-tooltip`:
+
+```js
+$('[data-tooltip!=""]').qtip({ // Grab all elements with a non-blank data-tooltip attr.
+	content: {
+		attr: 'data-tooltip' // Tell qTip2 to look inside this attr for it's content
+	}
+})
+```
+
+<a name="content.html" data-type="group">
+## HTML
+
+
+
+<a name="content.element" data-type="group">
 ### A hidden element
 For complex HTML content where you require the tooltip content to be printed out alongside the element that will be displaying the qTip, the hidden element approach is best suited. When printing out your HTML, either via some server-side script like PHP or Python, or via hand in a text editor, put the tooltip contents within a `<div>` element located *directly next to* the element which requires the qTip. For example:
 
@@ -90,6 +95,7 @@ $('.hasTooltip').each(function() { // Notice the .each() loop, discussed below
 });
 ```
 
+<a name="content.ajax" data-type="group">
 ### XHR (AJAX)
 For situations where you'd like to load in additonal content from an external page (located on the same domain, or cross-domain if you're using CORS), use the AJAX plugin. This allows you to easily pull content into your qTip's from a defined URL using regular old `$.ajax` syntax, located in the `content.ajax` object. For example, say we've got a number of elements on the page with an attribute `data-url`, which contains the URL to look for that elements tooltip content:
 
