@@ -21,7 +21,7 @@ $('.selector').qtip({
 })
 ```
 
-<a name="z-index"></a>
+<a name="zindex"></a>
 ## z-index property
 When a qTip utilises the modal plugin (by setting [show.modal.on](#on) to **true**) a separate z-index is applied from that of normal, non-modal qTips to prevent
 overlapping issues. The default z-index of modal qTips is simply 200 less than that of regular non-modals:
