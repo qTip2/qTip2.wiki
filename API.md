@@ -2,7 +2,7 @@
 
 The API features extensive methods and attributes for use with non-basic implementations, and relates well with the [Events](#events) documentation.
 
-<a name="api.access" data-type="group"></a>
+<a name="access" data-type="group"></a>
 ## Accessing the API
 The recommended method for gaining access to the API is via the target element. This can only be done *after* the `.qtip()` method has been previously
 called and the tooltip setup. For example:
@@ -25,7 +25,7 @@ the tooltip is rendered before attempting to access the API, otherwise it won't 
 var api = $('#qtip-apiTest').qtip('api');
 ```
 
-<a name="api.updating" data-type="group"></a>
+<a name="updating" data-type="group"></a>
 ## Update multiple API's
 You can call any API method (detailed [below](#methods)) on multiple tooltip APIs simply by passing the method name as the *first parameter* to the `.qtip()` method:
 ```js
@@ -51,8 +51,29 @@ $('.selector').each(function() {
 });
 ```
 
+<a name="dotnotation"></a>
+## Dot notation
+Dot notation is a specific format of [String](http://api.jquery.com/Types/#Sting) used to reference nested object attributes.
+```js
+// Example tooltip configuration object
+var config = {
+	id: 'sampletooltip',
+	content: {
+		text: 'Hi. I am a sample tooltip!',
+		title: {
+			text: 'Sample tooltip'
+		}
+	}
+};
+
+// Exampe dot notations
+api.get('id'); // Returns 'sampletooltip'
+api.get('content.text'); // Returns 'My content'
+api.get('content.title.text'); // Returns 'Sample tooltip'
+```
+
 ***
-<a name="api.methods" data-type="group"></a>
+<a name="methods" data-type="group"></a>
 # API Methods
 
 
@@ -73,27 +94,6 @@ Gets the current value of the specified option (represented in [dot notation](#d
 
 	</div>
 </div>
-
-<a name="dotnotation"></a>
-### Dot notation
-Dot notation is a specific format of [String](http://api.jquery.com/Types/#Sting) used to reference nested object attributes.
-```js
-// Example tooltip configuration object
-var config = {
-	id: 'sampletooltip',
-	content: {
-		text: 'Hi. I am a sample tooltip!',
-		title: {
-			text: 'Sample tooltip'
-		}
-	}
-};
-
-// Exampe dot notations
-api.get('id'); // Returns 'sampletooltip'
-api.get('content.text'); // Returns 'My content'
-api.get('content.title.text'); // Returns 'Sample tooltip'
-```
 
 ### Examples
 Grab the value of an individual API option:
@@ -373,7 +373,7 @@ api.destroy(); // Destroy immediately without hide effect
 
 
 
-<a name="api.properties" data-type="group"></a>
+<a name="properties" data-type="group"></a>
 # API Properties
 
 <a name="id"></a>
