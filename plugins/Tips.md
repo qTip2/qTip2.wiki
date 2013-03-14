@@ -52,10 +52,10 @@ to it visually, such as rgb(0,0,1) or #000001.
 ## style.tip.corner
 
 ### Values
-true, [&quot;Corner&quot;](../position#basics), false *(Default: true)*
+true, [&quot;Corner&quot;](../position#basic), false *(Default: true)*
 
 ### Overview
-Defines where in relation to the **tooltip** the speech bubble tip is applied. Check-out the [positioning docs](../position#basics) for a full set of corner strings.
+Defines where in relation to the **tooltip** the speech bubble tip is applied. Check-out the [positioning docs](../position#basic) for a full set of corner strings.
 
 ### Examples
 Let's create a regular qTip with a tip whose corner is inherited from the [position.my](../position#my) option:
@@ -102,10 +102,10 @@ $('.selector').qtip({
 ## style.tip.mimic
 
 ### Values
-[&quot;Corner&quot;](../position#basics), false *(Default: false)*
+[&quot;Corner&quot;](../position#basic), false *(Default: false)*
 
 ### Overview
-Used in conjunction with [style.tip.corner](#corner), this option overrides what corner type is rendered. Specifying a [corner string](../position#basics) here will
+Used in conjunction with [style.tip.corner](#corner), this option overrides what corner type is rendered. Specifying a [corner string](../position#basic) here will
 cause the tip to render as this corner type, regardless of its position in relation to the tooltip.
 
 You can also specify a single corner property e.g. &quot;left&quot; or &quot;center&quot;, which will cause the tip to inherit it's other properties from the corner string. This is
