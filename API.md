@@ -17,7 +17,7 @@ var tooltips = $('.selector').qtip({
 var api = tooltips.qtip('api');
 ```
 
-You can also gain access to the API via the tooltip element itself, ``with one important caveat``. Tooltips are lazy-loaded into the DOM, so you must ensure that
+You can also gain access to the API via the tooltip element itself, *with one important caveat*. Tooltips are lazy-loaded into the DOM, so you must ensure that
 the tooltip is rendered before attempting to access the API, otherwise it won't work. You'll also need to [assign an ID](./Core#id) so you can easily identify it.
 
 ```js
