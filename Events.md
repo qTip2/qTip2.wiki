@@ -2,7 +2,7 @@
 
 The events object determines the initial event handlers which are bound to the tooltip.
 
-<a name="binding"></a>
+<a name="events.binding" data-type="group"></a>
 ## Binding
 The API triggers several special events (detailed below) that allow you to bind multiple event handlers to a single qTip and react to certain events. For example,
 we can bind an event handler that will detect when the tooltip is moved, and update a div element with the tooltip coordinates:
