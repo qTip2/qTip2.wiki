@@ -51,7 +51,7 @@ $('.selector').qtip({
 Awesome! Binding multiple events is just as simple, and can be used on all the events listed below. Just make sure to **prepend your event name with *tooltip***
 when binding events manually.
 
-<a name="preventDefault" data-type="method"></a>
+<a name="events.preventDefault" data-type="method"></a>
 ## event.preventDefault()
 
 As is the case with regular events in JavaScript, you can use the event.preventDefault(); to prevent the default event from occurring. For example, within
@@ -72,7 +72,7 @@ $('.selector').qtip({
 This can be handy if you need some conditional logic that determines if the tooltip should show or not. Also be aware that
 **any of the event handlers can stop the default action**, not just the first one bound.
 
-<a name="originalEvent"></a>
+<a name="events.originalEvent"></a>
 ## event.originalEvent
 
 All of the events below are passed an event object as their first argument. Within this event object is another object
