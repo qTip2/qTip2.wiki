@@ -1,6 +1,6 @@
-# qTip<sup>2</sup> - Complete guide - Content
+# Content guide <font>Text? HTML? Learn how to use the different content types</font>
 
-qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your spefific scenario, but here's some basic examples to get you started
+qTip<sup>2</sup> supports the use of regular old browser text, as well as complex HTML, but what are the best ways of actually providing qTip<sup>2</sup> with the content? Element attributes? Hidden text? It really depends upon your specific scenario, but here's some basic examples to get you started
 
 <a name="this" data-type="group"></a>
 ## A note on "this" variable
