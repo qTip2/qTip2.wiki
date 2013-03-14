@@ -25,13 +25,11 @@ $('.selector').qtip({
 Styling the tip's background and border colours is done via CSS, not the options below. These are detected from the styles set on the *qtip-tip* element listed above. If
 no valid style can be found for the background or border colour properties, qTip will look for styles on specific elements, depending on what it's looking for:
 
-<a name="bordercolor"></a>
 #### border-color
 * qtip-tip element
 * qtip-titlebar element - If present and tip overlaps
 * qtip-content element
 
-<a name="bgcolor"></a>
 #### background-color
 * qtip-tip element
 * qtip-titlebar element - If present and tip overlaps
