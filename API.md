@@ -2,7 +2,7 @@
 
 The API features extensive methods and attributes for use with non-basic implementations, and relates well with the [Events](./Events) documnetation.
 
-<a name="access" data-type="group"></a>
+<a name="api.access" data-type="group"></a>
 ## Accessing the API
 The recommended method for gaining access to the API is via the target element. This can only be done *after* the `.qtip()` method has been previously
 called and the tooltip setup. For example:
@@ -25,7 +25,7 @@ the tooltip is rendered before attempting to access the API, otherwise it won't 
 var api = $('#qtip-apiTest').qtip('api');
 ```
 
-<a name="updating" data-type="group"></a>
+<a name="api.updating" data-type="group"></a>
 ## Simultaneously updating multiple API's
 You can call any API method (detailed [below](#methods)) on multiple tooltip APIs simply by passing the method name as the *first parameter* to the `.qtip()` method:
 ```js
