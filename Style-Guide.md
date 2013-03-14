@@ -1,4 +1,4 @@
-# qTip<sup>2</sup> - Complete guide - Styling
+# Styling guide <font>Learn how to customize your tooltips' appearance</font>
 
 <a name="style.html" data-type="group"></a>
 ## HTML structure
