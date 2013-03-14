@@ -1,6 +1,6 @@
-# qTip<sup>2</sup> - Plugins - Modal
+# Modal <font>Add modal backdrop support to qTip2</font>
 
-The modal plugin allows you to create tooltips which 'dim' the rest of the page when shown, drawing users attention. This is quite useful as a  simple replacement for plugins such as
+The modal plugin allows you to create tooltips which 'dim' the rest of the page when shown, drawing users attention. This is quite useful as a simple replacement for plugins such as
 [ThickBox](http://jquery.com/demo/thickbox/) and [jQuery UI Dialog](http://jqueryui.com/demos/dialog/)
 
 <a name="elements"></a>
