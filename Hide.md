@@ -9,7 +9,7 @@ tooltip when anything other then the tooltip is clicked.
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I\'ll hide when you click anywhere else on the document',
+		text: 'I\'ll hide when you click anywhere else on the document'
 	},
 	hide: {
 		event: 'unfocus'
@@ -37,7 +37,7 @@ This example will cause the first H1 element to hide the tooltip when the [hide.
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'You hovered over the first H1 element on the document. Well done you!',
+		text: 'You hovered over the first H1 element on the document. Well done you!'
 	},
 	hide: {
 		target: $('h1:first')
@@ -50,7 +50,7 @@ We can also cause the tooltip to close if multiple elements are moused over e.g.
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'If you mouse over a header element, I\'ll hide!',
+		text: 'If you mouse over a header element, I\'ll hide!'
 	},
 	show: {
 		ready: true
@@ -85,7 +85,7 @@ The below example will cause the tooltip to be hidden when the target element is
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I get hidden on click',
+		text: 'I get hidden on click'
 	},
 	hide: {
 		event: 'click'
@@ -98,7 +98,7 @@ You can also specify multiple events using a space separated string. This exampl
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I get hidden on click or when you mouseout my hide.target',
+		text: 'I get hidden on click or when you mouseout my hide.target'
 	},
 	hide: {
 		event: 'click mouseleave'
@@ -129,7 +129,7 @@ This tooltip will only hide after hovering the [hide.target](#target) for 1000ms
 ```js
 $('.selector').qtip({
 	content: {
-		text: 'I have a longer delay then default qTips',
+		text: 'I have a longer delay then default qTips'
 	},
 	hide: {
 		delay: 1000
