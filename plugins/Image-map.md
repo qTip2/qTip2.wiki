@@ -1,4 +1,4 @@
-# qTip<sup>2</sup> - Plugins - Imagemap
+# Image map <font>Add `<area>` and `<map>` support to qTip2's positioning system</font>
 
 The imagemap plugin adds additional positioning logic for &lt;map&gt; and &lt;area&gt; elements, allowing you to use qTips special [corner positioning](../position) system with your imagemaps.
 
