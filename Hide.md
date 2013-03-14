@@ -76,7 +76,7 @@ $('.selector').qtip({
 "String", false *(Default: "mouseleave")*
 
 ### Overview
-Event(s) which will trigger the tooltip to be hidden. All possible values are documented under jQuery's (Event bind())(http://docs.jquery.com/Events/bind#typedatafn) documentation.
+Event(s) which will trigger the tooltip to be hidden. All possible values are documented under jQuery's [Event bind()](http://docs.jquery.com/Events/bind#typedatafn) documentation.
 Multiple, space separated events are supported.
 
 ### Examples
