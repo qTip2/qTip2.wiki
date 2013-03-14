@@ -1,4 +1,4 @@
-# qTip<sup>2</sup> - Plugins - Viewport
+# Viewport <font>Smart positioning to keep tooltips within the Viewport</font>
 
 The Viewport plugin allows your qTip's to adjust their positioning to keep within a specified viewport i.e. a DOM element.
 
