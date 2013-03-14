@@ -1,9 +1,8 @@
 # qTip<sup>2</sup> - Plugins - Imagemap
 
-The imagemap plugin adds additional positioning logic for &lt;map&gt; and &lt;area&gt; elements, allowing you to use qTips special [corner positioning](../position)
-system with your imagemaps.
+The imagemap plugin adds additional positioning logic for &lt;map&gt; and &lt;area&gt; elements, allowing you to use qTips special [corner positioning](../position) system with your imagemaps.
 
-<a name="imagemap.usage"></a>
+<a name="imagemap.usage" data-type="group"></a>
 ## Usage
 This particular plugin requires no additional user configuration. In order to utilise it, simply make sure you have it included in your qTip build and make sure that you point your jQuery selector to
 the &lt;area&gt; elements, **NOT the &lt;map&gt; element!** For example:
