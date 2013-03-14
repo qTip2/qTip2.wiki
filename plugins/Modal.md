@@ -72,7 +72,7 @@ If this isn't already present in your CSS file you'll need to add it manually.
 ## $.fn.qtip.plugins.modal.zindex
 
 ### Value
-14800
+`14800`
 
 ### Overview
 Determines the base z-index of all modal qTips on the page of which no modal qTip z-index will drop below.
@@ -95,7 +95,7 @@ $.fn.qtip.plugins.modal.zindex = 20000;
 ## $.fn.qtip.plugins.modal.focusable
 
 ### Value
-['a[href]', 'area[href]', 'input', 'select', 'textarea', 'button', 'iframe', 'object', 'embed', '[tabindex]', '[contenteditable]']
+`['a[href]', 'area[href]', 'input', 'select', 'textarea', 'button', 'iframe', 'object', 'embed', '[tabindex]', '[contenteditable]']`
 
 ### Overview
 An array of selectors used to determine which elements are considered "focusable" within the tooltip, for use with the [stealfocus](#stealfocus) option.
