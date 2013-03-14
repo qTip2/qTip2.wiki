@@ -68,44 +68,39 @@ If this isn't already present in your CSS file you'll need to add it manually.
 **Note:** If you need to adjust the **opacity** of the overlay, change the inner div's properties, *not the #qtip-overlay element*.
 
 ***
-<a name="global"></a>
-## Global properties
-
 <a name="global-zindex"></a>
-### $.fn.qtip.plugins.modal.zindex
+## $.fn.qtip.plugins.modal.zindex
 
-#### Value
+### Value
 14800
 
-#### Overview
+### Overview
 Determines the base z-index of all modal qTips on the page of which no modal qTip z-index will drop below.
 
-#### Examples
+### Examples
 If you're using another plugin that happens to use a higher z-index than the default, increase it a little:
 ```js
 // Now your qTip's appear above the other plugin elements, yipeee!
 $.fn.qtip.plugins.modal.zindex = 20000;
 ```
 
-#### See also
+### See also
 * [$.fn.qtip.zindex](../global#zindex)
 
-#### Notes
+### Notes
 * Try to make sure this value stays below that of the [$.fn.qtip.zindex](../global#zindex) property to prevent rendering issues.
 * Updating this option **after** you've already created some tooltips can have some pretty weird after-effects!
 
-
-<br />
 <a name="global-focusable"></a>
-### $.fn.qtip.plugins.modal.focusable
+## $.fn.qtip.plugins.modal.focusable
 
-#### Value
+### Value
 ['a[href]', 'area[href]', 'input', 'select', 'textarea', 'button', 'iframe', 'object', 'embed', '[tabindex]', '[contenteditable]']
 
-#### Overview
+### Overview
 An array of selectors used to determine which elements are considered "focusable" within the tooltip, for use with the [stealfocus](#stealfocus) option.
 
-#### See also
+### See also
 * [modal.stealfocus](#stealfocus)
 
 ----------------------
