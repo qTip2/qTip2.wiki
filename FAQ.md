@@ -1,4 +1,4 @@
-# FAQ
+# FAQ <font>Frequently asked questions</font>
 
 ## What do donations go towards?
 Donations are used to keep the hosting company happy with regular payments and help to keep me on my feet while I develop
