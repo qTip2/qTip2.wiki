@@ -14,20 +14,20 @@ Holds all the default qTip<sup>2</sup> values inherited by your .qtip() calls.
 
 ```js
 $.fn.qtip.defaults = {
-	prerender: false,
-	id: false,
-	overwrite: true,
-	suppress: true,
+	prerender: false, // Render tooltip HTML on $(document).ready()
+	id: false, // Incremental numerical ID used by default
+	overwrite: true, // Overwrite previous tooltips on this element
+	suppress: true, // Translate 'title' to 'oldtitle' attribute (prevent browser tooltip)
 	content: {
-		text: true,
-		attr: 'title',
+		text: true, // Use attribute 
+		attr: 'title', // Grab text from 'title' attribute
 		title: {
-			text: false,
-			button: false
+			text: false, // No title by default
+			button: false // No button by default
 		},
 		ajax: { // Requires AJAX plugin
-			once: true,
-			loading: true
+			once: true, // Grab AJAX content only once by default
+			loading: true // Show tooltip whilst AJAX is loading
 		}
 	},
 	position: {
