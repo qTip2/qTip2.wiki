@@ -43,7 +43,6 @@ If no valid style can be found on any of these elements, the initially detected 
 property, which can be used to override the detected CSS border-width.
 
 ***
-<a name="000000"></a>
 ### #000000 = Invalid style!
 Since, by default, most browsers default to using pure black (rgb(0,0,0), #000 etc.) as the default colour, if qTip<sup>2</sup> detects
 this it will look elsewhere for the styles as listed above. If you need to use pure black, the best work around is to use something very close
