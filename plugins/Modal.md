@@ -127,7 +127,7 @@ $('.selector').qtip({
 		my: 'center',
 		at: 'center',
 		target: $(document.body)
-	}
+	},
 	show: {
 		modal: {
 			on: true
@@ -186,7 +186,7 @@ $('.selector').qtip({
 		my: 'center',
 		at: 'center',
 		target: $(document.body)
-	}
+	},
 	show: {
 		modal: {
 			on: true,
@@ -231,7 +231,7 @@ $('.selector').qtip({
 		my: 'center',
 		at: 'center',
 		target: $(document.body)
-	}
+	},
 	show: {
 		modal: {
 			on: true,
@@ -280,7 +280,7 @@ Let's create a modal tooltip whos overlay fades in to a custom opacity
 $('.selector').qtip({
 	content: {
 		text: 'I\'m a model tooltip with a custom overlay opacity'
-	}
+	},
 	show: {
 		modal {
 			on: true,
