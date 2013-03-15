@@ -147,9 +147,9 @@ $('.selector').qtip({
 		my: 'center',
 		at: 'center',
 		target: $(document.body)
-	}
+	},
 	show: {
-		modal: true // Omit the object and set ti to true as short-hand
+		modal: true // Omit the object and set it to true as short-hand
 	}
 });
 ```
