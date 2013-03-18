@@ -1,5 +1,22 @@
 # Shorthand options <font>Make life easier with shorthand mappings</font>
 
+## Example
+qTip2 supports multiple *shorthand notations*, which allow you to write certain options in a more compact manor. For example, these two are equivalent:
+
+```js
+$('.selector').qtip({
+	content: 'My content'
+});
+```
+```js
+$('.selector').qtip({
+	content: {
+		text: 'My content'
+	}
+});
+```
+As you can see, this allows you to remove the need for the additional object syntax, but means **you cannot set any of the other content options**. Bare this in mind when using this notation!
+
 ## Complete list
 
 ```js
