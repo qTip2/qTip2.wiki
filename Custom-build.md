@@ -3,7 +3,7 @@
 <a name="custom-build.prerequisites" data-type="group"></a>
 ## What you need
 
-In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt(https://github.com/cowboy/grunt), [grunt-contrib](https://github.com/gruntjs/grunt-contrib) and [grunt-text-replace](https://github.com/yoniholmes/grunt-text-replace).
+In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt](https://github.com/cowboy/grunt), [grunt-contrib](https://github.com/gruntjs/grunt-contrib) and [grunt-text-replace](https://github.com/yoniholmes/grunt-text-replace).
 
 ### Installing Node.js
 Head over to [http://nodejs.org/](http://nodejs.org/) to grab the OS-specific installer for Node.js and the Node Package Manager.
