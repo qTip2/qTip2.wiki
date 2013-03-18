@@ -55,7 +55,7 @@ $('.selector').qtip({
 What about tooltips which use content within another plugin? I can't give exact details, because every plugin provides (or should anyway!) different callbacks, but basically you'll normally need to find an equivalent to qTip2's render callback, and nest your qTip call within it.
 
 <a name="integration.examples" data-type="group"></a>
-## jQuery [Validation plugin](http://bassistance.de/jquery-plugins/jquery-plugin-validation/)
+### jQuery [Validation plugin](http://bassistance.de/jquery-plugins/jquery-plugin-validation/)
 
 ```js
 $('form').validate({
@@ -73,7 +73,7 @@ $('form').validate({
 ```
 
 <a name="integration.examples" data-type="group"></a>
-## [FullCalendar](http://arshaw.com/fullcalendar/)
+### [FullCalendar](http://arshaw.com/fullcalendar/)
 
 ```js
 $('#calendar').fullCalendar({
@@ -85,7 +85,7 @@ $('#calendar').fullCalendar({
 ```
 
 <a name="integration.examples" data-type="group"></a>
-## [jMonthCalendar](http://www.bytecyclist.com/projects/jmonthcalendar/)
+### [jMonthCalendar](http://www.bytecyclist.com/projects/jmonthcalendar/)
 
 ```js
 $.jMonthCalendar.Initialize(
