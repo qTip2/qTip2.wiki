@@ -18,7 +18,7 @@ $('.selector').qtip({
 As you can see, this allows you to remove the need for the additional object syntax, but means **you cannot set any of the other content options**. Bare this in mind when using this notation!
 
 ## Complete list
-
+On the left is the shorthand notation, and on the right what it maps to in full notation.
 ```js
 // Core
 metadata: value, // metadata: { type: value }
