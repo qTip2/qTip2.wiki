@@ -5,25 +5,12 @@
 
 <a name="integration.wordress" data-type="group"></a>
 ### Wordpress
-If you're using Wordpress, qTip needs some special loving to get it working nicely on your blog.
-
-First off, Wordpress currently includes jQuery 1.3.2, which is no longer supported in qTip 2.x. You'll need to include tell Wordpress to use the latest jQuery script instead (1.4.2 as of this writing). This handy snippet updates Wordpress's jquery script to the newest possible version:
-
-```php
-<?php
-// Source: http://www.wprecipes.com/how-to-use-jquery-1-4-by-default-on-your-wordpress-blog
-if(!is_admin()){
-	wp_deregister_script('jquery');
-	wp_register_script('jquery', ("http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js"), false, '');
-}
-?>
-
-Then, you'll need to use Wordpress's wp_enqeueue_script function to load qTip into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
+You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
 
 ```php
 <?php
 // Source: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
-wp_enqueue_script('qtip', 'path/to/jquery.qtip-2.0.0.pack.js', array('jquery'), false, true);
+wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, true);
 ?>
 ```
 
