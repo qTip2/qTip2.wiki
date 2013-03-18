@@ -1,7 +1,10 @@
 # Integration <font>Learn how to use qTip2 with other plugins</font>
 
+<a name="integration.php" data-type="group"></a>
+## PHP Frameworks
+
 <a name="integration.wordress" data-type="group"></a>
-## Wordpress
+### Wordpress
 If you're using Wordpress, qTip needs some special loving to get it working nicely on your blog.
 
 First off, Wordpress currently includes jQuery 1.3.2, which is no longer supported in qTip 2.x. You'll need to include tell Wordpress to use the latest jQuery script instead (1.4.2 as of this writing). This handy snippet updates Wordpress's jquery script to the newest possible version:
@@ -31,7 +34,7 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 ```
 
 <a name="integration.drupal" data-type="group"></a>
-## Drupal (v6-7)
+### Drupal (v6-7)
 Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
 
 
