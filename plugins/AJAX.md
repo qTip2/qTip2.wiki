@@ -1,7 +1,6 @@
 # AJAX <font>Add <a href="http://api.jquery.com/jQuery.ajax/">$.ajax</a> functionality to qTip2's <a href="/options">options</a></font>
 
-The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content.
-This is especially useful in conjunction with the [Modal plugin](./modal) to create modal dialogues with minimal effort, such as login forms.
+The AJAX plugin extends your content options allowing you to use jQuery's built-in AJAX functionality to retrieve remote content. This is especially useful in conjunction with the [Modal plugin](./modal) to create modal dialogues with minimal effort, such as login forms.
 
 <a name="basics"></a>
 ## Basics
@@ -51,10 +50,7 @@ $('.selector').qtip({
 
 <a name="html"></a>
 ## HTML
-Now that we know how to setup our basic AJAX call, let's look at the different types of data that can be returned, and how to deal with them. First up is the HTML content.This is the simplest of the lot, since the HTML is simply appended to the tooltip contents.
-
-All you have to do is supply the URL and request type, as well as any data you need to send along with the request, and the returned data automatically replaces the tooltip contents.
-If an error occurs during the response, the tooltip contents are replaced with a description of the error that occurred.
+The default. All you have to do is supply the URL and request type, as well as any data you need to send along with the request, and the returned data automatically replaces the tooltip contents. If an error occurs during the response, the tooltip contents are replaced with a description of the error that occurred.
 
 ### Using a selector to grab particular elements
 Just like the [jQuery.load](http://api.jquery.com/load/#loading-page-fragments) method you can *specify a custom selector after the URL*, delimited by a space, in order to only *return a particular sub-set of elements from the page*!. For example:
