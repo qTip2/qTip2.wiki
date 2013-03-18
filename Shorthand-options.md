@@ -28,11 +28,13 @@ metadata: value, // metadata: { type: value }
 // Content
 content: value, // content: { text: value }
 content: { title: value }, // content: { title: { text: value } }
+content: { ajax: 'string' }, // content: { ajax: { url: 'string' } }
 
 // Positioning
 position: 'string', // position: { my: 'string', at: 'string' }
 
 // Hide and show
+show: true, // show: { ready: true }
 show: 'string', // show: { event: 'string' }
 hide: 'string', // hide: { event: 'string' }
 show: $('.selector'), // show: { target: $('.selector') }
