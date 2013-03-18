@@ -97,7 +97,7 @@ $('.selector').qtip({
 However, *please note* that the **`.qtip` class has a default `max-width: 280px;` style that will limit the width!**
 
 <a name="style.themeroller" data-type="group"></a>
-## Using [jQuery UI](http://jqueryui.com) Themeroller class
+## Using [Themeroller](http://jqueryui.com/themeroller) classes
 
 qTip2 has full support for jQuery UI Themeroller styles, and is controlled on a per-tooltip basis (disabled by default) using the `style.widget` property.
 
