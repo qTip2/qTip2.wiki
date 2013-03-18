@@ -32,7 +32,7 @@ You can also create each individually using these commands:
 grunt clean			# Clean up the dist/ directory
 grunt basic			# Build qTip2 with no plugins included
 grunt css 			# Build CSS files
-grunt compress		# Generate a zip of the dist/ directory
+grunt compress			# Generate a zip of the dist/ directory
 ```
 
 To build and test the source code against JSLint type this:
