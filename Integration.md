@@ -30,6 +30,10 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 <?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
 ```
 
+<a name="integration.drupal" data-type="group"></a>
+## Drupal (v6-7)
+Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
+
 
 <a name="integration.jsplugins" data-type="group"></a>
 ## JavaScript plugins
