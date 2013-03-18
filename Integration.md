@@ -1,3 +1,4 @@
+# Integration <font>Learn how to use qTip2 with other plugins</font>
 
 <a name="integration.wordress" data-type="group"></a>
 ## Wordpress
