@@ -1,6 +1,6 @@
 # Shorthand options <font>Make life easier with shorthand mappings</font>
 
-<a name="examples" data-type="group"></a>
+<a name="shorthand-options.examples" data-type="group"></a>
 ## Examples
 qTip2 supports multiple *shorthand notations*, which allow you to write certain options in a more compact manor. For example, these two are equivalent:
 
@@ -18,7 +18,7 @@ $('.selector').qtip({
 ```
 As you can see, this allows you to remove the need for the additional object syntax, but means **you cannot set any of the other content options**. Bare this in mind when using this notation!
 
-<a name="list" data-type="group"></a>
+<a name="shorthand-options.list" data-type="group"></a>
 ## Complete list
 On the left is the shorthand notation, and on the right what it maps to in full notation.
 ```js
