@@ -42,6 +42,7 @@ you can use them throughout your application. Heres a listing:
 .qtip-blue{} /* Informative blue style */
 
 /* CSS3 styles */
+.qtip-rounded{} /* CSS3 border-radius class for applying rounded corners to your tooltips */
 .qtip-shadow{} /* CSS3 box-shadow class for applying shadows to your tooltips */
 .qtip-bootstrap{} /* Twitter Bootstrap style */
 .qtip-youtube{} /* Google's new YouTube style  */
