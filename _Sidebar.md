@@ -1,5 +1,3 @@
-Welcome to the qTip<sup>2</sup> wiki. Take a look at the various guides and documentation below
-
 <a name="guides"></a>
 ## Guides
 1. [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
