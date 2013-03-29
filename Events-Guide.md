@@ -98,7 +98,7 @@ There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .
 
 ```js
 // We'll encapsulate our .qtip() call in your .live() handler method
-$('.selector').on('mouseover', '.selector', function(event) {
+$(document).on('.selector', 'mouseover', function(event) {
 	// Bind the qTip within the event handler
 	$(this).qtip({
 		overwrite: false, // Make sure the tooltip won't be overridden once created
