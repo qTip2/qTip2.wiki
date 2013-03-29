@@ -97,7 +97,7 @@ Now you've seen qTip2 isn't just limited to creating regular old tooltips, but c
 There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .live() and .delegate()… so why should qTip2 be any exception? Well thankfully for you it isn't! To understand how to use these special event delegation techniques, it's best to simply dive into a code example and explain exactly what's happening:
 
 ```js
-// We'll encapsulate our .qtip() call in your .live() handler method
+// We'll encapsulate our .qtip() call in your .on() handler method
 $(document).on('.selector', 'mouseover', function(event) {
 	// Bind the qTip within the event handler
 	$(this).qtip({
