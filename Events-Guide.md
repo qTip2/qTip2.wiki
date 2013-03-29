@@ -92,8 +92,8 @@ $('.selector').qtip({
 
 Now you've seen qTip2 isn't just limited to creating regular old tooltips, but can be used in some pretty interesting ways. The worlds your oyster… so go out and play! But make sure to write about it when you make something cool, and tell us where!
 
-
-## Delegation (.on() / live() / .delegate())
+<a name="events.delegation" data-type="group"></a>
+## Delegation <font>.on() / live() / .delegate()</font>
 There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .live() and .delegate()… so why should qTip2 be any exception? Well thankfully for you it isn't! To understand how to use these special event delegation techniques, it's best to simply dive into a code example and explain exactly what's happening:
 
 ```js
