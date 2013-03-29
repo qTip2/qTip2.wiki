@@ -98,7 +98,7 @@ There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .
 
 ```js
 // We'll encapsulate our .qtip() call in your .live() handler method
-$('.selector').live('mouseover', function(event) {
+$('.selector').on('mouseover', '.selector', function(event) {
 	// Bind the qTip within the event handler
 	$(this).qtip({
 		overwrite: false, // Make sure the tooltip won't be overridden once created
@@ -135,8 +135,8 @@ $(this).qtip({
 	overwrite: false, // Make sure the tooltip won't be overridden once created
 	content: 'I get bound to all my selector elements, past, present and future!',
 	show: {
-		event: event.type, // Use the same show event as the one that triggered the event handler
-		ready: true // Show the tooltip as soon as it's bound, vital so it shows up the first time you hover!
+		event: event.type, // Use the same show event as triggered event handler
+		ready: true // Show the tooltip immediately upon creation
 	}
 }, event); // Pass through our live event to qTip
 ```
