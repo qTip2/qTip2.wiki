@@ -1,3 +1,5 @@
+[View the docs fully formatted](http://qtip2.com/guides)
+
 ## Guides
 * [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
 * [Content types](https://github.com/Craga89/qTip2/wiki/Content-Guide)
