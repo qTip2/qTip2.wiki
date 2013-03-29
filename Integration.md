@@ -25,15 +25,12 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
 
 
-<a name="integration.jsplugins" data-type="group"></a>
-## JavaScript plugins
+<a name="integration.within" data-type="group"></a>
+## Plugins inside qTip2
 
 qTip2 uses a method known as "lazy-loading", which basically means that it only creates your tooltips on demand, not on page load (unless [prerender](./core#prerender) is `true`!). This means the tooltip HTML, and therefore the contents of the tooltip, won't be available on `$(document).ready()`, so `.bind()` calls won't work! So...
 
-<a name="integration.within" data-type="group"></a>
-### Plugins inside the tooltip
-
-If you're wanting to inject something dynamic into the tooltip content, say for example, add some fancybox links inside it, you'll need to nest your other plugin(s) initialisation within the render event callback:
+If you're wanting to inject something dynamic into the tooltip content, say for example, add some fancybox links inside it, you'll need to nest your other plugin(s) initialisation within the render event callback
 
 ```js
 $('.selector').qtip({
@@ -51,8 +48,8 @@ $('.selector').qtip({
 });
 ```
 
-<a name="integration.examples" data-type="group"></a>
-### Tooltip inside plugins
+<a name="integration.outside" data-type="group"></a>
+## qTip2 inside plugins
 What about tooltips which use content within another plugin? I can't give exact details, because every plugin provides (or should anyway!) different callbacks, but basically you'll normally need to find an equivalent to qTip2's render callback, and nest your qTip call within it.
 
 ### jQuery [Validation plugin](http://bassistance.de/jquery-plugins/jquery-plugin-validation/)
