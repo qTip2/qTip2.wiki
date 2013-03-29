@@ -141,7 +141,7 @@ $(this).qtip({
 }, event); // Pass through our live event to qTip
 ```
 
-To make sure our tooltips aren't re-created when the DOM is updated, we make sure our `overwrite` option is set to `false`. This is especially vital when using the `[$.ajax](./ajax)` functionality. Next we setup our `show.event` to use the same `event.type` as the original `.live()` handler. This isn't required, but it's shorter than writing out our 'mouseover' string twice, and it minifies better!
+To make sure our tooltips aren't re-created when the DOM is updated, we make sure our `overwrite` option is set to `false`. This is especially vital when using the [$.ajax](./ajax) functionality. Next we setup our `show.event` to use the same `event.type` as the original `.live()` handler. This isn't required, but it's shorter than writing out our 'mouseover' string twice, and it minifies better!
 
 Also, `show.ready` option should be `true`, which causes the tooltip to render and show as soon as the `.qtip()` method is called. This is vital, as otherwise the qTip will *only show up on subsequent event triggers*, not the initial one! Also, remember to pass the `event` object as the second `.qtip()` parameter, otherwise certain [positioning](./position) stuff won't work as expected!
 
