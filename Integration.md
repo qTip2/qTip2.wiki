@@ -70,18 +70,6 @@ $('form').validate({
 ```
 
 <a name="integration.examples" data-type="group"></a>
-### [FullCalendar](http://arshaw.com/fullcalendar/)
-
-```js
-$('#calendar').fullCalendar({
-	viewDisplay: function() {
-		// qTip call
-		$('.fc-event', this).qtip();
-	}
-});
-```
-
-<a name="integration.examples" data-type="group"></a>
 ### [jMonthCalendar](http://www.bytecyclist.com/projects/jmonthcalendar/)
 
 ```js
