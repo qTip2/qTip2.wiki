@@ -145,4 +145,12 @@ To make sure our tooltips aren't re-created when the DOM is updated, we make sur
 
 Also, `show.ready` option should be `true`, which causes the tooltip to render and show as soon as the `.qtip()` method is called. This is vital, as otherwise the qTip will *only show up on subsequent event triggers*, not the initial one! Also, remember to pass the `event` object as the second `.qtip()` parameter, otherwise certain [positioning](./position) stuff won't work as expected!
 
-Finally, we remove the `title` attribute and store it in the `oldtitle` attribute, so we don't get any of the default browser tooltips showing up. And that's it!
+### Remove `title`
+Finally, we remove the `title` attribute and store it in the `oldtitle` attribute, so we don't get any of the default browser tooltips showing up.
+```js
+// Store our title attribute in 'oldtitle' attribute instead
+.each(function(i) {
+    $.attr(this, 'oldtitle', $.attr(this, 'title'));
+    this.removeAttribute('title');
+});
+```
