@@ -49,8 +49,8 @@ Copyright (c) 2012 Craig Michael Thompson. Licensed under the MIT, GPL licenses.
 ## Special thanks
 Big shout-out to ["Cowboy" Ben Alman][cowboy] for providing the [grunt][grunt] build system used by qTip<sup>2</sup>
 
-[min]: http://qtip2.com/v/stable/jquery.qtip.min.js
-[max]: http://qtip2.com/v/stable/jquery.qtip.js
+[min]: http://qtip2.com/v/nightly/jquery.qtip.min.js
+[max]: http://qtip2.com/v/nightly/jquery.qtip.js
 
 [dist]: http://qtip2.com/v/nightly
 [wiki]: /Craga89/qTip2/wiki
