@@ -3,19 +3,15 @@
 <a name="custom-build.prerequisites" data-type="group"></a>
 ## What you need
 
-In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt](https://github.com/cowboy/grunt), [grunt-contrib](https://github.com/gruntjs/grunt-contrib) and [grunt-text-replace](https://github.com/yoniholmes/grunt-text-replace).
+In order to build qTip<sup>2</sup>, you need to have Node.js 0.7 or later, [grunt](https://github.com/cowboy/grunt) and [grunt-cli](https://github.com/gruntjs/grunt-cli).
 
 ### Installing Node.js
 Head over to [http://nodejs.org/](http://nodejs.org/) to grab the OS-specific installer for Node.js and the Node Package Manager.
 
 ### Installing grunt
-1. Test that grunt is installed globally by running `grunt --version` at the command-line.
-2. If grunt isn't installed globally, run `npm install -g grunt` to install the latest version. _You may need to run `sudo npm install -g grunt`._
-3. From the root directory of this project, run `npm install` to install the project's dependencies.
-
-### Installing grunt-contrib and grunt-text-replace
-1. run `npm install grunt-contrib` to install the latest version.
-2. run `npm install grunt-text-replace` to install the latest version.
+1. Test that grunt-cli is installed globally by running `grunt --version` at the command-line.
+2. If grunt isn't installed globally, run `npm install -g grunt-cli` to install the latest version. _You may need to run it using `sudo`._
+3. From the root directory of this project, run `npm install` to install the needed dependancies.
 
 <a name="custom-build.build" data-type="group"></a>
 ## Building qTip<sup>2</sup>
@@ -29,16 +25,16 @@ grunt
 You can also create each individually using these commands:
 
 ```bash
-grunt clean			# Clean up the dist/ directory
-grunt basic			# Build qTip2 with no plugins included
-grunt css 			# Build CSS files
-grunt compress			# Generate a zip of the dist/ directory
+grunt clean	# Clean up the dist/ directory
+grunt basic	# Build qTip2 with no plugins included
+grunt css 	# Build CSS files
+grunt all	# Build qTip2 twice, with no plugins and all plugins
 ```
 
-To build and test the source code against JSLint type this:
+To build and test the source code against JSHint/CSSLint, type this:
 
 ```bash
-grunt lint
+grunt dev
 ```
 
 Finally, you can remove all the built files using the command:
