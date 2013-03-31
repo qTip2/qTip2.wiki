@@ -27,7 +27,7 @@ Otherwise, if you prefer to use a [CDN] [wikipedia-cdn], you can now find qTip<s
 
 ### Bleeding edge
 You can grab the latest and greatest qTip<sup>2</sup> nightly from the [here][dist] and get started quickly.
-Download the [production version][min] or the [development version][max].
+Download the [minified version][min] or the [non-minified version][max].
 
 ### Custom builds
 You can also build your own qTip<sup>2</sup> script that includes select [plugins][plugins] and [styles][style] to reduce the overall file size and remove features
