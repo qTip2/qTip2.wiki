@@ -28,16 +28,18 @@ You can also bind callbacks outside the qTip2 call, again using a regular bind. 
 
 ```js
 $('.selector').qtip({
-	prerender: true, // Pre-render on document.ready
+	id: 'multibind', // Give it an ID of 'qtip-multibind' for easy reference
+	prerender: true, // Pre-render tooltip HTML on document.ready
 	content: 'Multiple callbacks... mmm...',
 	events: {
-		show: function(event, api) { $('.selector').addClass('show'); }
-	},
-	style: 'ui-tooltip-multibind' // Let's assign a unique class so we can select the tooltips easily
+		show: function(event, api) {
+			$('.selector').addClass('show');
+		}
+	}
 });
  
 // And here's our extra non-qTip-call bind, using our assigned class as a selector
-$('.ui-tooltip-multibind').bind('tooltipshow', function() {
+$('#qtip-multibind').bind('tooltipshow', function() {
 	$('.selector').removeClass('active');
 });
 ```
