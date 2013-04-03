@@ -134,8 +134,10 @@ $('[data-url]').qtip({
 });
 ```
 
-If you'd like the tooltip to continually **retrieve the URL's contents upon each successive show** event, you can slightly alter the signature of the anonymous function, as below. 
+<a name="content.ajax.continuous" data-type="group"></a>
+### Grab content continuously <font>Update the content each time the tooltip is shown</font>
 
+If you'd like the tooltip to continually **retrieve the URL's contents upon each successive show** event, you can slightly alter the signature of the anonymous function, as below. 
 
 ```js
 $('[data-url]').qtip({
@@ -158,3 +160,71 @@ $('[data-url]').qtip({
 	}
 });
 ```
+
+
+<a name="content.json" data-type="group"></a>
+## JSON
+Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is basically a fancy way of saying a JavaScript object.
+
+Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP](http://php.net) provide ways of encoding their native data structures into JSON syntax. Once you have your JSON being spat out correctly (example below), take a look at how to retrieve and use the JSON using qTip:
+
+```js
+/* JSON string returned by the server */
+{
+	"person": {
+		"firstName": "Craig",
+		"lastName": "Thompson",
+		"gender": "Male",
+		"dob": "14/09/19??",
+		"country": "United Kingdom"
+	},
+	"job": {
+		"title": "Web Developer",
+		"company": "craigsworks",
+		"since": 2007
+	},
+	"specialities": [
+		"JavaScript", "jQuery", "CSS",
+		"(X)HTML", "PHP", "MySQL"
+	]
+}
+```
+
+```js
+/* qTip2 call below will grab this JSON and use the firstName as the content */
+$('.selector').qtip({
+	content: {
+		text: function(event, ) {
+			$.ajax({
+				url: '/path/to/json/output', // URL to the JSON file
+				type: 'GET', // POST or GET
+				dataType: 'json', // Tell it we're retrieving JSON
+				data: {
+					id: $(this).attr('id') // Pass through the ID of the current element matched by '.selector'
+				},
+			})
+			.done(function(content) {
+				/* Process the retrieved JSON object
+				 *    Retrieve a specific attribute from our parsed
+				 *    JSON string and set the tooltip content.
+				 */
+				var content = 'My name is ' + data.person.firstName;
+
+				// Now we set the content manually (required!)
+				api.set('content.text', content);
+			})
+			.fail(function(xhr, status, error) {
+				// Upon failure... set the tooltip content to the status and error value
+				api.set('content.text', status + ': ' + error);
+			});
+
+			return 'Loading...', // Set some initial loading text
+		}
+	}
+});
+```
+
+As you can see, processing the data is very simple. We take the parsed JSON string returned from the server, use its attributes to create the
+new [content](../content#text) of the tooltip, and call the API's [set](../api#set) method to replace the tooltip contents with it. Easy peasy!
+
+**Note:** Unfortunately, the [dataFilter](http://api.jquery.com/jQuery.ajax) callback cannot be used to filter the JSON **object** like in the [HTML](#html) example above, only the unparsed JSON **string**.
