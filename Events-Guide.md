@@ -44,14 +44,14 @@ $('.ui-tooltip-multibind').bind('tooltipshow', function() {
 
 <a name="events.stop" data-type="group"></a>
 ## Stopping events
-Stopping the event before it's outcome occurs… possible? Sure! Just like regular events assigned using `.bind()` or `.delegate()`, using the `[event.preventDefault()](./events#preventDefault)` method will cause the event to be stopped e.g. not proceed or 'bubble'. This is similar to the old 1.x before callbacks. Example:
+Stopping the event before it's outcome occurs… possible? Sure! Just like regular events assigned using `.bind()` or `.delegate()`, using the [event.preventDefault()](./events#preventDefault) method will cause the event to be stopped e.g. not proceed or 'bubble'. This is similar to the old 1.x before callbacks. Example:
 
 ```js
 $('.selector').qtip({
 	content: 'Multiple callbacks... mmm...',
 	events: {
 		show: function(event, api) {
-			// Only show the tooltip is say... an element is also visible
+			// Only show the tooltip if say... an element is also visible
 			if($('.selector').is(':hidden')) {
 				// IE might throw an error calling preventDefault(), so use a try/catch block.
 				try { event.preventDefault(); } catch(e) {}
