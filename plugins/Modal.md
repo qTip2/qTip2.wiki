@@ -177,10 +177,8 @@ Let's modify our login tooltip so you can only hide the tooltip by clicking the 
 $('.selector').qtip({
 	content: {
 		text: $('#LoginForm'),
-		title: {
-			text: 'Login',
-			button: true
-		}
+		text: 'Login',
+		button: true
 	},
 	position: {
 		my: 'center',
@@ -222,10 +220,8 @@ Let's modify our login tooltip so you can only hide it by clicking the title but
 $('.selector').qtip({
 	content: {
 		text: $('#LoginForm'),
-		title: {
-			text: 'Login',
-			button: true
-		}
+		text: 'Login',
+		button: true
 	},
 	position: {
 		my: 'center',

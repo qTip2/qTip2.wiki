@@ -60,16 +60,14 @@ var config = {
 	id: 'sampletooltip',
 	content: {
 		text: 'Hi. I am a sample tooltip!',
-		title: {
-			text: 'Sample tooltip'
-		}
+		title: 'Sample tooltip'
 	}
 };
 
 // Exampe dot notations
 api.get('id'); // Returns 'sampletooltip'
 api.get('content.text'); // Returns 'My content'
-api.get('content.title.text'); // Returns 'Sample tooltip'
+api.get('content.title'); // Returns 'Sample tooltip'
 ```
 
 You'll need to use this notation when dealing with the [.get()](#get) and [.set()](#set) methods.
@@ -97,14 +95,25 @@ Gets the current value of the specified option (represented in [dot notation](#d
 	</div>
 </div>
 
-### Examples
-Grab the value of an individual API option:
+<a name="dotnotation"></a>
+### Dot notation
+Dot notation is a specific format of [String](http://api.jquery.com/Types/#Sting) used to reference nested object attributes.
 
 ```js
-// Grab the current content.text
-api.get('content.text');
-```
+// Example tooltip configuration object
+var config = {
+	id: 'sampletooltip',
+	content: {
+		text: 'Hi. I am a sample tooltip!',
+		title: 'Sample tooltip'
+	}
+};
 
+// Example dot notations
+api.get('id'); // Returns 'sampletooltip'
+api.get('content.text'); // Returns 'My content'
+api.get('content.title'); // Returns 'Sample tooltip'
+```
 
 <a name="set"></a>
 ## .set()
@@ -143,7 +152,7 @@ api.set('content.text', 'new content');
 
 // Multiple properties
 api.set({
-	'content.title.text': 'New Title',
+	'content.title': 'New Title',
 	'style.widget': true
 });
 ```
@@ -401,9 +410,9 @@ An object containing references to elements relating to the tooltip, including t
 ```js
 api.elements.target; // Reference to the 'target' element i.e. matched by $('.selector').qtip()
 api.elements.tooltip; // Container element for those below
-api.elements.titlebar; // Titlebar holds the title element below
-api.elements.title; // Contains the [content.title.text](./Content#title.text)
-api.elements.button; // Close button defined by [content.title.button](./Content#title.button)
+api.elements.titlebar; // Titlebar holds the title (and close button, if enabled) element(s) below
+api.elements.title; // Contains the [content.title](./Content#title)
+api.elements.button; // Close button defined by [content.button](./Content#button)
 api.elements.content; // Contains the [content.text](./Content#text)
 ```
 

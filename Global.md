@@ -19,16 +19,10 @@ $.fn.qtip.defaults = {
 	overwrite: true, // Overwrite previous tooltips on this element
 	suppress: true, // Translate 'title' to 'oldtitle' attribute (prevent browser tooltip)
 	content: {
-		text: true, // Use attribute 
-		attr: 'title', // Grab text from 'title' attribute
-		title: {
-			text: false, // No title by default
-			button: false // No button by default
-		},
-		ajax: { // Requires AJAX plugin
-			once: true, // Grab AJAX content only once by default
-			loading: true // Show tooltip whilst AJAX is loading
-		}
+		text: true,
+		attr: 'title',
+		text: false,
+		button: false
 	},
 	position: {
 		my: 'top left',

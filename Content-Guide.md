@@ -108,23 +108,52 @@ $('.hasTooltip').each(function() { // Notice the .each() loop, discussed below
 ```
 
 <a name="content.ajax" data-type="group"></a>
-### XHR (AJAX)
-For situations where you'd like to load in additonal content from an external page (located on the same domain, or cross-domain if you're using CORS), use the AJAX plugin. This allows you to easily pull content into your qTip's from a defined URL using regular old `$.ajax` syntax, located in the `content.ajax` object. For example, say we've got a number of elements on the page with an attribute `data-url`, which contains the URL to look for that elements tooltip content:
+## XMLHTTPRequest (AJAX)
+For situations where you'd like to load in content from an external page, jQuery's [Deferred Objects](http://api.jquery.com/category/deferred-object/) can be used in conjunction with the `.ajax()` method. We'll encapsulate the `.ajax()` call in an *anonymous function*, preventing immediate retrieval of the content until the tooltip has first been activated by the user. Upon retrieval (or error) we set the new content using the [.set()](./API/md#set) API method, updating the tooltip and ensuring *the request is only made once*.
+
 
 ```js
-$('[data-url]').each(function(i) {
-	// Store $(this) in a variable, more efficient than calling $() multile times
-	var element = $(this); 
-
-	element.qtip({
-		content: {
-			text: 'Loading...', // Set some initial text, otherwise qTip won't load!
-			ajax: {
+$('[data-url]').qtip({
+	content: {
+		text: function(event, api) {
+			$.ajax({
 				url: element.data('url') // Use data-url attribute for the URL
-			}
+			})
+			.done(function(content) {
+				// Set the tooltip content upon successful retrieval
+				api.set('content.text', content);
+			})
+			.fail(function(xhr, status, error) {
+				// Upon failure... set the tooltip content to the status and error value
+				api.set('content.text', status + ': ' + error)	
+			});
+
+			return 'Loading...', // Set some initial text
 		}
-	});
+	}
 });
 ```
 
-And there you have it. When mousing over those elements with the `data-url` attribute, qTip will automatically grab the HTML from the elements URL, and set it as the qTip content.
+If you'd like the tooltip to continually retrieve the URL's contents upon each successive show event, you can slightly alter the signature of the anonymous function, as below. 
+
+
+```js
+$('[data-url]').qtip({
+	content: {
+		text: function(event, api) {
+			// This time, we return the deferred object, not a 'Loading...' message.
+			return $.ajax({
+				url: element.data('url') // Use data-url attribute for the URL
+			})
+			.done(function(content) {
+				// Return the content instead of using .set()
+				return content
+			})
+			.fail(function(xhr, status, error) {
+				// ... and again, we return the content instead of using .set()
+				return status + ': ' + error;
+			});
+		}
+	}
+});
+```
