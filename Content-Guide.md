@@ -119,11 +119,10 @@ $('[data-url]').qtip({
 			$.ajax({
 				url: element.data('url') // Use data-url attribute for the URL
 			})
-			.done(function(content) {
+			.then(function(content) {
 				// Set the tooltip content upon successful retrieval
 				api.set('content.text', content);
-			})
-			.fail(function(xhr, status, error) {
+			}, function(xhr, status, error) {
 				// Upon failure... set the tooltip content to the status and error value
 				api.set('content.text', status + ': ' + error);
 			});
@@ -147,11 +146,10 @@ $('[data-url]').qtip({
 			return $.ajax({
 				url: element.data('url') // Use data-url attribute for the URL
 			})
-			.done(function(content) {
+			.then(function(content) {
 				// Return the content instead of using .set()
 				return content
-			})
-			.fail(function(xhr, status, error) {
+			}, function(xhr, status, error) {
 				// Errors aren't handled by the library automatically, so
 				// you'll need to call .set() upon failure, just as before.
 				api.set('content.text', status + ': ' + error);
@@ -203,7 +201,7 @@ $('.selector').qtip({
 					id: $(this).attr('id') // Pass through the ID of the current element matched by '.selector'
 				},
 			})
-			.done(function(content) {
+			.then(function(content) {
 				/* Process the retrieved JSON object
 				 *    Retrieve a specific attribute from our parsed
 				 *    JSON string and set the tooltip content.
@@ -212,8 +210,7 @@ $('.selector').qtip({
 
 				// Now we set the content manually (required!)
 				api.set('content.text', content);
-			})
-			.fail(function(xhr, status, error) {
+			}, function(xhr, status, error) {
 				// Upon failure... set the tooltip content to the status and error value
 				api.set('content.text', status + ': ' + error);
 			});
