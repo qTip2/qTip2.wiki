@@ -125,7 +125,7 @@ $('[data-url]').qtip({
 			})
 			.fail(function(xhr, status, error) {
 				// Upon failure... set the tooltip content to the status and error value
-				api.set('content.text', status + ': ' + error)	
+				api.set('content.text', status + ': ' + error);
 			});
 
 			return 'Loading...', // Set some initial text
@@ -134,7 +134,7 @@ $('[data-url]').qtip({
 });
 ```
 
-If you'd like the tooltip to continually retrieve the URL's contents upon each successive show event, you can slightly alter the signature of the anonymous function, as below. 
+If you'd like the tooltip to continually **retrieve the URL's contents upon each successive show** event, you can slightly alter the signature of the anonymous function, as below. 
 
 
 ```js
@@ -150,8 +150,9 @@ $('[data-url]').qtip({
 				return content
 			})
 			.fail(function(xhr, status, error) {
-				// ... and again, we return the content instead of using .set()
-				return status + ': ' + error;
+				// Errors aren't handled by the library automatically, so
+				// you'll need to call .set() upon failure, just as before.
+				api.set('content.text', status + ': ' + error);
 			});
 		}
 	}
