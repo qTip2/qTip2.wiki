@@ -13,6 +13,12 @@ Head over to [http://nodejs.org/](http://nodejs.org/) to grab the OS-specific in
 2. If grunt isn't installed globally, run `npm install -g grunt-cli` to install the latest version. _You may need to run it using `sudo`._
 3. From the root directory of this project, run `npm install` to install the needed dependancies.
 
+### Checkout dependencies [git submodules](http://git-scm.com/book/en/Git-Tools-Submodules)
+1. `cd` into the checked-out qTip2 directory
+2. Run `git submodule init`
+3. Then `git submodule update`
+4. Done!
+
 <a name="custom-build.build" data-type="group"></a>
 ## Building qTip<sup>2</sup>
 First, clone a copy of the main qTip2 git repo by running `git clone git://github.com/Craga89/qTip2.git`. Then, in the main directory of the distribution (the one that this file is in), type
