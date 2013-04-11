@@ -21,7 +21,11 @@ Head over to [http://nodejs.org/](http://nodejs.org/) to grab the OS-specific in
 
 <a name="custom-build.build" data-type="group"></a>
 ## Building qTip<sup>2</sup>
-First, clone a copy of the main qTip2 git repo by running `git clone git://github.com/Craga89/qTip2.git`. Then, in the main directory of the distribution (the one that this file is in), type
+First, clone a copy of the main qTip2 git repo by running
+```bash
+git clone git://github.com/Craga89/qTip2.git
+```
+Then, in the main directory of the distribution (the one that this file is in), type
 the following to build qTip<sup>2</sup> and its accompanying CSS:
 
 ```bash
