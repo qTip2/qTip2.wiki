@@ -1,4 +1,7 @@
-[View the docs fully formatted](http://qtip2.com/guides)
+## [View the docs fully formatted](http://qtip2.com/guides)
+
+## Changelogs
+* [2.1+](https://github.com/Craga89/qTip2/wiki/Changelog---2.1)
 
 ## Guides
 * [Getting Started](https://github.com/Craga89/qTip2/wiki/Getting-Started)
