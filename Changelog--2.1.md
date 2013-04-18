@@ -1,4 +1,4 @@
-# qTip 2.1 Changelog
+# 2.1 <font>Change log</font>
 
 ## jQuery 1.5.1+ requirement
 2.1 and above now requires jQuery **1.5.1** or above, and makes extensive use of the [Deferred Objects](http://api.jquery.com/category/deferred-object/) specification, used in various new features discussed  below.
