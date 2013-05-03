@@ -222,6 +222,6 @@ $('.selector').qtip({
 ```
 
 As you can see, processing the data is very simple. We take the parsed JSON string returned from the server, use its attributes to create the
-new [content](../content#text) of the tooltip, and call the API's [set](../api#set) method to replace the tooltip contents with it. Easy peasy!
+new [content](./content#text) of the tooltip, and call the API's [set](./api#set) method to replace the tooltip contents with it. Easy peasy!
 
 **Note:** Unfortunately, the [dataFilter](http://api.jquery.com/jQuery.ajax) callback cannot be used to filter the JSON **object** like in the [HTML](#html) example above, only the unparsed JSON **string**.
