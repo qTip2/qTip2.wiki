@@ -46,6 +46,18 @@ drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); /
 
 For more information and a lengthy guide see [this Drupal Wiki article][drupal]
 
+<a name="gettingstarted.joomla" data-type="group"></a>
+## Joomla(v6-7)
+Again, i na similar manor to the above, using Joomla's builtin API calls:
+
+```php
+$document = JFactory::getDocument();
+$document->addScript('/media/system/js/jquery.qtip.min.js');
+$document->addStyleSheet('/media/system/js/jquery.qtip.min.css');
+```
+
+For more information see [this Joomla Wiki article][joomla]
+
 <a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
 Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
@@ -89,3 +101,4 @@ bower install qtip2
 [wordpress]: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
 [wordpress_style]: http://codex.wordpress.org/Function_Reference/wp_enqueue_style
 [wordpress_script]: http://codex.wordpress.org/Function_Reference/wp_enqueue_script
+[joomla]: http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page
