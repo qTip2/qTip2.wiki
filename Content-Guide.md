@@ -110,7 +110,7 @@ $('.hasTooltip').each(function() { // Notice the .each() loop, discussed below
 <a name="content.ajax" data-type="group"></a>
 ## XMLHTTPRequest (AJAX)
 
-**qTip 2.1 and above only! For users of older releases, see the [AJAX plugin](AJAX.md) documentation.**
+**qTip 2.1 and above only! For users of older releases, see the [AJAX plugin](./AJAX) documentation.**
 
 For situations where you'd like to load in content from an external page, jQuery's [Deferred Objects](http://api.jquery.com/category/deferred-object/) can be used in conjunction with the `.ajax()` method. We'll encapsulate the `.ajax()` call in an *anonymous function*, preventing immediate retrieval of the content until the tooltip has first been activated by the user. Upon retrieval (or error) we set the new content using the [.set()](./API/md#set) API method, updating the tooltip and ensuring *the request is only made once*.
 
