@@ -1,30 +1,5 @@
 # Integration <font>Learn how to use qTip2 with other plugins</font>
 
-<a name="integration.php" data-type="group"></a>
-## PHP Frameworks
-
-<a name="integration.wordress" data-type="group"></a>
-### Wordpress
-You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
-
-```php
-<?php
-// Source: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
-wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, true);
-?>
-```
-
-And wall-ah! qTip and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your qTip call:
-
-```php
-<?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
-```
-
-<a name="integration.drupal" data-type="group"></a>
-### Drupal (v6-7)
-Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
-
-
 <a name="integration.within" data-type="group"></a>
 ## Plugins inside qTip2
 
