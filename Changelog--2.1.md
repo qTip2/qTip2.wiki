@@ -9,10 +9,11 @@
 qTip2 now supports both jQuery 1.9.x and 2.x releases natively, with removal of the `$.browser` checks in favour of more standardised checks.
 
 <a name="dependancies"></a>
-## [imagesLoaded](https://github.com/desandro/imagesloaded) dependency (integrated)
-2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 2.1](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of it's [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
+## [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 3.0](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of it's [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
 
-If you're using the imagesLoaded plugin on your page already, either within your own code or as a dependency for another plugin, this might cause a conflict if using the older versions of Desandro's plugin. *There is at least one known problem with [jQuery Masonry](https://github.com/desandro/masonry)*.
+If you're using the imagesLoaded plugin on your page already, either within your own code or as a dependency for another plugin, qTip2 will tabke advantage of it. If you're not, make sure to include it,
+with instructions available here: https://github.com/Craga89/qTip2/wiki/Getting-Started
 
 **Please consult the [Dependencies issues](https://github.com/Craga89/qTip2/issues?labels=Dependancies&page=1&state=closed) for further information on known bugs**
 
