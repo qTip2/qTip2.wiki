@@ -1,6 +1,6 @@
 # Getting Started
 
-## *Optional:* imagesLoaded plugin for smoother positioning
+## *Optional:* imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
 [imagesloaded]: http://desandro.github.io/imagesloaded/
