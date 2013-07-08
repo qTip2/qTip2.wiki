@@ -1,7 +1,8 @@
 # Getting Started <font>So how do I install this thing!?</font>
 
 <a name="imagesloaded" data-type="group"></a>
-## *Optional:* imagesLoaded plugin
+## Quick note
+### *Optional* imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
 <a name="wordpress" data-type="group"></a>
