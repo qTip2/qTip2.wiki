@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started <font>so how do I install this things?</font>
 
 ## *Optional:* imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
