@@ -11,7 +11,7 @@ You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into yo
 
 ```php
 <?php
-wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', false, false, true);
+wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', null, false, true);
 
 // Using imagesLoaded? Do this.
 wp_enqueue_script('imagesloaded', 'path/to/imagesloaded.min.js', null, false, true);
@@ -35,6 +35,7 @@ Find *more information* [here][wordpress], [here][wordpress_script] and [here][w
 You can add the JavaScript and CSS files in a similar manor to the Wordpress isntructions above, via:
 
 ```php
+<?php
 // JavaScript
 drupal_add_js(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.js'); // Within a theme
 drupal_add_js(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.js'); // Within a module
@@ -42,6 +43,7 @@ drupal_add_js(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.js'); // 
 // CSS Styles
 drupal_add_css(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.css'); // Within a theme
 drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); // Within a module
+?>
 ```
 
 For more information and a lengthy guide see [this Drupal Wiki article][drupal]
@@ -51,9 +53,11 @@ For more information and a lengthy guide see [this Drupal Wiki article][drupal]
 Again, in a similar manor to the other frameworks, using Joomla's builtin API calls we can do:
 
 ```php
+<?php
 $document = JFactory::getDocument();
 $document->addScript('/media/system/js/jquery.qtip.min.js'); // Change the path
 $document->addStyleSheet('/media/system/js/jquery.qtip.min.css'); // Change the path
+?>
 ```
 
 For more information see [this Joomla Wiki article][joomla]
@@ -94,7 +98,21 @@ bower install qtip2
 ```
 ...into the terminal, where it will be installed into the `components/` directory.
 
+<a name="gettingstarted.amd" data-type="group"></a>
+## AMD / RequireJS
+qTip2 is also a valid AMD module that works with [RequireJS][requirejs]:
 
+1. Install qTip2 using [Bower][bower] or download directly from [cnjs][cdnjs]
+2. Update your RequireJS paths config so it can find those modules
+```js
+requirejs.config({
+	paths: {
+		"imagesLoaded": "/path/to/imagesLoaded.min", // Required by qTip2 whilst using AMD
+		"qtip2": "/path/to/jquery.qtip.min"
+	}
+});
+```
+[cdnjs]: http://cdnjs.com
 [imagesloaded]: http://desandro.github.io/imagesloaded/
 [bower]: https://github.com/bower/bower
 [drupal]: https://drupal.org/node/304255
@@ -102,3 +120,4 @@ bower install qtip2
 [wordpress_style]: http://codex.wordpress.org/Function_Reference/wp_enqueue_style
 [wordpress_script]: http://codex.wordpress.org/Function_Reference/wp_enqueue_script
 [joomla]: http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page
+[requirejs]: http://requirejs.org/
