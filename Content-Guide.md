@@ -162,7 +162,7 @@ $('[data-url]').qtip({
 });
 ```
 
-#### "Loading" text / spinners
+### "Loading" text / spinners
 You can also add a "Loading..." message or similar by pre-pending this to the above function:
 ```js
 api.set('content.text', 'Loading...');
