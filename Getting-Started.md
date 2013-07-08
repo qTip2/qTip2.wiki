@@ -35,8 +35,13 @@ Find *more information* [here][wordpress], [here][wordpress_script] and [here][w
 You can add the JavaScript and CSS files in a similar manor to the Wordpress isntructions above, via:
 
 ```php
-drupal_add_js(drupal_get_path('theme', 'mytheme') .'/mytheme.js'); // Within a theme
-drupal_add_js(drupal_get_path('module', 'mymodule') .'/mymodule.js'); // Within a module
+// JavaScript
+drupal_add_js(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.js'); // Within a theme
+drupal_add_js(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.js'); // Within a module
+
+// CSS Styles
+drupal_add_css(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.css'); // Within a theme
+drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); // Within a module
 ```
 
 For more information and a lengthy guide see [this Drupal Wiki article][drupal]
