@@ -1,11 +1,11 @@
 # Getting Started <font>So how do I install this thing!?</font>
 
-<a name="imagesloaded" data-type="group"></a>
 ## Quick note
+<a name="gettingstarted.imagesloaded" data-type="group"></a>
 ### *Optional* imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
-<a name="wordpress" data-type="group"></a>
+<a name="gettingstarted.wordpress" data-type="group"></a>
 ## Wordpress
 You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
 
@@ -22,16 +22,18 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 <?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
 ```
 
-<a name="drupal" data-type="group"></a>
+<a name="gettingstarted.drupal" data-type="group"></a>
 ## Drupal (v6-7)
 You can add the JavaScript and CSS files in a similar manor to the Wordpress isntructions above, via:
-```
+
+```php
 drupal_add_js(drupal_get_path('theme', 'mytheme') .'/mytheme.js'); // Within a theme
 drupal_add_js(drupal_get_path('module', 'mymodule') .'/mymodule.js'); // Within a module
 ```
+
 For more information and a lengthy guide see [this Drupal Wiki article][drupal]
 
-<a name="static" data-type="group"></a>
+<a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
 Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
 
@@ -59,6 +61,7 @@ Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include
 **Note:** Make sure to include either the minified *or* the un-minified script, **not both!** <br/>
 **Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
 
+<a name="gettingstarted.bower" data-type="group"></a>
 ## [Bower][bower]
 To install qTip2 using Twitter's Bower package mananagement, simply type...
 ```
