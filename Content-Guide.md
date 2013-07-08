@@ -162,6 +162,8 @@ $('[data-url]').qtip({
 });
 ```
 
+
+<a name="content.ajax.loading" data-type="group"></a>
 ### "Loading" text / spinners
 You can also add a "Loading..." message or similar by pre-pending this to the above function:
 ```js
