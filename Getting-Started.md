@@ -2,7 +2,7 @@
 
 ## Quick note
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
-### *Optional* imagesLoaded plugin
+### *Optional*:  imagesLoaded plugin (for buttery smooth positioning)
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
 <a name="gettingstarted.wordpress" data-type="group"></a>
