@@ -23,9 +23,12 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 
 <a name="drupal" data-type="group"></a>
 ## Drupal (v6-7)
-Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
-
-https://github.com/Craga89/qTip2/wiki/Integration
+You can add the JavaScript and CSS files in a similar manor to the Wordpress isntructions above, via:
+```
+drupal_add_js(drupal_get_path('theme', 'mytheme') .'/mytheme.js'); // Within a theme
+drupal_add_js(drupal_get_path('module', 'mymodule') .'/mymodule.js'); // Within a module
+```
+For more information and a lengthy guide see [this Drupal Wiki article][drupal]
 
 <a name="static" data-type="group"></a>
 ## Static HTML page
@@ -65,3 +68,4 @@ bower install qtip2
 
 [imagesloaded]: http://desandro.github.io/imagesloaded/
 [bower]: https://github.com/bower/bower
+[drupal]: https://drupal.org/node/304255
