@@ -47,13 +47,13 @@ drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); /
 For more information and a lengthy guide see [this Drupal Wiki article][drupal]
 
 <a name="gettingstarted.joomla" data-type="group"></a>
-## Joomla(v6-7)
-Again, i na similar manor to the above, using Joomla's builtin API calls:
+## Joomla
+Again, in a similar manor to the other frameworks, using Joomla's builtin API calls we can do:
 
 ```php
 $document = JFactory::getDocument();
-$document->addScript('/media/system/js/jquery.qtip.min.js');
-$document->addStyleSheet('/media/system/js/jquery.qtip.min.css');
+$document->addScript('/media/system/js/jquery.qtip.min.js'); // Change the path
+$document->addStyleSheet('/media/system/js/jquery.qtip.min.css'); // Change the path
 ```
 
 For more information see [this Joomla Wiki article][joomla]
