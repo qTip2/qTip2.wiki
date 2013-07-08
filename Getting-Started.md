@@ -1,12 +1,34 @@
 # Getting Started <font>So how do I install this thing!?</font>
 
+<a name="imagesloaded" data-type="group"></a>
 ## *Optional:* imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
-[imagesloaded]: http://desandro.github.io/imagesloaded/
+<a name="wordpress" data-type="group"></a>
+### Wordpress
+You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
 
-<a name="manual" data-type="group"></a>
-## Manual Installation
+```php
+<?php
+// Source: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
+wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, true);
+?>
+```
+
+And wall-ah! qTip and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your qTip call:
+
+```php
+<?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
+```
+
+<a name="drupal" data-type="group"></a>
+### Drupal (v6-7)
+Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
+
+https://github.com/Craga89/qTip2/wiki/Integration
+
+<a name="static" data-type="group"></a>
+## Static HTML page
 Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
 
 ```html
@@ -33,9 +55,13 @@ Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include
 **Note:** Make sure to include either the minified *or* the un-minified script, **not both!** <br/>
 **Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
 
-## [Bower](https://github.com/bower/bower)
+## [Bower][bower]
 To install qTip2 using Twitter's Bower package mananagement, simply type...
 ```
 bower install qtip2
 ```
 ...into the terminal, where it will be installed into the `components/` directory.
+
+
+[imagesloaded]: http://desandro.github.io/imagesloaded/
+[bower]: https://github.com/bower/bower
