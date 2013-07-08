@@ -5,7 +5,7 @@
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release!
 
 <a name="wordpress" data-type="group"></a>
-### Wordpress
+## Wordpress
 You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
 
 ```php
@@ -22,7 +22,7 @@ And wall-ah! qTip and jQuery are now included properly on your blog, in the foot
 ```
 
 <a name="drupal" data-type="group"></a>
-### Drupal (v6-7)
+## Drupal (v6-7)
 Drupal has a [dedicated module](http://drupal.org/project/qtip) maintained by [Jacob Neher](http://drupal.org/user/582042) and [Ethan Hann](http://drupal.org/user/990340). Head on over to the official [Drupal Modules](http://drupal.org/project/qtip) page to grab it.
 
 https://github.com/Craga89/qTip2/wiki/Integration
