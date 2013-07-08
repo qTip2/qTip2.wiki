@@ -11,16 +11,24 @@ You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into yo
 
 ```php
 <?php
-// Source: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
+wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', false, false, true);
+
+// Using imagesLoaded? Do this.
+wp_enqueue_script('imagesloaded', 'path/to/imagesloaded.min.js', null, false, true);
+wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery', 'imagesloaded'), false, true);
+
+// Not using imagesLoaded? :( Okay... then this.
 wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, true);
 ?>
 ```
 
-And wall-ah! qTip and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your qTip call:
+And wall-ah! qTip2 and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your `qtip()` call:
 
 ```php
 <?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
 ```
+
+Find *more information* [here][wordpress], [here][wordpress_script] and [here][wordpress_style]
 
 <a name="gettingstarted.drupal" data-type="group"></a>
 ## Drupal (v6-7)
@@ -73,3 +81,6 @@ bower install qtip2
 [imagesloaded]: http://desandro.github.io/imagesloaded/
 [bower]: https://github.com/bower/bower
 [drupal]: https://drupal.org/node/304255
+[wordpress]: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
+[wordpress_style]: http://codex.wordpress.org/Function_Reference/wp_enqueue_style
+[wordpress_script]: http://codex.wordpress.org/Function_Reference/wp_enqueue_script
