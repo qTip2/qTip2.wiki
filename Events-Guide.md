@@ -100,7 +100,7 @@ There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .
 
 ```js
 // We'll encapsulate our .qtip() call in your .on() handler method
-$(document).on('.selector', 'mouseover', function(event) {
+$(document).on('mouseover', '.selector', function(event) {
 	// Bind the qTip within the event handler
 	$(this).qtip({
 		overwrite: false, // Make sure the tooltip won't be overridden once created
@@ -123,7 +123,7 @@ Ok so let's break down the code in it's constituent parts...
 
 ### Event handler
 ```js
-$(document).on('.selector', 'mouseover', function(event) { });
+$(document).on('mouseover', '.selector', function(event) { });
 ```
 
 This part tells jQuery to run the defined function on all elements matched by the .selector string, past present and future! This allows us to easily add tooltips to certain elements on a page, even when updating the DOM and adding new elements.
