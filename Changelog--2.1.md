@@ -2,9 +2,9 @@
 
 <a name="2.1.1"></a>
 ## 2.1.1
-1. Fix negative tip offset on 'center' positions (#556).
-1. Fix error when using both title and position (#511).
-1. **Fix bower.json** - Fixes `bower install qtip2` command (#550).
+- Fix negative tip offset on 'center' positions (#556).
+- Fix error when using both title and position (#511).
+- **Fix bower.json** - Fixes `bower install qtip2` command (#550).
 
 <a name="2.1.0"></a>
 ## 2.1.0
