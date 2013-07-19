@@ -12,6 +12,7 @@
 * [FAQ](https://github.com/Craga89/qTip2/wiki/FAQ)
 
 ## Configuration
+* [Shorthand options](https://github.com/Craga89/qTip2/wiki/Shorthand-options)
 * [Core options](https://github.com/Craga89/qTip2/wiki/Core)
 * [Content options](https://github.com/Craga89/qTip2/wiki/Content)
 * [Positioning and corner types](https://github.com/Craga89/qTip2/wiki/Position)
