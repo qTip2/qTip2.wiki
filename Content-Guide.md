@@ -207,7 +207,7 @@ Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP
 /* qTip2 call below will grab this JSON and use the firstName as the content */
 $('.selector').qtip({
 	content: {
-		text: function(event, ) {
+		text: function(event, api) {
 			$.ajax({
 				url: '/path/to/json/output', // URL to the JSON file
 				type: 'GET', // POST or GET
@@ -216,7 +216,7 @@ $('.selector').qtip({
 					id: $(this).attr('id') // Pass through the ID of the current element matched by '.selector'
 				},
 			})
-			.then(function(content) {
+			.then(function(data) {
 				/* Process the retrieved JSON object
 				 *    Retrieve a specific attribute from our parsed
 				 *    JSON string and set the tooltip content.
