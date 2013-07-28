@@ -28,7 +28,7 @@ overlapping issues. The default z-index of modal qTips is simply 200 less than t
 
 ```js
 $.fn.qtip.zindex = 15000; // Non-modal z-index
-$.fn.qtip.plugins.modal.zindex = 14800; // Modal-specific z-index
+$.fn.qtip.modal_zindex = 14800; // Modal-specific z-index
 ```
 
 When overriding the normal z-index property, be sure to change the modal-specific one too, but keep in mind you'll need to set it to a value **lower than the non-modal property!**
@@ -69,7 +69,7 @@ If this isn't already present in your CSS file you'll need to add it manually.
 
 ***
 <a name="global-zindex"></a>
-## $.fn.qtip.plugins.modal.zindex
+## $.fn.qtip.modal_zindex
 
 ### Value
 `14800`
@@ -81,7 +81,7 @@ Determines the base z-index of all modal qTips on the page of which no modal qTi
 If you're using another plugin that happens to use a higher z-index than the default, increase it a little:
 ```js
 // Now your qTip's appear above the other plugin elements, yipeee!
-$.fn.qtip.plugins.modal.zindex = 20000;
+$.fn.qtip.modal_zindex = 20000;
 ```
 
 ### See also
