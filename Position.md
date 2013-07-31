@@ -426,6 +426,51 @@ $('.selector').qtip({
 ### See also
 * [position.target](#target)
 
+***
+<a name="adjustscroll"></a>
+## position.adjust.scroll
+
+### Values
+true, false *(Default: true)*
+
+### Overview
+Determines if the tooltips position is adjusted when the window (or [position.container](#container)) is scrolled.
+
+### Examples
+Set this option to true to adjust the tooltips position when the window (or [position.container](#container)) is scrolled:
+
+```js
+$('.selector').qtip({
+	content: {
+		text: 'If you scroll your window while I am visible, I will auto-adjust my position.'
+	},
+	position: {
+		target: $(document),
+		adjust: {
+			scroll: true // Can be ommited (e.g. default behaviour)
+		}
+	}
+});
+```
+
+Alternatively, set it to false to prevent its position being updated:
+
+```js
+$('.selector').qtip({
+	content: {
+		text: 'Sadly... I don\'t respond to window scroll :('
+	},
+	position: {
+		target: $(document),
+		adjust: {
+			scroll: false
+		}
+	}
+});
+```
+
+### See also
+* [position.target](#target)
 
 ***
 <a name="adjustmethod"></a>
