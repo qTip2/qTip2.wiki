@@ -98,6 +98,14 @@ bower install qtip2
 ```
 ...into the terminal, where it will be installed into the `components/` directory.
 
+<a name="gettingstarted.nuget" data-type="group"></a>
+## [Nuget][nuget]
+To install qTip2 using Nuget, the package manager for the Microsoft development platform, simply type...
+```
+Install-Package qTip2
+```
+...into the terminal, when residing within your project directory.
+
 <a name="gettingstarted.amd" data-type="group"></a>
 ## AMD / RequireJS
 qTip2 is also a valid AMD module that works with [RequireJS][requirejs]:
@@ -115,6 +123,7 @@ requirejs.config({
 [cdnjs]: http://cdnjs.com
 [imagesloaded]: http://desandro.github.io/imagesloaded/
 [bower]: https://github.com/bower/bower
+[buget]: https://www.nuget.org/packages/qTip2/
 [drupal]: https://drupal.org/node/304255
 [wordpress]: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
 [wordpress_style]: http://codex.wordpress.org/Function_Reference/wp_enqueue_style
