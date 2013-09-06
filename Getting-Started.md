@@ -1,10 +1,11 @@
 # Getting Started <font>So how do I install this thing!?</font>
 
+<a name="gettingstarted.jquery" data-type="group"></a>
 ## jQuery version support
 qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x releases
 
-## Quick note
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
+## Quick note
 ### *Optional*:  imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release for *buttery smooth positioning*!
 
