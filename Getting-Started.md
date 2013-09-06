@@ -7,7 +7,7 @@ qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x
 **Note: ** Prior to the qTip 2.1 release, jQuery 1.9.x support was broken due to `$.browser` removal. Ensure you're using the latest release to fix these issues.
 
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
-## Quick note
+## Image support
 ### *Optional*:  imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release for *buttery smooth positioning*!
 
