@@ -4,6 +4,8 @@
 ## jQuery version support
 qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x releases
 
+**Note: ** Prior to the qTip 2.1 release, jQuery 1.9.x support was broken due to `$.browser` removal. Ensure you're using the latest release to fix these issues.
+
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
 ## Quick note
 ### *Optional*:  imagesLoaded plugin
