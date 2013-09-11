@@ -9,7 +9,7 @@ qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
 ## Image support
 ### *Optional*:  imagesLoaded plugin
-If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded][imagesloaded] release for *buttery smooth positioning*!
+If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded](http://desandro.github.io/imagesloaded/) release for *buttery smooth positioning*!
 
 <a name="gettingstarted.wordpress" data-type="group"></a>
 ## Wordpress
@@ -34,7 +34,7 @@ And wall-ah! qTip2 and jQuery are now included properly on your blog, in the foo
 <?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
 ```
 
-Find *more information* [here][wordpress], [here][wordpress_script] and [here][wordpress_style]
+Find *more information* [here](http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/), [here](http://codex.wordpress.org/Function_Reference/wp_enqueue_script) and [here](http://codex.wordpress.org/Function_Reference/wp_enqueue_style)
 
 <a name="gettingstarted.drupal" data-type="group"></a>
 ## Drupal (v6-7)
@@ -52,7 +52,7 @@ drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); /
 ?>
 ```
 
-For more information and a lengthy guide see [this Drupal Wiki article][drupal]
+For more information and a lengthy guide see [this Drupal Wiki article](https://drupal.org/node/304255)
 
 <a name="gettingstarted.joomla" data-type="group"></a>
 ## Joomla
@@ -66,7 +66,7 @@ $document->addStyleSheet('/media/system/js/jquery.qtip.min.css'); // Change the 
 ?>
 ```
 
-For more information see [this Joomla Wiki article][joomla]
+For more information see [this Joomla Wiki article](http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page)
 
 <a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
@@ -97,7 +97,7 @@ Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include
 **Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
 
 <a name="gettingstarted.bower" data-type="group"></a>
-## [Bower][bower]
+## [Bower](https://github.com/bower/bower)
 To install qTip2 using Twitter's Bower package mananagement, simply type...
 ```
 bower install qtip2
@@ -105,7 +105,7 @@ bower install qtip2
 ...into the terminal, where it will be installed into the `components/` directory.
 
 <a name="gettingstarted.nuget" data-type="group"></a>
-## [Nuget][nuget]
+## [Nuget](https://www.nuget.org/packages/qTip2/)
 To install qTip2 using Nuget, the package manager for the Microsoft development platform, simply type...
 ```
 Install-Package qTip2
@@ -114,9 +114,9 @@ Install-Package qTip2
 
 <a name="gettingstarted.amd" data-type="group"></a>
 ## AMD / RequireJS
-qTip2 is also a valid AMD module that works with [RequireJS][requirejs]:
+qTip2 is also a valid AMD module that works with [RequireJS](http://requirejs.org/):
 
-1. Install qTip2 using [Bower][bower] or download directly from [cnjs][cdnjs]
+1. Install qTip2 using [Bower](https://github.com/bower/bower) or download directly from [cnjs](http://cdnjs.com)
 2. Update your RequireJS paths config so it can find those modules
 ```js
 requirejs.config({
@@ -126,13 +126,3 @@ requirejs.config({
 	}
 });
 ```
-[cdnjs]: http://cdnjs.com
-[imagesloaded]: http://desandro.github.io/imagesloaded/
-[bower]: https://github.com/bower/bower
-[nuget]: https://www.nuget.org/packages/qTip2/
-[drupal]: https://drupal.org/node/304255
-[wordpress]: http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/
-[wordpress_style]: http://codex.wordpress.org/Function_Reference/wp_enqueue_style
-[wordpress_script]: http://codex.wordpress.org/Function_Reference/wp_enqueue_script
-[joomla]: http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page
-[requirejs]: http://requirejs.org/
