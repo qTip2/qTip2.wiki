@@ -8,6 +8,7 @@
 * [Content types](https://github.com/Craga89/qTip2/wiki/Content-Guide)
 * [Styling](https://github.com/Craga89/qTip2/wiki/Style-Guide)
 * [Events](https://github.com/Craga89/qTip2/wiki/Events-Guide)
+* [Integration](https://github.com/Craga89/qTip2/wiki/Integration)
 * [Custom builds](https://github.com/Craga89/qTip2/wiki/Custom-build)
 * [FAQ](https://github.com/Craga89/qTip2/wiki/FAQ)
 
