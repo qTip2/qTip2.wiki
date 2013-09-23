@@ -28,9 +28,9 @@ $('.selector').qtip({
 What about tooltips which use content within another plugin? I can't give exact details, because every plugin provides (or should anyway!) different callbacks, but basically you'll normally need to find an equivalent to qTip2's render callback, and nest your qTip call within it.
 
 ### [Isotope](http://isotope.metafizzy.co/index.html)
-Isotope implements an old version of the `[imagesLoaded](https://github.com/desandro/imagesloaded)` plugin, which causes problems with qTip2. 
+Isotope implements an old version of the [`imagesLoaded`](https://github.com/desandro/imagesloaded) plugin, which causes problems with qTip2. 
 
-To solve this, simply re-include the [latest `imagesLoaded` script](http://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.4/jquery.imagesloaded.min.js) **after** the `isotope` script.
+To solve this, simply re-include the latest `[imagesLoaded]` script (http://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.4/jquery.imagesloaded.min.js) **after** the `isotope` script.
 
 
 ### jQuery [Validation plugin](http://bassistance.de/jquery-plugins/jquery-plugin-validation/)
