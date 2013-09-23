@@ -29,7 +29,7 @@ What about tooltips which use content within another plugin? I can't give exact 
 
 <a name="integration.isotope" data-type="group"></a>
 ### [Isotope](http://isotope.metafizzy.co/index.html)
-Isotope implements an old version of the [`imagesLoaded`](https://github.com/desandro/imagesloaded) plugin, which causes problems with qTip2. To solve this, simply re-include the latest [imagesLoaded] (http://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.4/jquery.imagesloaded.min.js) script **after** the `isotope` script.
+Isotope implements an old version of the [`imagesLoaded`](https://github.com/desandro/imagesloaded) plugin, which causes problems with qTip2. To solve this, simply re-include the latest [`imagesLoaded`](http://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.4/jquery.imagesloaded.min.js) script **after** the `isotope` script.
 
 <a name="integration.validation" data-type="group"></a>
 ### jQuery [Validation plugin](http://bassistance.de/jquery-plugins/jquery-plugin-validation/)
