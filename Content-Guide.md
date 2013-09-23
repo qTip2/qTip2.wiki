@@ -167,11 +167,11 @@ $('[data-url]').qtip({
 ### "Loading" text / spinners
 You can also add a "Loading..." message or similar by pre-pending this to the above function:
 ```js
-api.set('content.text', 'Loading...');
+api.elements.tooltip.html('Loading...');
 ```
 Or if you want a fancy spinner images or some sort...
 ```js
-api.set('content.text', '<img src="/path/to/spinner.gif" alt="Loading..."/>');
+api.elements.tooltip.html('<img src="/path/to/spinner.gif" alt="Loading..."/>');
 ```
 
 
