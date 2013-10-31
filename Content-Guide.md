@@ -130,7 +130,7 @@ $('[data-url]').qtip({
 				api.set('content.text', status + ': ' + error);
 			});
 
-			return 'Loading...', // Set some initial text
+			return 'Loading...'; // Set some initial text
 		}
 	}
 });
