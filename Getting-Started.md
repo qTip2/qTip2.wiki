@@ -17,7 +17,8 @@ You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into yo
 
 ```php
 <?php
-wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', null, false, true);
+// Add the styles first, in the <head> (last parameter false, true = bottom of page!)
+wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', null, false, false);
 
 // Using imagesLoaded? Do this.
 wp_enqueue_script('imagesloaded', 'path/to/imagesloaded.min.js', null, false, true);
