@@ -136,6 +136,17 @@ $('[data-url]').qtip({
 });
 ```
 
+<a name="content.ajax.element" data-type="group"></a>
+### Grab specific element(s) on another page
+You can easily grab specific portions of another page by slightly altering the *first* `api.set()` call above, for example:
+```js
+// Append the parsed HTML of the retrieved page to a dummy <div/>, and find all <h1> elements
+var elements = $("<div />").append( $.parseHTML(content) ).find('h1');
+
+// Set the content of the tooltip to the selected element(s)
+api.set('content.text', elements);
+```
+
 <a name="content.ajax.continuous" data-type="group"></a>
 ### Grab content continuously <font>Update the content each time the tooltip is shown</font>
 
@@ -150,7 +161,9 @@ $('[data-url]').qtip({
 				url: element.data('url') // Use data-url attribute for the URL
 			})
 			.then(function(content) {
-				// Return the content instead of using .set()
+				// Return the content instead of using .set(). If you're wanting to select
+				// specific elements, see ther above section and adapt the `api.set` call
+				// into a `return elements` statement!
 				return content
 			}, function(xhr, status, error) {
 				// Errors aren't handled by the library automatically, so
@@ -161,7 +174,6 @@ $('[data-url]').qtip({
 	}
 });
 ```
-
 
 <a name="content.ajax.loading" data-type="group"></a>
 ### "Loading" text / spinners
