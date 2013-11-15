@@ -229,7 +229,7 @@ You can also have tooltips with a title, in which case the button will lye withi
 $('.selector').qtip({
 	content: {
 		text: 'I really like owls!',
-		text: 'I have a button to my right!',
+		title: 'I have a button to my right!',
 		button: 'Close'
 	},
 	hide: {
