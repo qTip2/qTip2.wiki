@@ -11,6 +11,7 @@ Below is the *auto generated* HTML of tooltip. We can use each elements classes 
 	<!-- content.title must be set for this to be generated -->
 	<div class="qtip-titlebar">
 	 	<!-- Only generated when content.button is set to true -->
+	 	<!-- If content.title is unset, then this will be appended to the .qtip element, see below -->
 		<a class="qtip-close qtip-icon" title="{content.button}" aria-label="{content.button}" role="button"> 
 			<span class="ui-icon ui-icon-close">&cross;</span>
 		</a>
