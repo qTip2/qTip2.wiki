@@ -11,6 +11,8 @@ qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x
 ### *Optional*:  imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded](http://desandro.github.io/imagesloaded/) release for *buttery smooth positioning*!
 
+**Note**: *This is included in the download package, as well as the [archive files](http://qtip2.com/v/)
+
 <a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
 I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag, as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
