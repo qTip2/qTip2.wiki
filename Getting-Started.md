@@ -13,7 +13,7 @@ If you plan on using qTip<sup>2</sup> with *complex content that contains images
 
 <a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
-Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
+I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag, as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
 
 ```html
 <html>
@@ -23,15 +23,15 @@ Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include
 <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
 
 <!-- CSS file -->
-<link type="text/css" rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.css" />
+<link type="text/css" rel="stylesheet" href="/path/to/jquery.qtip.css" />
 </head>
 <body>
 
-<!-- Include either the minifed or production version, not both -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.js"></script>
+<!-- Include either the minifed or production version, NOT both!! -->
+<script type="text/javascript" src="/path/to/jquery.qtip.css"></script>
 
-<!-- Optional: imagesLoaded dependancy to better support images inside your tooltips -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.1/jquery.imagesloaded.min.js"></script>
+<!-- Optional: imagesLoaded script to better support images inside your tooltips -->
+<script type="text/javascript" src="/path/to/jquery.imagesloaded.pkg.min.js"></script>
 </body>
 </html>
 ```
@@ -57,7 +57,7 @@ wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, 
 ?>
 ```
 
-And wall-ah! qTip2 and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your `qtip()` call:
+And walah! qTip2 and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your `qtip()` call:
 
 ```php
 <?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
@@ -72,12 +72,12 @@ You can add the JavaScript and CSS files in a similar manor to the Wordpress isn
 ```php
 <?php
 // JavaScript
-drupal_add_js(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.js'); // Within a theme
-drupal_add_js(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.js'); // Within a module
+drupal_add_js(drupal_get_path('theme', 'mytheme') .'/path/to/jquery.qtip.min.js'); // Within a theme
+drupal_add_js(drupal_get_path('module', 'mymodule') .'/path/to/jquery.qtip.min.js'); // Within a module
 
 // CSS Styles
-drupal_add_css(drupal_get_path('theme', 'mytheme') .'/jquery.qtip.min.css'); // Within a theme
-drupal_add_css(drupal_get_path('module', 'mymodule') .'/jquery.qtip.min.css'); // Within a module
+drupal_add_css(drupal_get_path('theme', 'mytheme') .'/path/to/jquery.qtip.min.css'); // Within a theme
+drupal_add_css(drupal_get_path('module', 'mymodule') .'/path/to/jquery.qtip.min.css'); // Within a module
 ?>
 ```
 
@@ -90,8 +90,8 @@ Again, in a similar manor to the other frameworks, using Joomla's builtin API ca
 ```php
 <?php
 $document = JFactory::getDocument();
-$document->addScript('/media/system/js/jquery.qtip.min.js'); // Change the path
-$document->addStyleSheet('/media/system/js/jquery.qtip.min.css'); // Change the path
+$document->addScript('/path/to/jquery.qtip.min.js'); // Change the path
+$document->addStyleSheet('/path/to/jquery.qtip.min.css'); // Change the path
 ?>
 ```
 
@@ -103,7 +103,7 @@ To install qTip2 using Twitter's Bower package mananagement, simply type...
 ```
 bower install qtip2
 ```
-...into the terminal, where it will be installed into the `components/` directory.
+...into the terminal, where it will be installed into the `bower_components/` directory.
 
 <a name="gettingstarted.nuget" data-type="group"></a>
 ## [Nuget](https://www.nuget.org/packages/qTip2/)
