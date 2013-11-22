@@ -47,21 +47,21 @@ You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into yo
 ```php
 <?php
 // Add the styles first, in the <head> (last parameter false, true = bottom of page!)
-wp_enqueue_style('qtip', 'path/to/jquery.qtip.min.css', null, false, false);
+wp_enqueue_style('qtip', '/path/to/jquery.qtip.min.css', null, false, false);
 
 // Using imagesLoaded? Do this.
-wp_enqueue_script('imagesloaded', 'path/to/imagesloaded.min.js', null, false, true);
-wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery', 'imagesloaded'), false, true);
+wp_enqueue_script('imagesloaded', '/path/to/imagesloaded.min.js', null, false, true);
+wp_enqueue_script('qtip', '/path/to/jquery.qtip.min.js', array('jquery', 'imagesloaded'), false, true);
 
 // Not using imagesLoaded? :( Okay... then this.
-wp_enqueue_script('qtip', 'path/to/jquery.qtip.min.js', array('jquery'), false, true);
+wp_enqueue_script('qtip', '/path/to/jquery.qtip.min.js', array('jquery'), false, true);
 ?>
 ```
 
 And walah! qTip2 and jQuery are now included properly on your blog, in the footer on the page template. I also recommend you include another script which contains your `qtip()` call:
 
 ```php
-<?php wp_enqueue_script('qtipCall', 'path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
+<?php wp_enqueue_script('qtipCall', '/path/to/qtipcall.js', array('jquery', 'qtip'), false, true); ?>
 ```
 
 Find *more information* [here](http://digwp.com/2009/06/including-jquery-in-wordpress-the-right-way/), [here](http://codex.wordpress.org/Function_Reference/wp_enqueue_script) and [here](http://codex.wordpress.org/Function_Reference/wp_enqueue_style)
@@ -73,12 +73,12 @@ You can add the JavaScript and CSS files in a similar manor to the Wordpress isn
 ```php
 <?php
 // JavaScript
-drupal_add_js(drupal_get_path('theme', 'mytheme') .'/path/to/jquery.qtip.min.js'); // Within a theme
-drupal_add_js(drupal_get_path('module', 'mymodule') .'/path/to/jquery.qtip.min.js'); // Within a module
+drupal_add_js(drupal_get_path('theme', 'mytheme') . '/path/to/jquery.qtip.min.js'); // Within a theme
+drupal_add_js(drupal_get_path('module', 'mymodule') . '/path/to/jquery.qtip.min.js'); // Within a module
 
 // CSS Styles
-drupal_add_css(drupal_get_path('theme', 'mytheme') .'/path/to/jquery.qtip.min.css'); // Within a theme
-drupal_add_css(drupal_get_path('module', 'mymodule') .'/path/to/jquery.qtip.min.css'); // Within a module
+drupal_add_css(drupal_get_path('theme', 'mytheme') . '/path/to/jquery.qtip.min.css'); // Within a theme
+drupal_add_css(drupal_get_path('module', 'mymodule') . '/path/to/jquery.qtip.min.css'); // Within a module
 ?>
 ```
 
