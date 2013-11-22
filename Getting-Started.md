@@ -2,16 +2,17 @@
 
 <a name="gettingstarted.jquery" data-type="group"></a>
 ## jQuery version support
-qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x releases
+qTip2 requires jQuery `1.6` and up, and is also compatible with the new jQuery `2.x` releases
 
-**Note: ** Prior to the qTip 2.1 release, jQuery 1.9.x support was broken due to `$.browser` removal. Ensure you're using the latest release to fix these issues.
+**Note: ** Prior to the qTip `2.1` release, jQuery `1.9.x` support was broken due to `$.browser` removal. Ensure you're using the latest release to fix these issues.
 
 <a name="gettingstarted.imagesloaded" data-type="group"></a>
 ## Image support
 ### *Optional*:  imagesLoaded plugin
-If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded](http://desandro.github.io/imagesloaded/) release for *buttery smooth positioning*!
+If you plan on using qTip2 with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded](http://desandro.github.io/imagesloaded/) release for *buttery smooth positioning*!
 
-**Note**: *This is included in the download package, as well as the [archive files](http://qtip2.com/v/)*
+**v2.1.x Note**: *the imagesLoaded plugin is included in the `jquery.qtip.js` in these releases, so you do not need to add it manually. However, this was moved into a separate plug in `v2.2` and requires you include it manually, for dependency management purposes.*
+
 
 <a name="gettingstarted.static" data-type="group"></a>
 ## Static HTML page
