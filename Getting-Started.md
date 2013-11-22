@@ -11,6 +11,34 @@ qTip2 requires jQuery 1.6 and up, and is also compatible with the new jQuery 2.x
 ### *Optional*:  imagesLoaded plugin
 If you plan on using qTip<sup>2</sup> with *complex content that contains images*, make sure to grab **and include** the latest [jquery.imagesLoaded](http://desandro.github.io/imagesloaded/) release for *buttery smooth positioning*!
 
+<a name="gettingstarted.static" data-type="group"></a>
+## Static HTML page
+Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
+
+```html
+<html>
+<head>
+<title>My site</title>
+<!-- jQuery in the head (ideally) -->
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+
+<!-- CSS file -->
+<link type="text/css" rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.css" />
+</head>
+<body>
+
+<!-- Include either the minifed or production version, not both -->
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.js"></script>
+
+<!-- Optional: imagesLoaded dependancy to better support images inside your tooltips -->
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.1/jquery.imagesloaded.min.js"></script>
+</body>
+</html>
+```
+
+**Note:** Make sure to include either the minified *or* the un-minified script, **not both!** <br/>
+**Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
+
 <a name="gettingstarted.wordpress" data-type="group"></a>
 ## Wordpress
 You'll need to use Wordpress's wp_enqeueue_script function to load qTip2 into your blog. Load up your current theme's file and locate your wp_head call. Insert this before it:
@@ -69,34 +97,6 @@ $document->addStyleSheet('/media/system/js/jquery.qtip.min.css'); // Change the 
 
 For more information see [this Joomla Wiki article](http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page)
 
-<a name="gettingstarted.static" data-type="group"></a>
-## Static HTML page
-Now you have the jQuery library and qTip<sup>2</sup> files, it's time to include them within your HTML. I **highly recommend** that all non-essential (i.e. non-library) JavaScript includes be placed just before the end *&lt;/body&gt;* tag as this ensures the DOM is loaded before manipulation of it occurs, and the scripts don't block other resources. This isn't a requirement, simply an insiders tip!
-
-```html
-<html>
-<head>
-<title>My site</title>
-<!-- jQuery in the head (ideally) -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-
-<!-- CSS file -->
-<link type="text/css" rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.css" />
-</head>
-<body>
-
-<!-- Include either the minifed or production version, not both -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/qtip2/2.1.0/jquery.qtip.min.js"></script>
-
-<!-- Optional: imagesLoaded dependancy to better support images inside your tooltips -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/3.0.1/jquery.imagesloaded.min.js"></script>
-</body>
-</html>
-```
-
-**Note:** Make sure to include either the minified *or* the un-minified script, **not both!** <br/>
-**Note:** Notice *the jQuery library is included <b>before</b> qTip<sup>2</sup>*. This is absolutely essential for correct functioning of the plugin!
-
 <a name="gettingstarted.bower" data-type="group"></a>
 ## [Bower](https://github.com/bower/bower)
 To install qTip2 using Twitter's Bower package mananagement, simply type...
@@ -122,7 +122,7 @@ qTip2 is also a valid AMD module that works with [RequireJS](http://requirejs.or
 ```js
 requirejs.config({
 	paths: {
-		"imagesLoaded": "/path/to/imagesLoaded.min", // Required by qTip2 whilst using AMD
+		"imagesLoaded": "/path/to/imagesLoaded.pkg.min", // Optional "dependancy"
 		"qtip2": "/path/to/jquery.qtip.min"
 	}
 });
