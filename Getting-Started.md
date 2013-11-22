@@ -19,13 +19,14 @@ I **highly recommend** that all non-essential (i.e. non-library) JavaScript incl
 <html>
 <head>
 <title>My site</title>
-<!-- jQuery in the head (ideally) -->
-<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
 
 <!-- CSS file -->
 <link type="text/css" rel="stylesheet" href="/path/to/jquery.qtip.css" />
 </head>
 <body>
+
+<!-- jQuery FIRST i.e. before qTip (and all other scripts too usually) -->
+<script type="text/javascript" src="/path/to/jquery.min.js"></script>
 
 <!-- Include either the minifed or production version, NOT both!! -->
 <script type="text/javascript" src="/path/to/jquery.qtip.css"></script>
