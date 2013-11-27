@@ -32,7 +32,7 @@ I **highly recommend** that all non-essential (i.e. non-library) JavaScript incl
 <script type="text/javascript" src="/path/to/jquery.min.js"></script>
 
 <!-- Include either the minifed or production version, NOT both!! -->
-<script type="text/javascript" src="/path/to/jquery.qtip.css"></script>
+<script type="text/javascript" src="/path/to/jquery.qtip.js"></script>
 
 <!-- Optional: imagesLoaded script to better support images inside your tooltips -->
 <script type="text/javascript" src="/path/to/jquery.imagesloaded.pkg.min.js"></script>
