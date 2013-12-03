@@ -56,7 +56,7 @@ function log() { console.log(this); };
 
 log(); // Will print out the "window" (log function has no set scope) 
 log.call([ 1 ]) // Will print out the "[ 1 ]" array
-log.apply({ foo: "bar" }); // Wll print out the "{ foo:"bar" }" object
+log.apply({ foo: "bar" }); // Will print out the "{ foo:"bar" }" object
 ```
 
 Almost all of the jQuery methods which take a function as their parameter also set the value of "this" to refer to the element itself (or each element, if the jQuery object contains more than one). For example:
@@ -68,14 +68,14 @@ $('a').each(function() { // Grab all "<a>" elements, and for each...
 
 $('[title]').qtip({ // Grab all elements with a title attribute
 	content: {
-		text: $(this).next(); // Won't work, because "this" is the window element!
+		text: $(this).next() // Won't work, because "this" is the window element!
 	}
 });
 
 $('[title]').each(function() { // Grab all elements with a title attribute,and set "this"
 	$(this).qtip({ // 
 		content: {
-			text: $(this).next(); // WILL work, because .each() sets "this" to refer to each element
+			text: $(this).next() // WILL work, because .each() sets "this" to refer to each element
 		}
 	});
 });
