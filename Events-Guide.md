@@ -96,7 +96,7 @@ Now you've seen qTip2 isn't just limited to creating regular old tooltips, but c
 
 <a name="events.delegation" data-type="group"></a>
 ## Delegation <font>.on() / live() / .delegate()</font>
-There are plenty of tooltip scripts out there that support jQuery's new to 1.4 .live() and .delegate()… so why should qTip2 be any exception? Well thankfully for you it isn't! To understand how to use these special event delegation techniques, it's best to simply dive into a code example and explain exactly what's happening:
+There are plenty of tooltip scripts out there that support jQuery's new to 1.4 `.live()` / `.delegate()` / `.on`… so why should qTip2 be any exception? Well thankfully for you it isn't! To understand how to use these special event delegation techniques, it's best to simply dive into a code example and explain exactly what's happening:
 
 ```js
 // We'll encapsulate our .qtip() call in your .on() handler method
@@ -130,7 +130,7 @@ This part tells jQuery to run the defined function on all elements matched by th
 
 ### `.qtip` call
 
-Now we have the `.qtip()` method being called via our .live() handler, let's take a look at the options required for this to work:
+Now we have the `.qtip()` method being called via our .on() handler, let's take a look at the options required for this to work:
 
 ```js
 $(this).qtip({
@@ -143,7 +143,7 @@ $(this).qtip({
 }, event); // Pass through our live event to qTip
 ```
 
-To make sure our tooltips aren't re-created when the DOM is updated, we make sure our `overwrite` option is set to `false`. This is especially vital when using the [$.ajax](./ajax) functionality. Next we setup our `show.event` to use the same `event.type` as the original `.live()` handler. This isn't required, but it's shorter than writing out our 'mouseover' string twice, and it minifies better!
+To make sure our tooltips aren't re-created when the DOM is updated, we make sure our `overwrite` option is set to `false`. This is especially vital when using the [$.ajax](./ajax) functionality. Next we setup our `show.event` to use the same `event.type` as the original `.on()` handler. This isn't required, but it's shorter than writing out our 'mouseover' string twice, and it minifies better!
 
 Also, `show.ready` option should be `true`, which causes the tooltip to render and show as soon as the `.qtip()` method is called. This is vital, as otherwise the qTip will *only show up on subsequent event triggers*, not the initial one! Also, remember to pass the `event` object as the second `.qtip()` parameter, otherwise certain [positioning](./position) stuff won't work as expected!
 
