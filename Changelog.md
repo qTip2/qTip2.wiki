@@ -96,6 +96,9 @@ Starting with `v2.2.0`, the `Modal` plugin no longer uses dynamically updated `p
 
 <a name="2.1.1-summary"></a>
 
+- Fixed negative tip offset on 'center' positions (#556)
+- Fixed error when using both title and position (#511)
+- **Fix bower.json** - Fixes `bower install qtip2` command (#550)
 
 <a name="2.1.1-changelog"></a>
 ### Changelog
