@@ -108,7 +108,6 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 - [f573904](http://github.com/qTip2/qTip2/commit/f573904bd28a7dec54749f1c63c696137ae2889c) - Update tips.js
 - [303110f](http://github.com/qTip2/qTip2/commit/303110ff082c6dc1f3a9aa876560740e963833c3) - Merge pull request [#553](http://github.com/qTip2/qTip2/issues/553) from Netrumble/patch-1
 - [3e5d711](http://github.com/qTip2/qTip2/commit/3e5d71117169822b8f1719df96f822b947a55e1e) - Fix negative tip offset on 'center' positions. Fixes [#556](http://github.com/qTip2/qTip2/issues/556)
-- [9711924](http://github.com/qTip2/qTip2/commit/97119241d54a0612a7b24ee5b9eda34255954fb4) - Update to v2.1.1
 
 <a name="2.1.0"></a>
 ## 2.1.0
