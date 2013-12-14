@@ -6,13 +6,13 @@
 
 <a name="2.2.0-imagesloaded"></a>
 ### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
-2.2 removed the [imagesLoaded](https://github.com/desandro/imagesloaded) library from the main `jquery.qtip.js` file in favour of a separate include, to allow for easier use with RequireJS and other AMD loaders.
+`v2.2.0` removes the [imagesLoaded](https://github.com/desandro/imagesloaded) library from the main `jquery.qtip.js` file in favour of a separate include, to allow for easier use with RequireJS and other AMD loaders.
 
 If you were previously relying on the imagesLoaded plugin for proper positioning of tooltips with images within them, please make sure to include the `imagesLoaded.pkg.min.js` on your site **after** qTip2.
 
 <a name="2.2.0-modal-backdrop"></a>
 ### Modal backdrop `position: fixed`
-Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
+Starting with `v2.2.0`, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
 
 <a name="2.2.0-tip-asymmetrical"></a>
 - Asymmetrical tip dimensions fixed (#558)
