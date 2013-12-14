@@ -11,7 +11,7 @@
 If you were previously relying on the imagesLoaded plugin for proper positioning of tooltips with images within them, please make sure to include the `imagesLoaded.pkg.min.js` on your site **after** qTip2.
 
 <a name="2.2.0-modal-backdrop"></a>
-### Modal backdrop now uses `position: fixed` and `100%` dimensions 
+### Modal backdrop `position: fixed`
 Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
 
 <a name="2.2.0-tip-asymmetrical"></a>
