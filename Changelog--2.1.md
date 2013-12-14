@@ -3,16 +3,17 @@
 <a name="2.2.0"></a>
 ## 2.2.0
 
+<a name="2.2.0-changelog"></a>
 ### Summary
 
 <a name="2.2.0-imagesloaded"></a>
-### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+#### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
 2.2 removed the [imagesLoaded](https://github.com/desandro/imagesloaded) library from the main `jquery.qtip.js` file in favour of a separate include, to allow for easier use with RequireJS and other AMD loaders.
 
 If you were previously relying on the imagesLoaded plugin for proper positioning of tooltips with images within them, please make sure to include the `imagesLoaded.pkg.min.js` on your site **after** qTip2.
 
 <a name="2.2.0-modal-backdrop"></a>
-### Modal backdrop now uses `position: fixed` and `100%` dimensions 
+#### Modal backdrop now uses `position: fixed` and `100%` dimensions 
 Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
 
 <a name="2.2.0-tip-asymmetrical"></a>
@@ -20,7 +21,7 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 `2.1.0` introduced a rendering issue with tips which had a wider width than height. This is now fixed in `v2.2.0`
 
 
-
+<a name="2.2.0-commits"></a>
 ### Commit history
 - [9f26e61](http://github.com/qTip2/qTip2/commit/9f26e6186bbdd8e39a32144f0d960af5e09e52ba) - Remove imagesloaded requirement in AMD definition
 - [251b874](http://github.com/qTip2/qTip2/commit/251b87441e908f3a2fa5def9855097a7aa99acb5) - Ensure BROWSER falls in the var statement, as it lies outside the local scope currently. Fixes [#557](http://github.com/qTip2/qTip2/issues/557)
@@ -95,24 +96,39 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 <a name="2.1.1"></a>
 ## 2.1.1
 
-<a name="2.1.1-bugs"></a>
-- Fix negative tip offset on 'center' positions (#556).
-- Fix error when using both title and position (#511).
+<a name="2.1.1-summary"></a>
+### Summary
+- Fixed negative tip offset on 'center' positions (#556).
+- Fixed error when using both title and position (#511).
 - **Fix bower.json** - Fixes `bower install qtip2` command (#550).
+
+<a name="2.1.1-bugs"></a>
+### Commit history
+- [d017a4e](http://github.com/qTip2/qTip2/commit/d017a4e41be29638eb2692078c6ccf8fa095abf4) - Add travis header to README.md
+- [107be86](http://github.com/qTip2/qTip2/commit/107be8699f9a29afa92a527bb4cae759a43b3a19) - Add Travis YML file
+- [a7a4a72](http://github.com/qTip2/qTip2/commit/a7a4a72d711b22fef90edae958d83f9b04785371) - Fix travis YML file format
+- [7f57e37](http://github.com/qTip2/qTip2/commit/7f57e37265510f69025f544d48f995e1580d3ad5) - Fix bower.json
+- [f573904](http://github.com/qTip2/qTip2/commit/f573904bd28a7dec54749f1c63c696137ae2889c) - Update tips.js
+- [303110f](http://github.com/qTip2/qTip2/commit/303110ff082c6dc1f3a9aa876560740e963833c3) - Merge pull request [#553](http://github.com/qTip2/qTip2/issues/553) from Netrumble/patch-1
+- [3e5d711](http://github.com/qTip2/qTip2/commit/3e5d71117169822b8f1719df96f822b947a55e1e) - Fix negative tip offset on 'center' positions. Fixes [#556](http://github.com/qTip2/qTip2/issues/556)
+- [9711924](http://github.com/qTip2/qTip2/commit/97119241d54a0612a7b24ee5b9eda34255954fb4) - Update to v2.1.1
 
 <a name="2.1.0"></a>
 ## 2.1.0
 
+<a name="2.1.0-summary"></a>
+### Summary
+
 <a name="2.1.0-requirements"></a>
-### jQuery 1.5.1+ requirement
+#### jQuery 1.5.1+ requirement
 2.1 and above now requires jQuery **1.5.1** or above, and makes extensive use of the [Deferred Objects](http://api.jquery.com/category/deferred-object/) specification, used in various new features discussed  below.
 
 <a name="2.1.0-jquery"></a>
-### jQuery 1.9.x and 2.x support
+#### jQuery 1.9.x and 2.x support
 qTip2 now supports both jQuery 1.9.x and 2.x releases natively, with removal of the `$.browser` checks in favour of more standardised checks.
 
 <a name="2.1.0-dependancies"></a>
-### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+#### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
 2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 3.0](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of it's [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
 
 If you're using the imagesLoaded plugin on your page already, either within your own code or as a dependency for another plugin, qTip2 will tabke advantage of it. If you're not, make sure to include it,
@@ -121,7 +137,7 @@ with instructions available here: https://github.com/Craga89/qTip2/wiki/Getting-
 **Please consult the [Dependencies issues](https://github.com/Craga89/qTip2/issues?labels=Dependancies&page=1&state=closed) for further information on known bugs**
 
 <a name="2.1.0-ajax"></a>
-### AJAX plugin removal
+#### AJAX plugin removal
 The [AJAX plugin](./AJAX) has now been removed and it's functionality deprecated. AJAX requests can (and should) now be made via a regular [$.ajax()](http://api.jquery.com/jQuery.ajax/) call within a function call. 
 
 Please consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for further information and demonstrations.
@@ -129,23 +145,138 @@ Please consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for furt
 **Please note:** *For now your old `content.ajax` code will automatically be converted to the correct syntax, but the `content.ajax` option is now deprecated and will likely be _removed_ in a future release. Please convert your code to the new syntax to avoid breakages!*
 
 <a name="2.1.0-contenttitle"></a>
-### `content.title` Object deprecated
+#### `content.title` Object deprecated
 `content.title.text` and `content.title.button` have been deprecated and expanded out into `content.title` and `content.button` respectively. Supplying `content.title` as an object containing `text` and `button` keys will be *automatically converted* to the new syntax.
 
 **Please note:** *For now your old `content.title` object will automatically be expanded to the correct syntax, but is now deprecated and will likely be _removed_ in a future release. Please convert your code to the new syntax to avoid breakages!*
 
 <a name="2.1.0-titleajax"></a>
-### `content.title` AJAX support
+#### `content.title` AJAX support
 Thanks to the deprecation of the AJAX plugin (discussed above), you can now use the same `.ajax()` syntax used for grabbing content for the title too! Consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for further information and demonstrations.
 
 <a name="2.1.0-svg"></a>
-### SVG complex shape support
+#### SVG complex shape support
 qTip 2.1 now supports proper boundary detection on all standard [SVG 1.1 shapes](http://www.w3.org/TR/SVG/shapes.html), matching previous support for similar shapes in the [Imagemap plugin](./Imagemap).
 
 <a name="2.1.0-bower"></a>
-### Bower
+#### Bower
 Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/).
 
 <a name="2.1.0-grunt"></a>
-### Grunt 0.4
+#### Grunt 0.4
 2.1 now uses the latest [Grunt](http://gruntjs.com/) version and associated modules. If you're creating [custom builds](./Custom-build) you'll need to read the [Getting Started](http://gruntjs.com/getting-started) guide for information on changes, as well as the [custom builds](./Custom-build) guide.
+
+<a name="2.1.0-commits"></a>
+### Commit history
+- [7e0c3a8](http://github.com/qTip2/qTip2/commit/7e0c3a8d7c0c5c7296c5e12c858c9a482929bd35) - Reference availability on CDNJS
+- [b5360ad](http://github.com/qTip2/qTip2/commit/b5360ad7623b36c29d1814c7d1867eab6cd40fe1) - Merge pull request [#450](http://github.com/qTip2/qTip2/issues/450) from mariusbutuc/master
+- [9186d48](http://github.com/qTip2/qTip2/commit/9186d488a98d636ee72cf7f3f6ceac5818609623) - Much better versioning and hooks removal.
+- [f353706](http://github.com/qTip2/qTip2/commit/f353706b3cb5069dda205b9fed92eb1cc267583f) - Add border-radius to titlebar element of qtip-rounded class.
+- [26f78e9](http://github.com/qTip2/qTip2/commit/26f78e96a71374aa0119ba91bbdffb25e12d4648) - Fixed problem with event ordering that fixes [#456](http://github.com/qTip2/qTip2/issues/456).
+- [5b88572](http://github.com/qTip2/qTip2/commit/5b88572a6de0c5e626608a7fe2add1e90cbb3c8e) - Ensure we bind to scroll event of position.container as well as viewport for correct positioning. Fixes [#454](http://github.com/qTip2/qTip2/issues/454)
+- [bcb3ae2](http://github.com/qTip2/qTip2/commit/bcb3ae2688add36fdf0756b4d751a730aca35e57) - Update builds.
+- [386da94](http://github.com/qTip2/qTip2/commit/386da943ed5b233b2fd984c4444eecf136aecc77) - Allow show.solo to accept a jQuery selector. Closes [#452](http://github.com/qTip2/qTip2/issues/452)
+- [d6d5523](http://github.com/qTip2/qTip2/commit/d6d55233100c28e3524df9005bbd821653b345f1) - Update src/core.js
+- [22d8628](http://github.com/qTip2/qTip2/commit/22d86284607f404c40f6f3f7c83c8198a4d5be41) - Merge pull request [#464](http://github.com/qTip2/qTip2/issues/464) from rafalbigaj/master
+- [e368cc0](http://github.com/qTip2/qTip2/commit/e368cc079c5a7e9098f19f383621fa89e392caa4) - Remove need for $.browser using custom IE detection plugin
+- [c2b22a2](http://github.com/qTip2/qTip2/commit/c2b22a2e93113168a4a26afb04f22e819a3c3c3b) - Remove code from previous commit that wasn;t meant to be there
+- [73551a9](http://github.com/qTip2/qTip2/commit/73551a9e077abbb8797709470ce22143fe49ec1c) - Fix $.cleanData recursion issue by using .one instead of .bind for 'remove' event
+- [ff7ae53](http://github.com/qTip2/qTip2/commit/ff7ae53ea689c61a1e59624fe74689e36c541e89) - Fix silly square bracket access using dot notation
+- [772eb68](http://github.com/qTip2/qTip2/commit/772eb68d17390ff88a9e9add7cd9f342ad2bb92f) - Better destroy improvements to re-allocate memory properly
+- [3d9d134](http://github.com/qTip2/qTip2/commit/3d9d1345df1ca50e774e1f70ba8c2df285e0293d) - Much improved modal functionality. Split Overlay and per-tooltip functionality out
+- [68e636f](http://github.com/qTip2/qTip2/commit/68e636fd744a9aae1566204c9d187136b886a986) - Move constants out into global scope
+- [cb6ec62](http://github.com/qTip2/qTip2/commit/cb6ec620db8553577a6627d6d178fac81b4527a1) - Merge
+- [0409af9](http://github.com/qTip2/qTip2/commit/0409af9e408fab84a2e8868a2b33f596806b71a9) - Fix hide.leave problem with IE. Fixes [#466](http://github.com/qTip2/qTip2/issues/466)
+- [b9d64f2](http://github.com/qTip2/qTip2/commit/b9d64f226f16e18239fd316eafab526d6d0c9622) - Add ability to prevent reposition on container/document scroll using position.adjust.scroll
+- [fa2edeb](http://github.com/qTip2/qTip2/commit/fa2edebeb82d52390ae217215397bdcc1f2b4c03) - Fix 'center' tip adjustment issue when using shift viewport repositioning. Fixes [#457](http://github.com/qTip2/qTip2/issues/457)
+- [60a993a](http://github.com/qTip2/qTip2/commit/60a993a617dcea0fb495937956fee042a975a71e) - Fix tip border issue due to missing canvas styling
+- [e037932](http://github.com/qTip2/qTip2/commit/e0379329fe7cac194a9824222455afd460fe2c04) - Add Opera hack to ensure correct positioning of tip. Fixes [#367](http://github.com/qTip2/qTip2/issues/367)
+- [d173478](http://github.com/qTip2/qTip2/commit/d173478bfdff17f853e4bbc9bc68be1acf20d574) - Make destroys non-immediate by default, hiding first then destroying. Ensure we call .toggle on modal overlay when destroying. Also ensure we remove current reference to tooltip on toggle if it has been destroyed.
+- [ddc892a](http://github.com/qTip2/qTip2/commit/ddc892a63bb6e38508b1b8242c9074c78ffb12c2) - Fix modal overlay reference bug. Fixes [#471](http://github.com/qTip2/qTip2/issues/471), thanks MaklaCof
+- [35996e3](http://github.com/qTip2/qTip2/commit/35996e3347b98e9272cd117b8fcd009fd474268b) - Set rendered flag to false when destroying too.
+- [a546127](http://github.com/qTip2/qTip2/commit/a5461277f313193ce69fa4d186f63b999e224241) - Add much better image load detecion using stripped down version of David DeSando's plugin. Also make comments look better.
+- [2e2bf7f](http://github.com/qTip2/qTip2/commit/2e2bf7f1ac965f1ef08ae426553cb8e13ccb0129) - Potential fix for max-width viewport issues
+- [b5a5d0c](http://github.com/qTip2/qTip2/commit/b5a5d0c8f55d8b473d218d4cdd8ffe219d34e379) - Fix missing event argument
+- [bb0c2f4](http://github.com/qTip2/qTip2/commit/bb0c2f455211bd1ef2f889e7b568e2afb9154636) - Fix destroy methods render check. Fixes [#476](http://github.com/qTip2/qTip2/issues/476)
+- [557ecb5](http://github.com/qTip2/qTip2/commit/557ecb57a5cdfa22532dd8d042243a7c2e0458be) - Remove ui-tooltip padding and box-shadow by default, and get rid of redundant .qtip selector
+- [8fdd636](http://github.com/qTip2/qTip2/commit/8fdd63690931fa433c24b84b52fe479f18745821) - Ensure we also adjust for parent offsets even when using SVG/Imagemap plugin.
+- [cf0d46d](http://github.com/qTip2/qTip2/commit/cf0d46d862348598a175696973bc4f9f94b6e42c) - Fix position undefined issue when using  as target
+- [5f7251b](http://github.com/qTip2/qTip2/commit/5f7251bf1016cac8a3d6bbfe1823e1f327207ef5) - Fix logic error with previous commit.
+- [8cb432d](http://github.com/qTip2/qTip2/commit/8cb432d6a327d8299a0208e1404c51949617ae44) - Use regular .attr() over getAttribute to prevent issues with non-DOM elements being passed to cleanData
+- [85e01f5](http://github.com/qTip2/qTip2/commit/85e01f5dcc9d5f609aedf1bbab3060aad07eddd0) - Re-build dist
+- [aed4705](http://github.com/qTip2/qTip2/commit/aed4705d2454c056f576a52bb47728c4dfdca1c5) - Better destroy handling. Ensure we always hide even if FALSE is returned in a hide callback, is we're currently destroying.
+- [3a13ed8](http://github.com/qTip2/qTip2/commit/3a13ed8d6c9149366d16d90b121e9369575c9ce9) - Fix issue with modal plugin and using window as target
+- [a1619f8](http://github.com/qTip2/qTip2/commit/a1619f8aac392ec9d828553eee20dd29f6a6ef22) - Add line-height to title button to fix text offset issue
+- [02d2226](http://github.com/qTip2/qTip2/commit/02d2226e0476945255ccdd043a47cdc8a137ce9a) - Fix duplicate destroy call issue by using .one
+- [be61548](http://github.com/qTip2/qTip2/commit/be6154836ae814c3af291b8ed25b82c309923be0) - Ensure no methods proceed if tooltip is destroyed.
+- [9d6c0fb](http://github.com/qTip2/qTip2/commit/9d6c0fb46f5caac6c23ed234999d452d98a7fde6) - Remove errant console.log(s)
+- [d7cd5ba](http://github.com/qTip2/qTip2/commit/d7cd5baadb95470b3127aa5608a4995ce2d57de2) - Update to the tips plugin. Fixes odd positioning bugs and adds much better color/border/radius detection
+- [1203cfc](http://github.com/qTip2/qTip2/commit/1203cfc4f70ef62452225f8915475205cac09eb0) - Ensure the tip position never goes more than -border
+- [a52de79](http://github.com/qTip2/qTip2/commit/a52de7953ffc38650bcdacd24e6f5145d03a1073) - Store mouse positions on a per tooltip basis, to prevent issues with positioning across multiple instances
+- [d8d0bf5](http://github.com/qTip2/qTip2/commit/d8d0bf52f9183126d9f0c7441db7208e7c06c383) - Deprecate content.title object in favour of content.button and content.title
+- [227c6bb](http://github.com/qTip2/qTip2/commit/227c6bb4965ce1c8aa9207316159c3fa9978f27d) - Update wiki about content.title{} deprecation and fix tips plugin reference
+- [42dd48d](http://github.com/qTip2/qTip2/commit/42dd48d0706b8a61a569a4eb53008de3e450ee8b) - Add grunt-jquery-json package and add validatee jquery JSON plugin package file.
+- [272f009](http://github.com/qTip2/qTip2/commit/272f009717d63aa3f85a50625df8d783832a3a14) - Fix spelling error in package file
+- [a2ebfe2](http://github.com/qTip2/qTip2/commit/a2ebfe28246d90f7abb8b1422520139a4f197fa6) - Ensure we focus the tooltip regardless of if the state changed or not when toggling.
+- [70d3bfc](http://github.com/qTip2/qTip2/commit/70d3bfc5987fef4e5bcd0cd97a400615d7d4e786) - Grunt 0.4, add imagesloaded dependancy and bump required jQuery to 1.5
+- [b25bdc3](http://github.com/qTip2/qTip2/commit/b25bdc30ae36ed5811ef0cca1378eff21d243404) - Re-add basic grunt task and add new all task
+- [fd1f20a](http://github.com/qTip2/qTip2/commit/fd1f20a2f9bb9d840881e0084d27eb5c8c5cf304) - Fix calculateSize error that caused tips to have wrong dimensions
+- [758d60c](http://github.com/qTip2/qTip2/commit/758d60c741319e7f7ba28bb7a7947c2fd94ed423) - Update README.md
+- [bc11d6b](http://github.com/qTip2/qTip2/commit/bc11d6be4fee1f9cd8bdd9cea6afbf7fa92099c4) - Fix jQuery 1.9.1 issues in offset plugin.
+- [b3adf94](http://github.com/qTip2/qTip2/commit/b3adf94e5be617df28594220995d6ef6a40149ef) - Fix incorrect positioning logic for CIRCLE type <area/> elements.
+- [0775f5b](http://github.com/qTip2/qTip2/commit/0775f5b2ffe8008d1efc3b12e64710f9402c9a7c) - Accidentally left in some debugging code. Take it out
+- [32391d4](http://github.com/qTip2/qTip2/commit/32391d49bad1e8b0ee439ae8801b8ee009338893) - Enforce yx-type where possible on position.my. Add much better Viewport handling to Imagemap and SVG plugins, making it possible to pass through proper height/widths for specific non-DOM elements whilst prevnting thre gular position.at adjustments. Further work to implement complex Imagemap-type positioning to SVG.
+- [55238d1](http://github.com/qTip2/qTip2/commit/55238d120c5b8da4fe67011e9d690c1629e34a0d) - SVG plugin now supports complex shapes, just like Imagemap plugin, via use of generalized polys plugin used by both.
+- [959b86b](http://github.com/qTip2/qTip2/commit/959b86b49c42317fc4afe83ec15812cb3b217889) - Ensure we parse content.title as a function first, before checking for deferreds
+- [ce86648](http://github.com/qTip2/qTip2/commit/ce8664810ca7d651b652d3890b9822727e4c8e4f) - Remove AJAX plugin in favour of a deferred approach, with deprecated content.ajax->deferred converter
+- [e9026a0](http://github.com/qTip2/qTip2/commit/e9026a074316db01cbcb2913796cbc64b3c981af) - Implement ajax.once compatibility in new Deferred casting. Remove AJAX plugin from Gruntfile
+- [5c88d38](http://github.com/qTip2/qTip2/commit/5c88d38b941d1d33dc376709e5778936ccdfb747) - Move sanitization and createWidgetClass methods to intro.js
+- [196ded1](http://github.com/qTip2/qTip2/commit/196ded15225ceb04740539f6ecef579651ce8c85) - Add checks durinf imagesLoaded wait to ensure tooltip doesn't 'stick' when mousing over the target element quickly
+- [8ccba50](http://github.com/qTip2/qTip2/commit/8ccba50b6a95421ab9b3d2bee1d57198fb03d584) - Fix outerWidth.outerHeight calls, fixes [#497](http://github.com/qTip2/qTip2/issues/497). Also reeeemvoed undocumented api.get('dimensions') and api.get('offset') methods, and moved convertNotation to intro.js
+- [14f20e8](http://github.com/qTip2/qTip2/commit/14f20e82a2229be2aaf455f26436a7e063fa0da2) - Fix small error in mouse storage causing an issue with distance hiding
+- [13c9fbc](http://github.com/qTip2/qTip2/commit/13c9fbcd3cf497ce73075ff9da3b6ae1103973f0) - Ensure 'this' context is set for Deferred content.ajax conversion
+- [2dc5061](http://github.com/qTip2/qTip2/commit/2dc506189e65a7ed383fadeddb7100c526da0ace) - Fix problem with sanitizeOptions
+- [936d5d7](http://github.com/qTip2/qTip2/commit/936d5d702ed6813e2ec02d8783d04cdfc262dcb2) - Fixborder-radius issue on titlebar element. Fixes [#500](http://github.com/qTip2/qTip2/issues/500)
+- [39c8d05](http://github.com/qTip2/qTip2/commit/39c8d05869a1dab3e59a2afda0edf128fbc82810) - Clean up option sanitization and globalize invalidOpt and invalidContent methods
+- [4c2ac46](http://github.com/qTip2/qTip2/commit/4c2ac46e39d1875a63c3466fc7914ef2875ec479) - Fix destroy logic to ensure it doesn't error out within show/hide handlers. Use = null instead of delete
+- [7ca6ee3](http://github.com/qTip2/qTip2/commit/7ca6ee38a863da2dc89fc2adc39edb159ca77dfd) - Restructing of core library
+- [1ce2aa7](http://github.com/qTip2/qTip2/commit/1ce2aa754544c04f67ec71c7cd412c50f78f4bbb) - Fix some mouse positioning issues
+- [37c6c1b](http://github.com/qTip2/qTip2/commit/37c6c1bc4dd08cdad00eb9e1cfa317130a95050b) - Dump to version 2.1
+- [581224d](http://github.com/qTip2/qTip2/commit/581224de9fae6347f4e622d091ebb733c8c445ca) - Add triggering flag to fix destroy on hide bug. Also ensure we hide if calling destroy() when rendered
+- [556396e](http://github.com/qTip2/qTip2/commit/556396e06b87a6dce1a81b1179c92ec22534057b) - Ensure process is only called once in destroy
+- [3e667f3](http://github.com/qTip2/qTip2/commit/3e667f302e90b0a5bd6d28301663e9e92570fbb2) - Use delete instead of setting to null. Fixes [#505](http://github.com/qTip2/qTip2/issues/505)
+- [8152102](http://github.com/qTip2/qTip2/commit/81521024ab6b470e8146303be2c03bd8caff5e14) - Remove console logs... woops.
+- [a876606](http://github.com/qTip2/qTip2/commit/a876606bd57903acfa2be9d900808dfe27a5589c) - Ensure we cue ajax.success and ajax.error handlers before set in content.ajax converter to ensure compat with 2.0
+- [3589915](http://github.com/qTip2/qTip2/commit/35899152aa02f530950e21aa002fe8c980ed2f1c) - Fix issue with content.text being ignored in content.ajax conversion
+- [6d7e391](http://github.com/qTip2/qTip2/commit/6d7e39170ca06af7f2319debe28b8bf1532b0b1e) - Fix package.json file
+- [abd9a1a](http://github.com/qTip2/qTip2/commit/abd9a1acda3ba51c94e3ec858ff1d7c099af7e50) - Fix event bindings
+- [27a7da1](http://github.com/qTip2/qTip2/commit/27a7da178d4c46d8abd7527a59b274acbce04696) - Fix missing whitespace issue in event namespacing
+- [0103d41](http://github.com/qTip2/qTip2/commit/0103d410189309621aa2d10fe4bf0db2eb6edcc5) - Tips improvements and fixes
+- [036b0f8](http://github.com/qTip2/qTip2/commit/036b0f856bdb6c9b3acc16cc66a0cda5dbc478c6) - Further improvements and separation of files for better organisation.
+- [f1f588f](http://github.com/qTip2/qTip2/commit/f1f588f849b24af5801a2dfc75fb35627053159f) - Initial tips.js conversion work
+- [bd10787](http://github.com/qTip2/qTip2/commit/bd10787758a0899e8a1f83e406cb589e50e8e21a) - Tips plugin converted to new protype format
+- [c87b668](http://github.com/qTip2/qTip2/commit/c87b66898612dc6f9703f4b0d722d97c7024accd) - Ensure content is set prior to ajax.once: false requests. Final fix [#513](http://github.com/qTip2/qTip2/issues/513)
+- [cda2d90](http://github.com/qTip2/qTip2/commit/cda2d900d815c4854030808b048673bd5c36c6ee) - Add gitmodule check to gruntfile
+- [8e06fe7](http://github.com/qTip2/qTip2/commit/8e06fe796a5977f2e1e87bb1e5437fa356bf3640) - Convert modal and ie6 plugins over to new prototype syntax
+- [4acc8d0](http://github.com/qTip2/qTip2/commit/4acc8d0355088ffe09ae8fab6aeb164354f07a1b) - Use event delegation for common events handlers. Add new data-qtip-id attribute to target and tooltips. Remove data-hasqtip helper in favour of former improvement.
+- [6e97407](http://github.com/qTip2/qTip2/commit/6e974070638afb628545b4d8d8b5eb063f241d9e) - Fix offste calculation problem when using overflow parent
+- [6a2db0d](http://github.com/qTip2/qTip2/commit/6a2db0d0122e6ccb40e4ac9be739b0a61993f17f) - Fix [#519](http://github.com/qTip2/qTip2/issues/519) problem of deferred loading after $.ready. Also fix error in content load.
+- [7c118c7](http://github.com/qTip2/qTip2/commit/7c118c7b315e43c6b082f82ed73076f81e91890d) - Fix loop issue in venorCSS causing issues in OldIE
+- [cf5bc0d](http://github.com/qTip2/qTip2/commit/cf5bc0da5b13eb3f030ba670e611c96b66989740) - Put least expensive checks first
+- [8e7d07f](http://github.com/qTip2/qTip2/commit/8e7d07faaa3d54b42dd85291ac7a2e87fb7e782c) - Merge pull request [#527](http://github.com/qTip2/qTip2/issues/527) from timtucker/patch-1
+- [273f3d8](http://github.com/qTip2/qTip2/commit/273f3d8890766cf391786933e1973deceb491170) - Fix disabling
+- [b14a748](http://github.com/qTip2/qTip2/commit/b14a748f198163184fa5b58987f3667f6e93893a) - Fix positioning binding
+- [de8a799](http://github.com/qTip2/qTip2/commit/de8a7995126794e62091deaf447e2501aae497d9) - Take body offset into account when using mouse positioning
+- [9485f43](http://github.com/qTip2/qTip2/commit/9485f43bf896cb5d19b43941da2e1bd363bc0aa5) - Added px to 10 value in qtip-tipsy qtip-titlebar and qtip-tipsy qtip-content padding
+- [d146271](http://github.com/qTip2/qTip2/commit/d146271d3440dcc3e156f05832a2848bd2c38ad7) - Merge pull request [#531](http://github.com/qTip2/qTip2/issues/531) from eusonlito/master
+- [78790c9](http://github.com/qTip2/qTip2/commit/78790c92569ed7e624dbf015bdf68f5d1c2bdb6e) - Add dist/ and node_modules/ to .gitignore
+- [4fc6b06](http://github.com/qTip2/qTip2/commit/4fc6b06950125c15073c4b4a62904578a4d1b4f3) - Merge pull request [#537](http://github.com/qTip2/qTip2/issues/537) from ThiefMaster/patch-1
+- [32227f1](http://github.com/qTip2/qTip2/commit/32227f15ad18ce5e073522efb7b4a76642ff0264) - Use detach() instead of remove. Fixes [#543](http://github.com/qTip2/qTip2/issues/543)
+- [e688326](http://github.com/qTip2/qTip2/commit/e688326965c16385cdb2e93b210a1900f0cc28a3) - Remove imagesLoaded from the main file. Add it as dependancy and include it in dist instead.
+- [09b5810](http://github.com/qTip2/qTip2/commit/09b5810f099a40d6d92a417b1af8caaaef500908) - Use bounding box for unknown SVG elements. Fixes [#547](http://github.com/qTip2/qTip2/issues/547)
+- [ef3a37b](http://github.com/qTip2/qTip2/commit/ef3a37bc1ff77a0eea9556dd86f7969c3b018744) - Fix error in tips.js. Fixes [#545](http://github.com/qTip2/qTip2/issues/545)
+- [ef9bd72](http://github.com/qTip2/qTip2/commit/ef9bd72e9ed12a929e0b34726cefa38466a99397) - Update Read me
+- [21ba6b8](http://github.com/qTip2/qTip2/commit/21ba6b8b9594f624bd5e58791788cabcb8d5f54b) - Add bower package. Update JSON files in prep for 2.1.0
+- [ccf84b9](http://github.com/qTip2/qTip2/commit/ccf84b93961a1b650e0beb4399a0cbc2dfa71af3) - Fix buggy cleanData override. Thanks marcbc
+- [1b45e98](http://github.com/qTip2/qTip2/commit/1b45e985309599293cfd33b6c284ed0e15dc2a0c) - Always reposition after deferred has finished (especially for ajax). Fixes [#518](http://github.com/qTip2/qTip2/issues/518) displacement problem with images.
+- [8df8d98](http://github.com/qTip2/qTip2/commit/8df8d985ce2403a220547fa0c6f0694598f7440f) - Add VML-specific adjustments to offset calculations for IE8/7/6. Fixes [#514](http://github.com/qTip2/qTip2/issues/514)
