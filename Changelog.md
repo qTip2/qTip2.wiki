@@ -1,17 +1,17 @@
-# <font>Change log</font>
+# Change log <font>keep up to date on the library changes</font>
 
 <a name="2.2.0"></a>
 ## 2.2.0
 <a name="2.2.0-summary"></a>
 
 <a name="2.2.0-imagesloaded"></a>
-#### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
 2.2 removed the [imagesLoaded](https://github.com/desandro/imagesloaded) library from the main `jquery.qtip.js` file in favour of a separate include, to allow for easier use with RequireJS and other AMD loaders.
 
 If you were previously relying on the imagesLoaded plugin for proper positioning of tooltips with images within them, please make sure to include the `imagesLoaded.pkg.min.js` on your site **after** qTip2.
 
 <a name="2.2.0-modal-backdrop"></a>
-#### Modal backdrop now uses `position: fixed` and `100%` dimensions 
+### Modal backdrop now uses `position: fixed` and `100%` dimensions 
 Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
 
 <a name="2.2.0-tip-asymmetrical"></a>
@@ -114,15 +114,15 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 <a name="2.1.0-summary"></a>
 
 <a name="2.1.0-requirements"></a>
-#### jQuery 1.5.1+ requirement
+### jQuery 1.5.1+ requirement
 2.1 and above now requires jQuery **1.5.1** or above, and makes extensive use of the [Deferred Objects](http://api.jquery.com/category/deferred-object/) specification, used in various new features discussed  below.
 
 <a name="2.1.0-jquery"></a>
-#### jQuery 1.9.x and 2.x support
+### jQuery 1.9.x and 2.x support
 qTip2 now supports both jQuery 1.9.x and 2.x releases natively, with removal of the `$.browser` checks in favour of more standardised checks.
 
 <a name="2.1.0-dependancies"></a>
-#### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
 2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 3.0](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of it's [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
 
 If you're using the imagesLoaded plugin on your page already, either within your own code or as a dependency for another plugin, qTip2 will tabke advantage of it. If you're not, make sure to include it,
@@ -131,7 +131,7 @@ with instructions available here: https://github.com/Craga89/qTip2/wiki/Getting-
 **Please consult the [Dependencies issues](https://github.com/Craga89/qTip2/issues?labels=Dependancies&page=1&state=closed) for further information on known bugs**
 
 <a name="2.1.0-ajax"></a>
-#### AJAX plugin removal
+### AJAX plugin removal
 The [AJAX plugin](./AJAX) has now been removed and it's functionality deprecated. AJAX requests can (and should) now be made via a regular [$.ajax()](http://api.jquery.com/jQuery.ajax/) call within a function call. 
 
 Please consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for further information and demonstrations.
@@ -139,25 +139,25 @@ Please consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for furt
 **Please note:** *For now your old `content.ajax` code will automatically be converted to the correct syntax, but the `content.ajax` option is now deprecated and will likely be _removed_ in a future release. Please convert your code to the new syntax to avoid breakages!*
 
 <a name="2.1.0-contenttitle"></a>
-#### `content.title` Object deprecated
+### `content.title` Object deprecated
 `content.title.text` and `content.title.button` have been deprecated and expanded out into `content.title` and `content.button` respectively. Supplying `content.title` as an object containing `text` and `button` keys will be *automatically converted* to the new syntax.
 
 **Please note:** *For now your old `content.title` object will automatically be expanded to the correct syntax, but is now deprecated and will likely be _removed_ in a future release. Please convert your code to the new syntax to avoid breakages!*
 
 <a name="2.1.0-titleajax"></a>
-#### `content.title` AJAX support
+### `content.title` AJAX support
 Thanks to the deprecation of the AJAX plugin (discussed above), you can now use the same `.ajax()` syntax used for grabbing content for the title too! Consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for further information and demonstrations.
 
 <a name="2.1.0-svg"></a>
-#### SVG complex shape support
+### SVG complex shape support
 qTip 2.1 now supports proper boundary detection on all standard [SVG 1.1 shapes](http://www.w3.org/TR/SVG/shapes.html), matching previous support for similar shapes in the [Imagemap plugin](./Imagemap).
 
 <a name="2.1.0-bower"></a>
-#### Bower
+### Bower
 Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/).
 
 <a name="2.1.0-grunt"></a>
-#### Grunt 0.4
+### Grunt 0.4
 2.1 now uses the latest [Grunt](http://gruntjs.com/) version and associated modules. If you're creating [custom builds](./Custom-build) you'll need to read the [Getting Started](http://gruntjs.com/getting-started) guide for information on changes, as well as the [custom builds](./Custom-build) guide.
 
 <a name="2.1.0-changelog"></a>
