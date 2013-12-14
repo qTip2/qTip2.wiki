@@ -15,7 +15,7 @@ If you were previously relying on the imagesLoaded plugin for proper positioning
 Starting with `v2.2.0`, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
 
 <a name="2.2.0-tip-asymmetrical"></a>
-- Asymmetrical tip dimensions fixed (#558)
+### Asymmetrical tip dimensions fixed ([#558](http://github.com/qTip2/qTip2/issues/558))
 `2.1.0` introduced a rendering issue with tips which had a wider width than height. This is now fixed in `v2.2.0`
 
 
