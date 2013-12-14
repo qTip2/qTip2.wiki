@@ -3,7 +3,7 @@
 <a name="2.2.0"></a>
 ## 2.2.0
 
-<div class="full">
+
 - [9f26e61](http://github.com/qTip2/qTip2/commit/9f26e6186bbdd8e39a32144f0d960af5e09e52ba) &bullet; Remove imagesloaded requirement in AMD definition
 - [251b874](http://github.com/qTip2/qTip2/commit/251b87441e908f3a2fa5def9855097a7aa99acb5) &bullet; Ensure BROWSER falls in the var statement, as it lies outside the local scope currently. Fixes [#557](http://github.com/qTip2/qTip2/issues/557)
 - [e253a01](http://github.com/qTip2/qTip2/commit/e253a014bc2476409880ac8374db62e44196982b) &bullet; Enable strict mode, and fix global variable problems.
@@ -72,7 +72,6 @@
 - [9c3ba18](http://github.com/qTip2/qTip2/commit/9c3ba183d3db640e2e0fa289a78810df485c63ae) &bullet; Update imagesLoaded
 - [26ef1a3](http://github.com/qTip2/qTip2/commit/26ef1a38c7c6d4d230ebcce3b175e8ab8f5e0ef2) &bullet; Fix bower path
 - [cf67c1f](http://github.com/qTip2/qTip2/commit/cf67c1f9f24b3c5ea46947fab80cb0a8a9f67461) &bullet; Use :visible filter instead of checking offsetWidth
-</div>
 
 
 <a name="2.1.1"></a>
