@@ -2,9 +2,7 @@
 
 <a name="2.2.0"></a>
 ## 2.2.0
-
-<a name="2.2.0-changelog"></a>
-### Summary
+<a name="2.2.0-summary"></a>
 
 <a name="2.2.0-imagesloaded"></a>
 #### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
@@ -97,7 +95,6 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 ## 2.1.1
 
 <a name="2.1.1-summary"></a>
-### Summary
 - Fixed negative tip offset on 'center' positions (#556).
 - Fixed error when using both title and position (#511).
 - **Fix bower.json** - Fixes `bower install qtip2` command (#550).
@@ -115,9 +112,7 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 
 <a name="2.1.0"></a>
 ## 2.1.0
-
 <a name="2.1.0-summary"></a>
-### Summary
 
 <a name="2.1.0-requirements"></a>
 #### jQuery 1.5.1+ requirement
