@@ -19,8 +19,8 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 `2.1.0` introduced a rendering issue with tips which had a wider width than height. This is now fixed in `v2.2.0`
 
 
-<a name="2.2.0-commits"></a>
-### Commit history
+<a name="2.2.0-changelog"></a>
+### Changelog
 - [9f26e61](http://github.com/qTip2/qTip2/commit/9f26e6186bbdd8e39a32144f0d960af5e09e52ba) - Remove imagesloaded requirement in AMD definition
 - [251b874](http://github.com/qTip2/qTip2/commit/251b87441e908f3a2fa5def9855097a7aa99acb5) - Ensure BROWSER falls in the var statement, as it lies outside the local scope currently. Fixes [#557](http://github.com/qTip2/qTip2/issues/557)
 - [e253a01](http://github.com/qTip2/qTip2/commit/e253a014bc2476409880ac8374db62e44196982b) - Enable strict mode, and fix global variable problems.
@@ -99,8 +99,8 @@ Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `positi
 - Fixed error when using both title and position (#511).
 - **Fix bower.json** - Fixes `bower install qtip2` command (#550).
 
-<a name="2.1.1-bugs"></a>
-### Commit history
+<a name="2.1.1-changelog"></a>
+### Changelog
 - [d017a4e](http://github.com/qTip2/qTip2/commit/d017a4e41be29638eb2692078c6ccf8fa095abf4) - Add travis header to README.md
 - [107be86](http://github.com/qTip2/qTip2/commit/107be8699f9a29afa92a527bb4cae759a43b3a19) - Add Travis YML file
 - [a7a4a72](http://github.com/qTip2/qTip2/commit/a7a4a72d711b22fef90edae958d83f9b04785371) - Fix travis YML file format
@@ -161,8 +161,8 @@ Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/)
 #### Grunt 0.4
 2.1 now uses the latest [Grunt](http://gruntjs.com/) version and associated modules. If you're creating [custom builds](./Custom-build) you'll need to read the [Getting Started](http://gruntjs.com/getting-started) guide for information on changes, as well as the [custom builds](./Custom-build) guide.
 
-<a name="2.1.0-commits"></a>
-### Commit history
+<a name="2.1.0-changelog"></a>
+### Changelog
 - [7e0c3a8](http://github.com/qTip2/qTip2/commit/7e0c3a8d7c0c5c7296c5e12c858c9a482929bd35) - Reference availability on CDNJS
 - [b5360ad](http://github.com/qTip2/qTip2/commit/b5360ad7623b36c29d1814c7d1867eab6cd40fe1) - Merge pull request [#450](http://github.com/qTip2/qTip2/issues/450) from mariusbutuc/master
 - [9186d48](http://github.com/qTip2/qTip2/commit/9186d488a98d636ee72cf7f3f6ceac5818609623) - Much better versioning and hooks removal.
