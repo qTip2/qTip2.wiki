@@ -3,6 +3,25 @@
 <a name="2.2.0"></a>
 ## 2.2.0
 
+### Summary
+
+<a name="2.2.0-imagesloaded"></a>
+### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
+2.2 removed the [imagesLoaded](https://github.com/desandro/imagesloaded) library from the main `jquery.qtip.js` file in favour of a separate include, to allow for easier use with RequireJS and other AMD loaders.
+
+If you were previously relying on the imagesLoaded plugin for proper positioning of tooltips with images within them, please make sure to include the `imagesLoaded.pkg.min.js` on your site **after** qTip2.
+
+<a name="2.2.0-modal-backdrop"></a>
+### Modal backdrop now uses `position: fixed` and `100%` dimensions 
+Starting with 2.2, the `Modal` plugin no longer uses dynamically updated `position: absolute` and `top`/`left` CSS attributes, and instead uses a `position: fixed` approach. The IE6 plugin has been updated to reflect this fact and compensate where needed.
+
+<a name="2.2.0-tip-asymmetrical"></a>
+- Asymmetrical tip dimensions fixed (#558)
+`2.1.0` introduced a rendering issue with tips which had a wider width than height. This is now fixed in `v2.2.0`
+
+
+
+### Commit history
 - [9f26e61](http://github.com/qTip2/qTip2/commit/9f26e6186bbdd8e39a32144f0d960af5e09e52ba) - Remove imagesloaded requirement in AMD definition
 - [251b874](http://github.com/qTip2/qTip2/commit/251b87441e908f3a2fa5def9855097a7aa99acb5) - Ensure BROWSER falls in the var statement, as it lies outside the local scope currently. Fixes [#557](http://github.com/qTip2/qTip2/issues/557)
 - [e253a01](http://github.com/qTip2/qTip2/commit/e253a014bc2476409880ac8374db62e44196982b) - Enable strict mode, and fix global variable problems.
