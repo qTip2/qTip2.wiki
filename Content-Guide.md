@@ -7,7 +7,7 @@ qTip<sup>2</sup> supports the use of regular old browser text, as well as comple
 
 <a name="content.text" data-type="group"></a>
 ### JavaScript String
-If you just want a common piece of text shared between all your tooltips, you can supply qTip2 directly with a JavaScript String
+If you just want a common piece of text shared between all your tooltips, you can supply qTip<sup>2</sup> directly with a JavaScript String
 
 ```js
 $('a').qtip({ // Grab some elements to apply the tooltip to
@@ -85,7 +85,7 @@ $('[title]').each(function() { // Grab all elements with a title attribute,and s
 
 <a name="content.element" data-type="group"></a>
 ### A hidden element
-For complex HTML content where you require the tooltip content to be printed out alongside the element that will be displaying the qTip, the hidden element approach is best suited. When printing out your HTML, either via some server-side script like PHP or Python, or via hand in a text editor, put the tooltip contents within a `<div>` element located *directly next to* the element which requires the qTip. For example:
+For complex HTML content where you require the tooltip content to be printed out alongside the element that will be displaying the tooltip, the hidden element approach is best suited. When printing out your HTML, either via some server-side script like PHP or Python, or via hand in a text editor, put the tooltip contents within a `<div>` element located *directly next to* the element which requires the tooltip. For example:
 
 ```html
 <div class="hasTooltip">Hover me to see a tooltip</div>
@@ -191,7 +191,7 @@ api.elements.tooltip.html('<img src="/path/to/spinner.gif" alt="Loading..."/>');
 ## JSON
 Nowadays the preferred method to return data from an AJAX request is via [JSON](http://www.json.org), or *J*ava*S*cript *O*bject *N*otation. This is basically a fancy way of saying a JavaScript object.
 
-Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP](http://php.net) provide ways of encoding their native data structures into JSON syntax. Once you have your JSON being spat out correctly (example below), take a look at how to retrieve and use the JSON using qTip:
+Many popular server-side languages such as [Ruby](http://ruby-lang.org) and [PHP](http://php.net) provide ways of encoding their native data structures into JSON syntax. Once you have your JSON being spat out correctly (example below), take a look at how to retrieve and use the JSON using qTip<sup>2</sup>:
 
 ```js
 /* JSON string returned by the server */
