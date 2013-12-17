@@ -276,3 +276,996 @@ Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/)
 - [ccf84b9](http://github.com/qTip2/qTip2/commit/ccf84b93961a1b650e0beb4399a0cbc2dfa71af3) - Fix buggy cleanData override. Thanks marcbc
 - [1b45e98](http://github.com/qTip2/qTip2/commit/1b45e985309599293cfd33b6c284ed0e15dc2a0c) - Always reposition after deferred has finished (especially for ajax). Fixes [#518](http://github.com/qTip2/qTip2/issues/518) displacement problem with images.
 - [8df8d98](http://github.com/qTip2/qTip2/commit/8df8d985ce2403a220547fa0c6f0694598f7440f) - Add VML-specific adjustments to offset calculations for IE8/7/6. Fixes [#514](http://github.com/qTip2/qTip2/issues/514)
+
+
+<a name="2.0.1"></a>
+## 2.0.1
+
+<a name="2.0.1-changelog"></a>
+- [7e0c3a8](http://github.com/qTip2/qTip2/commit/7e0c3a8d7c0c5c7296c5e12c858c9a482929bd35) - Reference availability on CDNJS
+- [b5360ad](http://github.com/qTip2/qTip2/commit/b5360ad7623b36c29d1814c7d1867eab6cd40fe1) - Merge pull request [#450](http://github.com/qTip2/qTip2/issues/450) from mariusbutuc/master
+- [9186d48](http://github.com/qTip2/qTip2/commit/9186d488a98d636ee72cf7f3f6ceac5818609623) - Much better versioning and hooks removal.
+
+
+<a name="2.0.0"></a>
+## 2.0.0
+
+<a name="2.0.0-changelog"></a>
+- [ff44bf5](http://github.com/qTip2/qTip2/commit/ff44bf500b1bfc1f2cded72a1c8c38956df91dd8) - First commit from Launchpad transfer
+- [36f42cd](http://github.com/qTip2/qTip2/commit/36f42cdb6b2e5e31147ac51cdd04729750cb0a12) - Fixed README format
+- [328906d](http://github.com/qTip2/qTip2/commit/328906dcdf730805ad7d690b341c64d1bd6d23b6) - Amended README with thank you message
+- [41a2d2c](http://github.com/qTip2/qTip2/commit/41a2d2c25904ee5746ba9210f1983e5599be4351) - Updated README format
+- [b810077](http://github.com/qTip2/qTip2/commit/b8100779b61bdf081ebed640660af84fa74de3dd) - Updated README format
+- [08e0d4a](http://github.com/qTip2/qTip2/commit/08e0d4a00e1b4c0b2e275da8b52919c9a09df1e7) - Fixed problem with CSS file compilation
+- [8ee1716](http://github.com/qTip2/qTip2/commit/8ee17160d2feebe685b2ddbd60dff228d4d4639b) - Fixed problem with tips plugin when no border was specified. Also reset tip defaults.
+- [d690d03](http://github.com/qTip2/qTip2/commit/d690d03ca309b50061a0f57f6509cf2045159f7e) - Fixed date replacement in Makefile
+- [2b06097](http://github.com/qTip2/qTip2/commit/2b0609725cc2c91ceb469612730ab4a83a7e4466) - Optimized Makefile and core js/css
+- [76aa6b8](http://github.com/qTip2/qTip2/commit/76aa6b8495aa4bee548aa565de5f332b763aafc1) - Fixed Makefile from previous commit
+- [a9e25b9](http://github.com/qTip2/qTip2/commit/a9e25b9b1e61e41299a3de1cf44da22627479eff) - Added missing images and updated default fadeIn/fadeOut to fadeTo to rpevent opacity bug.
+- [207b912](http://github.com/qTip2/qTip2/commit/207b91244f9b03ebdcbe0b1d0095ffa09d1c10ca) - Added Google Compiler option to Makefile. Makefile now uses PLUGINS macro.
+- [7074fe6](http://github.com/qTip2/qTip2/commit/7074fe6e87491ae78f9ec24282db2b57356882c1) - Removed PHP dependancy in favour of Rhino packer. Added both minify and pack options.
+- [ecffc3a](http://github.com/qTip2/qTip2/commit/ecffc3a89831e770984e1fb72a0b3ae45ec5d7d6) - Added ANT buildfile, updated README and optimized images.
+- [ecda4fa](http://github.com/qTip2/qTip2/commit/ecda4fa44f7bc357ccc5f900799936a969cb7629) - Removed content.clone option in favour of manual .clone() call by user to reduce filesize
+- [3f5ff5e](http://github.com/qTip2/qTip2/commit/3f5ff5ed1ade13af5c0c0db65395d79e87dbe135) - Removed noop optimization in favour of regular $.noop reference
+- [8ff6576](http://github.com/qTip2/qTip2/commit/8ff6576a230f169cb9e08947383fbdcc5400c662) - Branch is now jQuery 1.4.x dependant due to updated element creation method.
+- [080f23c](http://github.com/qTip2/qTip2/commit/080f23c1e23db33046d7557a56033a2445aacbbe) - ie6.js renamed to bgiframe.js and IE6 'fixed' positioning patch moved into core.js
+- [d6087ce](http://github.com/qTip2/qTip2/commit/d6087ce4b1c6a5eeb94a6e98eb95e293abd06ba8) - Optimized bgiframe code
+- [a462789](http://github.com/qTip2/qTip2/commit/a462789d86ea32433bc8f11e7a965bfa1d731293) - Amended Makefile and build.xml to track bgiframe.js instead of ie6.js
+- [760dc00](http://github.com/qTip2/qTip2/commit/760dc0012a4cfaf374d247012714fdb019d43eb6) - Optimized tips plugin by transferring globals to local only variables
+- [67c398a](http://github.com/qTip2/qTip2/commit/67c398afb6198189f4d9db0512cb7b8ec9ed6a27) - Updated bgiframe plugin to adapt to latest changes in tips.js file
+- [a0f4fec](http://github.com/qTip2/qTip2/commit/a0f4fec6c75cc19abadec0704913dc8e54034db9) - Fixed typo in previous commits in core.js and tips.js causing errors. Also optimized ipts plugin further.
+- [3005325](http://github.com/qTip2/qTip2/commit/30053255c29fcdb8074035361f15f305413ca9d0) - JSLint is now run before min and pack files are created.
+- [982f888](http://github.com/qTip2/qTip2/commit/982f888dfc7f8d23a4928ca7c70512e9c50c80e4) - Fixed problem with previous commit causing error in JSLint
+- [7371753](http://github.com/qTip2/qTip2/commit/7371753d4dd25f7d3006c068d2e30072b92cd333) - bgiframe and tip elements now stored in master qTip elements object for easy access
+- [08b94a8](http://github.com/qTip2/qTip2/commit/08b94a85c368bcd7f37e757edfc4b1c6fdaca55b) - Optimized modal plugin. blanket element is now accessible via elements object of API for all modal tooltips
+- [e8c218e](http://github.com/qTip2/qTip2/commit/e8c218e833c3c4be8e432653c406ad1a0adad79c) - Fixed problem with tooltips not closing due to opacity removal without setting display
+- [a7afb92](http://github.com/qTip2/qTip2/commit/a7afb924636f2ac6923fa54d002149f571d0fb6b) - Optimized core.js
+- [d947638](http://github.com/qTip2/qTip2/commit/d947638022e2738c9f014b38e9e494e122cb2f35) - Event targetting now caches event target for reposition method
+- [95e2f17](http://github.com/qTip2/qTip2/commit/95e2f17f6b81b4dac1b1fff00183a6db04873b4a) - Fixed JSLint error in core.js. Also fixxed custom corner string position problem.
+- [f5a0510](http://github.com/qTip2/qTip2/commit/f5a0510d95ad597125df36220ea8eff862bdff6f) - Fixed problem with tooltip hiding when using event targetting and scrolling/resizing viewport
+- [e17b7e3](http://github.com/qTip2/qTip2/commit/e17b7e3f0278caea10f429c3ea4dd7d5cfcf098e) - Event position targetting now works proplery when calling show on non-rendered tooltips
+- [ddae387](http://github.com/qTip2/qTip2/commit/ddae38734f6da8117315feaff156a51b0c6509f6) - Fixed problem when using jQuery UI due to NULL reference in $.each()
+- [7bc9a2c](http://github.com/qTip2/qTip2/commit/7bc9a2c4e1b6551c946601dfd8809589f69dea3b) - Removed faulty logic causing tooltip position class not to be applied
+- [47874e9](http://github.com/qTip2/qTip2/commit/47874e966b8baf7bc90f6c3a31080a0bb4187c7e) - Fixed problem with canvas tips when using border property
+- [64204f0](http://github.com/qTip2/qTip2/commit/64204f01fb5d35cd723f17ea892de4fffa88b980) - Fixed screen adjustment positioning issue causing tooltips to render off-screen
+- [02040bc](http://github.com/qTip2/qTip2/commit/02040bccd097ca69973bc1d7d26819741a6a44b7) - Fixed mouse positioning problem caused by last commit
+- [7df8ff2](http://github.com/qTip2/qTip2/commit/7df8ff29cfd88738124fee95e5cb6118048c3704) - Fixedold tip and core option checks, and fixed problem with tips not updating properly when resetting position properties
+- [a996856](http://github.com/qTip2/qTip2/commit/a9968569433319bd98a1ce194e29f7279074fc40) - Screen positioning fully updated and (hopefully) working perfectly.
+- [4e878bf](http://github.com/qTip2/qTip2/commit/4e878bfdbc0fae56677d5981f38a128760fc9ee2) - Fixed problem with tips positioning caused by previous commits
+- [c5a2c87](http://github.com/qTip2/qTip2/commit/c5a2c87f81b86567f379405297c5a651e41a6716) - Fixed some JSLint errors
+- [41bae1a](http://github.com/qTip2/qTip2/commit/41bae1af3823374c332ffe7c997a76b71ed5a46a) - Added precompiled distribution folder for those without access to compilers
+- [1fe4a32](http://github.com/qTip2/qTip2/commit/1fe4a32075b302fc2d6666c2335821b489718871) - Updated incorrect version number
+- [1ac389f](http://github.com/qTip2/qTip2/commit/1ac389feaa8999f1598de0fd62469e726f5b57fd) - Tooltips contained within relative/absolute containers now position properly with position.adjust.offset set to true
+- [51114a8](http://github.com/qTip2/qTip2/commit/51114a895f6dca62b275921c6587cf23f10953b5) - Fixed problem with specifying self-closing elements as content e.g. img/input
+- [609547f](http://github.com/qTip2/qTip2/commit/609547f348136b898b4f14ad9a54d6b3cd6a9ff7) - Tooltips will no longer extend past the top.left window boundaries
+- [c0d7f71](http://github.com/qTip2/qTip2/commit/c0d7f716ab97d64a76b1d2429d6e731b3b1622e6) - Added instructions on how to choose which plugins are included in build and pre-copiled scripts section
+- [92fcd36](http://github.com/qTip2/qTip2/commit/92fcd3689c922ed7ce083fc07b24353aac39f9d0) - Fixed problem with syntax in README and precompiled dist scripts
+- [7270ad7](http://github.com/qTip2/qTip2/commit/7270ad7c140599099aa6ab296a8ccb543a1f2ff6) - Fixed problem with qTip detecting a simple text string as no content
+- [6f8bd07](http://github.com/qTip2/qTip2/commit/6f8bd0795fb9b25f472d446b8651936bff9c6e92) - Removed inconsistency in hoverIntent code that added mouseleave event to hide events
+- [b42dcfd](http://github.com/qTip2/qTip2/commit/b42dcfdc0458c5a3f4a11151de5b6ded0819b5d0) - show/hide/focus/blur events are now passed event.originalEvent containing the event which triggered the callback
+- [c27e801](http://github.com/qTip2/qTip2/commit/c27e8019252c0584b4bf3d57413609d527c891b4) - Fixed 'unfocus' event which broke in previous commit
+- [28d03a4](http://github.com/qTip2/qTip2/commit/28d03a4c7717137a14b0d80e89a3faeedd7ac2e9) - Updated pre-compiled scripts, which were accidentally not updated in last commit
+- [be00839](http://github.com/qTip2/qTip2/commit/be00839bca71cb2bd422d4ec288a9e7c26226434) - Fixed a problem with cached events being passed to show/hide via originalEvent.
+- [8be801d](http://github.com/qTip2/qTip2/commit/8be801d0acd94e0b47651cbf18834c4a0085a436) - Fixed prolem with using custom effets, that was causing a ownerDocument error.
+- [a6c7243](http://github.com/qTip2/qTip2/commit/a6c72435cd28e16de52b442d899fee384abeece3) - Fixed issue with tips plugin calling self.mimic.string() when self.mimic wasn't defined
+- [99eaf3c](http://github.com/qTip2/qTip2/commit/99eaf3ca16b2ba6a6c94f10f967d9aff991a98b5) - Removed some redundant code to allow translucent tooltips
+- [cc51677](http://github.com/qTip2/qTip2/commit/cc5167744af4879f32beb8fac8b18e40ea007a9e) - Fixed issue with error being thrown when setting effect to false
+- [052b80f](http://github.com/qTip2/qTip2/commit/052b80f5ce896f96ffd5a02df066f5903801828b) - build.xml file updated to allow PLUGINS var to be set via command line
+- [e3169f0](http://github.com/qTip2/qTip2/commit/e3169f0fd4e61f92ef17532ddc940dd7a8a1f3c4) - Updated adjust.offset logic to take into account all offsetParents, not just the first.
+- [472bb54](http://github.com/qTip2/qTip2/commit/472bb54c13eeb4866258ebf2973e3f6edd9e711c) - Default tip size is now 12x12(px). Also enabled a 4px border on the tip by default
+- [5977b6a](http://github.com/qTip2/qTip2/commit/5977b6a44f0501a46bf7375b95d7d25e69af7775) - Added support for using a function as the content.text
+- [75187fe](http://github.com/qTip2/qTip2/commit/75187feefddabd3dc80bbe6d5b8c6900545e2652) - Returning false from a content.text callback to prevents the tooltip from showing
+- [c44ec1b](http://github.com/qTip2/qTip2/commit/c44ec1b2f7b8e0400b948559f3ec55b28877b41d) - Updated screen adjustment to prevent overlapping of the content when adjusting
+- [b49cd5b](http://github.com/qTip2/qTip2/commit/b49cd5b2eb884d10b79ec17cc3861f141defed57) - ui-widget classes are no longer applied by default to prevent conflicts with jQurey UI styles. Also fixed some optimization bugs
+- [d1bb3c4](http://github.com/qTip2/qTip2/commit/d1bb3c4d1f78c8a835754bdf4ecac45fb037eebf) - New show.modal.effect option added for those wanting to specify custom show/hide effect for the model
+- [1ab006c](http://github.com/qTip2/qTip2/commit/1ab006ca37027bce3b97752c6819b3bd599acff2) - Fixed problem with using window/document as position target w/ screen adjustment enabled
+- [1a8fa6b](http://github.com/qTip2/qTip2/commit/1a8fa6bd598e7b32a6a149d6dc8a23b77d3aa4e2) - Disabled screen positioning when using window/document as position target
+- [da63697](http://github.com/qTip2/qTip2/commit/da63697d3b5ed92179b4fc5247d078f58a04d93d) - Modal blanket element renamed to 'overlay' in both elements object and CSS. Make sure to upgrade to the latest styles
+- [248fc15](http://github.com/qTip2/qTip2/commit/248fc1514d645c62951d7e2a57dd03aa44515136) - Fixed problem with qTip overlay not hiding when using modal features
+- [6bbda4e](http://github.com/qTip2/qTip2/commit/6bbda4e5d6cd64955e363aaf1e07ffdeb8769006) - Modal overlay opacity removed from CSS styles. Use a custom effect function for this instead.
+- [0d880e5](http://github.com/qTip2/qTip2/commit/0d880e56e7ad3e79f2b1c3b3269ae90a3aff7303) - 'state' true/false value passed as parameter to custom modal.effect functions to detect whether or not the modal is hiding or showing.
+- [538981a](http://github.com/qTip2/qTip2/commit/538981a11e150e8f3c4703681f62b6f99b9b6396) - Tips are now enabled by default when included with the library
+- [de5f40e](http://github.com/qTip2/qTip2/commit/de5f40e397b891d2a27982cdb013e88a64a0356c) - Turned off default tip border whislt some rendering issues are ironed out in Sfaari and IE
+- [556f216](http://github.com/qTip2/qTip2/commit/556f2165fc7e65b3399dedd05bf9633e76ace550) - Munged some recurring strings into refrence variable for better packing
+- [1553d16](http://github.com/qTip2/qTip2/commit/1553d16e2ec16bb44f0b357e23940057fc2ac957) - content.text functions are now called with the scope set to the target element. So yoiu can now use $(this) to refer to the current element in the loop, much like you would do using an each() loop.
+- [451251f](http://github.com/qTip2/qTip2/commit/451251f1246954b21aa020b3c1eb37616c3421aa) - Now adds ARIA role attribute to document body if not already present http://wiki.jqueryui.com/Tooltip - 4.3 Accessibility recommendation
+- [e63a7f2](http://github.com/qTip2/qTip2/commit/e63a7f2b4fc5ca8d1c8ebe531218fcf4c7f5c6ca) - Removed 'div' qualifier from CSS, which was only needed when style.widget class was on by default to prevent overrides, which you probably want anything if you've enabled it!
+- [826b659](http://github.com/qTip2/qTip2/commit/826b659609b06b1e06b893f628d7091cc7ebcf2a) - Implemented some missing logic that was causing the tooltips not to show when supplying simple text as the content.text attribute
+- [c0996b3](http://github.com/qTip2/qTip2/commit/c0996b317635f54732f12e025d51f06e51f0d9a6) - Added safe-guard to tips plugin when detecting border width, which was causing error in IE.
+- [55f7b77](http://github.com/qTip2/qTip2/commit/55f7b776883eb3fec8da643f56f262c32f243ca7) - Fixed another IE specific problem with border-width detection, resulting in NaN be used as px position value
+- [4f454ee](http://github.com/qTip2/qTip2/commit/4f454ee465b0d410c1b37e3dbf16de0ef028deb6) - Added title to close button by default as well as hidden text for screen readers
+- [53a2bcd](http://github.com/qTip2/qTip2/commit/53a2bcd14aef2fd9fa4342cffca46d0ea7e1138a) - Optimized code and fixed tip borders in Chrome/WebKit canvas render method
+- [613c32e](http://github.com/qTip2/qTip2/commit/613c32e23f62007ea6c199c9f914671de7451ae6) - Added isNaN check for CSS position check to prevent positioning errors occurring
+- [102f6c4](http://github.com/qTip2/qTip2/commit/102f6c464de840dd6ba0899f168873e6420d9094) - hide.fixed no longer on by default when using mouse tracking. Must enable by default
+- [7ebcb82](http://github.com/qTip2/qTip2/commit/7ebcb82d3151460f1ae1e0531079a41745c6d7c7) - Can now pass event object as second parameter to regular qTip call. This allows you to correctly use mouse tracking when binding a qTip within another event call e.g. live/bind functions
+- [72d7b6e](http://github.com/qTip2/qTip2/commit/72d7b6e3dcb8fdc449fa34495a390aaed1459fb2) - Fixed splice() issue in IE
+- [376ee55](http://github.com/qTip2/qTip2/commit/376ee559a84c493174ce10de2571eddc36cad4f6) - Fixed problem with qTip changing original config object via sanitize method
+- [79b2462](http://github.com/qTip2/qTip2/commit/79b2462a754bde5e40234dc5b3e836e42b67d598) - Fixed problem with tooltips not rendering when using show.ready with show.delay within an event handler
+- [da923b5](http://github.com/qTip2/qTip2/commit/da923b598e068adb2d86f0f01f48d4ecf7b6f801) - Updated positioning to fix faulty scroll detection when using document.body as target
+- [01dd9f4](http://github.com/qTip2/qTip2/commit/01dd9f4d478c4c12357fd7f8ae143ea94c206f58) - Fixed a problem with modal blanket showing regardless of whether or not show.modal was set to false
+- [f5e9b94](http://github.com/qTip2/qTip2/commit/f5e9b94b033f0a7e1f510ddfc1f57888ec179f62) - Updated qtip() call check for no arguments
+- [d87e302](http://github.com/qTip2/qTip2/commit/d87e30231f1f80c2c5cce4d1db6f05756aca7c24) - Fixed problem from previous pushes that caused library to stop working if show.modal wasn't declared
+- [db83133](http://github.com/qTip2/qTip2/commit/db83133b0565af499eec1465ec9693024332a4ab) - Fixed problem with binding qTip within event handler, causing them to 'stick around'
+- [8dd49e9](http://github.com/qTip2/qTip2/commit/8dd49e96c63b480c1789d48cdc28af648b8fe7f7) - IE9 beta now supported. Also fixed some duplicate code and optimized render method
+- [1e106b0](http://github.com/qTip2/qTip2/commit/1e106b09939e4dc31c47c9ad15451e53b2af6ede) - Updated render method and optimzed some more code
+- [844a161](http://github.com/qTip2/qTip2/commit/844a1613c372180e3d01d95b3b8cfed6e2c79125) - Added new ui-tooltip-rounded class that sets border-radius on all corner Tips plugin now adds ui-tooltip-accessible class when detecting border size (IE9)
+- [36afa6b](http://github.com/qTip2/qTip2/commit/36afa6bcc857059a3028ae21b8c4dfec4180bef3) - Removed display:block from .qtip class in favour of offside positioning
+- [6c33ef1](http://github.com/qTip2/qTip2/commit/6c33ef1b830338cf4726247f96d390fef6714bc4) - Tips plugin now only adds ui-tooltip-accessible class when necessary
+- [c80b798](http://github.com/qTip2/qTip2/commit/c80b798e25242801a41877991ff42fa79bb737b4) - Tips plugin fix from previous commit
+- [ee255d2](http://github.com/qTip2/qTip2/commit/ee255d26278b2a0fe0754004de6b0d7c8deb379c) - Revamped mouse positioning system for much better accuracy. Document mouse coodinates now stored in $.fn.qtip.mouse (retrieved from mousemove event on document elem)
+- [3f58f91](http://github.com/qTip2/qTip2/commit/3f58f914ba2fed4f49241cb9db3aa5420586b088) - Fixed problem with event not being passed properly to reposition adjustment method
+- [8de63ed](http://github.com/qTip2/qTip2/commit/8de63ed05f0ead228d0d2c8c72181707ff3438c0) - Removed setTimeout when delyas are set to zero which was causing minor problems. Also fixed problem with tooltips no obeying hoverIntent behaviour on first mouseover
+- [42d1784](http://github.com/qTip2/qTip2/commit/42d1784e6e5672056bafd98f31cbceed45c78777) - Fixed problem with render method causing ajax content to be retrieved twice. Also added .qtip namespace to document mousemove
+- [ad4303d](http://github.com/qTip2/qTip2/commit/ad4303d318e000c02d48bd4bcde61f9d8fab3952) - Canvas is now resotred before clearRect called to correctly prevent tips artifacts
+- [3fbff7f](http://github.com/qTip2/qTip2/commit/3fbff7fec40829141460b9aa52ace36088bdf2b8) - Fixed problem with initial show effect not being used
+- [c61be3f](http://github.com/qTip2/qTip2/commit/c61be3f7a8779ca58cea3ee0dcc84871a7509e1e) - Fixed problem with commands not beging passed though the .qtip() method. Also moved position.adjust.effect to position.effect instead, just for consistencies sake
+- [7a520ed](http://github.com/qTip2/qTip2/commit/7a520ed71968b66ed04423ad9c69bf6ce5f60c66) - title.button can now be set correctly using set API.
+- [687a2b5](http://github.com/qTip2/qTip2/commit/687a2b56a05a300bdba0e2eed961dc7669f92e2b) - Added min-height to titlebar to prevent overlapping when using button on its own.
+- [1d37cba](http://github.com/qTip2/qTip2/commit/1d37cbac4e94ccb8397e86dd7ceed9bda98db0e9) - Added in additional .set() checks to remaining options. Optimized code to utilise reuse of the same jQuery $() wrapper instead of multiple calls in several methods. Non-object properties such as id and prerender can now be correctly read via .get() or the 'option' shortcut. Options of value false and returned properly from .get() method, whichp reviously returned the original jQuery object.
+- [d341396](http://github.com/qTip2/qTip2/commit/d341396a76c293292b0e9b813aa4f95127c2b911) - Plugins now merge default options into main $.fn.qtip.defaults object.
+- [9771f15](http://github.com/qTip2/qTip2/commit/9771f15faf86f723f4dc4a7651b831d2e28d3efb) - Fixed problem from previous commit in tips plugin
+- [3a9429d](http://github.com/qTip2/qTip2/commit/3a9429d6f01c890f0e7ea3d1ab0ce006807f7f7e) - Fixed problem with .set() method that causing target is null error when setting position.at or position.my
+- [008da63](http://github.com/qTip2/qTip2/commit/008da63f77f58bf30b0380d30f2ca405b1c0b9a5) - position.effect now passed arguments: api, newPosition.
+- [e90f92f](http://github.com/qTip2/qTip2/commit/e90f92f58cabfc77c4031589fcaec76706efdb8b) - Correct small typo in reposition method
+- [e265b84](http://github.com/qTip2/qTip2/commit/e265b846a843c5e805c24337718897cb2a5a89d0) - Fixed typo in bgiframe plugin
+- [5775fb9](http://github.com/qTip2/qTip2/commit/5775fb9e42c8efd3bb8d0cd713ac054b13383880) - Fixed spacing issue when adding ui-widget classes
+- [6b1a6f3](http://github.com/qTip2/qTip2/commit/6b1a6f3e9d373625eb5882f919c4cf66b0e25361) - Fixed problem with positioning in Opera caused by unusually large nergative left/top values
+- [fb45e78](http://github.com/qTip2/qTip2/commit/fb45e782567a2e9c25dc60018d6f60075ce7db88) - Apparently anything larger than -31512px for top/left attributes in Opera leads to positioning issues... how very specific!
+- [68bcf34](http://github.com/qTip2/qTip2/commit/68bcf3455dac40f74f3a34ea0dfa166e426ac413) - .ui-tooltip-accessible class applied on render and removed upon completion of render. This prevents problems when calling 'resize' or 'scroll' window events when tooltip isn't properly positioned or supposed to be shown. .ui-tooltip elements are now display: none; by default
+- [90c5104](http://github.com/qTip2/qTip2/commit/90c5104e79ee81bc4ea2387acc61e78e36e2bb57) - Removed !important flags from ui-tooltip-accessible as it was cauisng problems with tooltips now showing
+- [b2353cb](http://github.com/qTip2/qTip2/commit/b2353cb34b350431b94f41aa91f685a129160430) - Added check to see if position object is actually a jquery object or not
+- [c7d334c](http://github.com/qTip2/qTip2/commit/c7d334c1c69f01de21b0f38313162dbbbd35e5b3) - Added check to see if position target is a valid jQuery object to prevent issues
+- [99d0ff9](http://github.com/qTip2/qTip2/commit/99d0ff93b5bffc83a8893dba62dfa75f6c2572b5) - Passing document elements to .set() now parses them into jQuery objects automatically
+- [ba64b8a](http://github.com/qTip2/qTip2/commit/ba64b8a0018c3a4fac4138892c8859f6f9cd3e2c) - Adjusted position logic to make sure targets are always jQuery objects
+- [82c8f61](http://github.com/qTip2/qTip2/commit/82c8f618277d9430e18faa904d5e603a537d95cd) - Original render event cuusing the tooltip to render is now passed via event.originalEvent
+- [5ce6911](http://github.com/qTip2/qTip2/commit/5ce6911813431a15cf28e02bf39a9898d218e452) - Modal is now on by default if object is passed without on property. Also added default 0.7 opacity to overlay CSS
+- [f0af5d6](http://github.com/qTip2/qTip2/commit/f0af5d68fef1eddba5db40ffbcec2290fa128a9c) - Fixed problem with previous commit that caused modal plugin to be enabled by default on ALL tooltips
+- [158fa6c](http://github.com/qTip2/qTip2/commit/158fa6c0e30d0d8f6a7f7ee862e33c9224cbf0d4) - Updated focus method to utilise some 1.4 features
+- [f3015ad](http://github.com/qTip2/qTip2/commit/f3015ad136b97ec44541477e7ad023098c7bff10) - Minifed iPad detection logic and removed insecure 'dot' operators from regex
+- [e1c7d8f](http://github.com/qTip2/qTip2/commit/e1c7d8fa017bfbca689a1006394413ba6fd2bb6f) - $.fn.offset only overrode now if iPad is present, rather than overriding anyway and checking in-method
+- [9e72f04](http://github.com/qTip2/qTip2/commit/9e72f04115a8f3e77052c9f21e56c56666433911) - Events are now bound correctly before handlers are trigged on first render
+- [bb6360e](http://github.com/qTip2/qTip2/commit/bb6360ed7a599f9aa5d60c3a775078865139793c) - Updated iPad scroll fix to cover all Mobile Safari devices and minified detection logic. Added JSLint suppression option for the new regex to prevent warning when "linting" it ;)
+- [521a042](http://github.com/qTip2/qTip2/commit/521a04289a24efd004594f31ea6944329c87f8eb) - Removed some odd code i nthe jslint-check.js file... how longs that been there!? :|
+- [fb6ae22](http://github.com/qTip2/qTip2/commit/fb6ae22225baf5be4c3240db2672ea462e4fd963) - Removed preload functionality from ajax plugin in favour of core functionality that prevents positioning issues directly by using img.load callbacks
+- [f948c60](http://github.com/qTip2/qTip2/commit/f948c60a74622558dd26e3fb53265a952445fb7a) - Fixed problem with mobiel safari fix. Was using > 4.1 instead of > 4... ;)
+- [2c9d3ef](http://github.com/qTip2/qTip2/commit/2c9d3ef3f76fa8a14806f6e274ff89d5c590b8cc) - Fixed problem with Opera positionig caused by too large a negative left offset
+- [b91bd7a](http://github.com/qTip2/qTip2/commit/b91bd7a50b94f5f874350a663275a099da312842) - Added new offset option to the tips plugin, allowing you to specify a tip offset relative to the side of the tooltip its currently occupying.
+- [8990b90](http://github.com/qTip2/qTip2/commit/8990b90c2e81a8b6c3ea35cd1cb2b2bd8272142d) - Fixed problem with updateContent appendign content rather than replacing it
+- [e7ed890](http://github.com/qTip2/qTip2/commit/e7ed89004dbd34581fd1b94342f7c365b8d3ab90) - Removed iPad detecton in favour of manual offset calculation function
+- [7fe6454](http://github.com/qTip2/qTip2/commit/7fe6454ab98843c36be51fed5096ddfb02eb827e) - Fixed problem with offset calculations
+- [5e60bac](http://github.com/qTip2/qTip2/commit/5e60bac3792237baaf0291c19f973204bfcf15f7) - Fixed variable problem in tips plugin
+- [c2c5a47](http://github.com/qTip2/qTip2/commit/c2c5a471fc89d07f2ff2abdc6d59203297dc424c) - Simplified screen repositioning and fixed some remaining issues with calculations. Also fixed problem with tips plugin throwing an error when switching to 'centercenter' positioning
+- [bab5b4a](http://github.com/qTip2/qTip2/commit/bab5b4a42b7d5855b6d948a7328b144892424755) - Custom offset function now takes into account position.adjust.offset
+- [396424d](http://github.com/qTip2/qTip2/commit/396424d14fd6f4bb1ff2bbdcd574637c3d872152) - adjust.offset is now adjust.container and is enabled by default.
+- [655bcea](http://github.com/qTip2/qTip2/commit/655bcea3c360cc82f2157f245979a96cbee12913) - Removed old image preloader in favour of a queue approach which works much more smoothly
+- [7aea221](http://github.com/qTip2/qTip2/commit/7aea221e913628bc59d22c5ba5ca843f15d85ee6) - adjust.container turned back to false by default as its causing more problems than its worth!
+- [787ddd8](http://github.com/qTip2/qTip2/commit/787ddd8ac01ca616d984f450292c0350468ed5da) - Removed default loading text set by ajax plugin.
+- [03e2686](http://github.com/qTip2/qTip2/commit/03e268614306aaa065e57423430d811ad4f29c61) - Removed some redundant whitespace
+- [cef4ebd](http://github.com/qTip2/qTip2/commit/cef4ebd25f72731228a6ed872a386b52c53e3d82) - Fixed problem with ajax.once option being disabled by default
+- [a7e2270](http://github.com/qTip2/qTip2/commit/a7e227092b4e5f80b7ebf8a65b47970d6c21b4cf) - Fixed width parsing issues in core and bgiframe plugin
+- [9f58b12](http://github.com/qTip2/qTip2/commit/9f58b127542c729b210a8d0bd91ee6b377304225) - Fixed issue with ajax.once sanitization causing error in FF2
+- [6c1f10b](http://github.com/qTip2/qTip2/commit/6c1f10bb024ebaab0f0680c8b3244a3cd1c6b8a8) - .qtip() can now be called withour any parameters to create title-based tooltips, as in qTip1
+- [2386e4d](http://github.com/qTip2/qTip2/commit/2386e4d425e5ef6ce61570fd8aa771ac203baeb7) - hide.fixed detection algorithm now uses event.target as fallback if eent.relatedTarget is null. This fixes issues with dropdowns contained within tooltips causing themto close even if hide.fixed is defined
+- [7c28181](http://github.com/qTip2/qTip2/commit/7c2818161efe856705c7ccd3e8580e108af032c4) - metadata is now sanitized, allowing shorthand notation to be used in the metadata
+- [7146245](http://github.com/qTip2/qTip2/commit/7146245cdd53fcc8b2c1888dd7147ffb20cd2911) - Updated metadata integration to include support for 2.1's HTML5 data-* attribute support.
+- [e3a6094](http://github.com/qTip2/qTip2/commit/e3a6094d39fd98c21f77ad89e8578906c8f48467) - declaring show.event as false no longer causes tooltip to render on document ready
+- [ac6c44d](http://github.com/qTip2/qTip2/commit/ac6c44d6ee618c523c4fc652671a6f847388c560) - Fixed this.data problem in attr override method
+- [37b6a55](http://github.com/qTip2/qTip2/commit/37b6a553f2ddf9a373bf9f5293574504466c617c) - Fixed problem with library modifying metadata objects on elements
+- [431fa68](http://github.com/qTip2/qTip2/commit/431fa68c4f90d81500aad7889b2fbc2d98818287) - Updated shadow class to look more appealing
+- [bdcd348](http://github.com/qTip2/qTip2/commit/bdcd348dfd0d771a3df03a1851d8ce3be1dc4fb8) - More appealing shadows... yessh.
+- [c85496b](http://github.com/qTip2/qTip2/commit/c85496b1da397eb76b6d6a746bb51a90d4b8fc41) - Fixed some sanitization problems in tips plugin. Also changed default tip dimensions to 9x9 from 12x12
+- [7fd522a](http://github.com/qTip2/qTip2/commit/7fd522a871e5e9e55265436ebee07ee009b4012b) - Adjusted shadow class again... booya!
+- [5e16798](http://github.com/qTip2/qTip2/commit/5e16798c629d197542e0b70ab9bc56cd300b3dde) - Added some default margin-bottom to titlebar elements
+- [04e91b8](http://github.com/qTip2/qTip2/commit/04e91b8e9ffd81d37b1469191d5ad29f16f66c5f) - Fixed some styling problems with the youtube and cluetip classes
+- [a9ae4e8](http://github.com/qTip2/qTip2/commit/a9ae4e89f9126f40da26b29f12a0c0a5496d8c59) - Fixed more issues with youtube and cluetip classes
+- [2b29aab](http://github.com/qTip2/qTip2/commit/2b29aab5594015c55c82f400cd1877eab36b484c) - Tips now position correctly when preventing the tooltip from going off-screen e.g. -top or -left values
+- [db76465](http://github.com/qTip2/qTip2/commit/db7646561be23a2f0fffc5b6655fd64d6a333512) - Fixed issue with metadata support
+- [35d451f](http://github.com/qTip2/qTip2/commit/35d451fe997f2335f0f11b382a455481bfea2459) - Added  new 'tipsy' style to the extra.css stylesheet
+- [e921a1e](http://github.com/qTip2/qTip2/commit/e921a1ea1d961458af2d946e2cde5fbd96c623b5) - Updated the tipsy style with a text-shadow
+- [bee3e7d](http://github.com/qTip2/qTip2/commit/bee3e7d9cbd7a04c647c33487e28da3b530b7486) - Updated tipsy style to remvoe titlebar inconsistencies and removed div qualifiers from extra styles.
+- [e012ce8](http://github.com/qTip2/qTip2/commit/e012ce82d24101086e5b073ec727cb92436103be) - Added mroe tipsy style mods
+- [eea90b0](http://github.com/qTip2/qTip2/commit/eea90b0690c3d23426796aa63235c721709e8852) - Removed titlebar margin by default
+- [cfed4a4](http://github.com/qTip2/qTip2/commit/cfed4a48cfa35f8480d4939585842c9db9587ff5) - More style updates
+- [e816b91](http://github.com/qTip2/qTip2/commit/e816b9177167c911e732841b8d7c24cff3cc8a4b) - Fixed problem with mouse positioning when using adjust.mouse = false
+- [6026754](http://github.com/qTip2/qTip2/commit/6026754c55af26c89fccceac3c63933147f6877d) - Removed redundant whitespace
+- [7e2712c](http://github.com/qTip2/qTip2/commit/7e2712ce3fea8d98544ce6b0d2fecffecf9d443e) - Moved box-shadow to the wrapper element preventing square corner issues when using rounded class
+- [2beb406](http://github.com/qTip2/qTip2/commit/2beb4061aff5d5277630655fb4e767a8075e281a) - position.container will now be used for screen adjustment if adjust.container is true, isntead of window
+- [56875f4](http://github.com/qTip2/qTip2/commit/56875f41830d82a6535b5c0c112d25174fefc663) - tooltipmove callback is now passed viewport as a fourth argument. Also fixed problem with tips plugin binding several callbacks causing positioning problems
+- [a9dcc3a](http://github.com/qTip2/qTip2/commit/a9dcc3a8c400f32aa360a112ff73797fd35d4f18) - Removed some redundant code from the tips plugin
+- [bcb52c6](http://github.com/qTip2/qTip2/commit/bcb52c6b54d713145a715e696a25fd4d1e4906da) - reposition now caches viewport details and uses outerHeight/Width where necessary
+- [a14fa60](http://github.com/qTip2/qTip2/commit/a14fa60e8de0a89df1251c2e8db9cb0c8224b86e) - Fixed imagemap plugin to take into account padding and border of images
+- [e77e8fe](http://github.com/qTip2/qTip2/commit/e77e8fecc333a1bf9ed73731ddf0cdc65248ae93) - Upped the opacity of tipsy tooltips background
+- [f879b6c](http://github.com/qTip2/qTip2/commit/f879b6cecdde137592c7454cb16d48703b0ea185) - Changed imagemap padding/border addition rounding to ceil rather than floor
+- [0199318](http://github.com/qTip2/qTip2/commit/019931888f460ba7db57a52a3f17e0ff5ac5cbb4) - Addded additional pageX check to 'mouse' repositioning
+- [8c5ad01](http://github.com/qTip2/qTip2/commit/8c5ad010dd6666d4defd767b7af7470580619c97) - Fixed tip.mimic option and mimized tip code. Also optimized Corner plugin code
+- [736a453](http://github.com/qTip2/qTip2/commit/736a45345cc7b17682e234ca5979068a9e4d64d1) - Normalized screen.adjust logic to git more unform adjustments
+- [8d2653a](http://github.com/qTip2/qTip2/commit/8d2653a36e5c392c8ef7e153ce015fa7bccb903e) - Removed -offest limits as it was causing positioning problems for tooltips without enough room to flip
+- [54b230a](http://github.com/qTip2/qTip2/commit/54b230a6c281e7a169f096269e4f2f21096516ed) - Fixed a regression from previous tip.mimic update.
+- [de242e5](http://github.com/qTip2/qTip2/commit/de242e55be348c007735b5e67e8f521d8b4d808b) - Fixed regression which was causing adjust.x/y values to behave incorrectly
+- [461096a](http://github.com/qTip2/qTip2/commit/461096a146c8c5893b163e865714a62124766437) - Fixed regression caused by previous tip.mimic fix
+- [52c0684](http://github.com/qTip2/qTip2/commit/52c06848f3f9535dbb98795c5e6c90701da49690) - Changed scrollTop to scrollLeft in the adjust.x method... woops!
+- [dc3bf88](http://github.com/qTip2/qTip2/commit/dc3bf88f5547dfc884758238fd47d22887c1b5ff) - Fixed  the style.classes check which was setting css instead of attr
+- [33af59e](http://github.com/qTip2/qTip2/commit/33af59ebc047a5f1eed6071d98e951dc90daaaa0) - Added style.classes check to tips plugin
+- [b0dcefd](http://github.com/qTip2/qTip2/commit/b0dcefd99783379fe6f306da194c2f88a5488687) - Fixed a regression in the positioning logic from previous commits
+- [6898359](http://github.com/qTip2/qTip2/commit/6898359109c8bfdfec302ece6b0cd3710f621ce3) - Fixed another minor positioning bug
+- [c2d8aca](http://github.com/qTip2/qTip2/commit/c2d8acac0fe8d16e045135e7ab0ef342f1d2d070) - Exposed new API redraw() method, allowing width/height to be re-calculated for IE browsers manually. Also added min/max height/width resets to the ui-tooltip-accessible class
+- [01d1c42](http://github.com/qTip2/qTip2/commit/01d1c424f9e25186163eea01f4d3a511f3b33ddd) - On second thought... lets not expose an API method only applicable to a subset of browsers... as that's not very uniform now is it!?
+- [b6257e3](http://github.com/qTip2/qTip2/commit/b6257e39f696ca1f04a20df5634902b71d518070) - redraw() function (IE Only) is now called in reposition instead of content update.
+- [a2b65bb](http://github.com/qTip2/qTip2/commit/a2b65bba7f505294bec49053b9a5ab1ae5155355) - Moved redraw() method to API again... had to compromise since sticking it in reposition() would cause some pretty nasty drawbacks when using mouse positioning. Might rethink this later.
+- [544e395](http://github.com/qTip2/qTip2/commit/544e3950342f84d56b02d4fc063a4c7b147824e8) - createButton/createTitle now call .redraw() too
+- [d7c6526](http://github.com/qTip2/qTip2/commit/d7c65264a919b9aad716e95f2241c34da2c5a0d7) - tips plugin nows saves canvas context on first create so FF2 doesn't bork on first restore() call
+- [70868f0](http://github.com/qTip2/qTip2/commit/70868f0f9ff5c52d28b7c6e10d3ef8a5053c39f4) - Fixed tip method detection logic for IE
+- [95f3ce4](http://github.com/qTip2/qTip2/commit/95f3ce4581a5b2da2bcc4033c63c7b831cf1839f) - Fixed some minor vml tip positioning issues
+- [e16aa8d](http://github.com/qTip2/qTip2/commit/e16aa8d1c238c7d8dee7a2dc16848f83ee51efcb) - Fixed some IE VML tip position issues and also fixed bug that was causing positioning to take into warpper border even if no tip border was enabled
+- [cad7207](http://github.com/qTip2/qTip2/commit/cad7207156e29a3a69a37404192fafe0b0c3faa8) - Futher adjustments for pixel-perfect IE VML tips
+- [1b132b9](http://github.com/qTip2/qTip2/commit/1b132b967a07347f896df5e6673c636aca7d3dea) - Library now correctly parses "center <x>" corners, which previously had to be wrote "<x> center"
+- [c549e2b](http://github.com/qTip2/qTip2/commit/c549e2b76dd58a1f108d4bf663186eb93df0b116) - Fixed regression: tip corner that is set to a fixed string will no longer adjust with adjust.screen property as expected.
+- [8bf924d](http://github.com/qTip2/qTip2/commit/8bf924d7a34d83d270cea09fe846dbd41fa75611) - Animations now jump to the end when stopped to rpevent problems with fade/slide animations
+- [c6fe343](http://github.com/qTip2/qTip2/commit/c6fe343fbad18f9e8be23d3ef1c6e0dd9b7e9241) - Fixed regression from previous tip positioning fix
+- [adecf76](http://github.com/qTip2/qTip2/commit/adecf762c3dcf79c1a1ceb1e28902753d450d359) - Added reposition finement for centercenter positioning
+- [9af9e74](http://github.com/qTip2/qTip2/commit/9af9e7421885488d488c553e9521d8fb2efaab8f) - Added global $.fn.qtip.version property
+- [ba98b31](http://github.com/qTip2/qTip2/commit/ba98b3178c905830bc45df6702a4cdb722f5eede) - Implemented yet another centercenter reposition fix. Thanks kiddaily.
+- [c7f4700](http://github.com/qTip2/qTip2/commit/c7f4700ab8ad26831c5677e45c9fd3fddb3501d5) - Updated README and Makefile/build.xml to build filenames as .qtip2. in preparation for the release
+- [6d465ac](http://github.com/qTip2/qTip2/commit/6d465acfefdef6b9f9ce50ecf0a89d03c3c36845) - Finished rebranding of the repo files
+- [c67a7c0](http://github.com/qTip2/qTip2/commit/c67a7c02ff372248cf9fbcc582e4613daca77812) - Fixed dates in MIT license and header file
+- [dfee444](http://github.com/qTip2/qTip2/commit/dfee4445f8bdb9278ed74fba79fc8427562a72b9) - Updated dists with new header
+- [1e453d9](http://github.com/qTip2/qTip2/commit/1e453d9361c7731bcb0c403e734a1264f4dee906) - Filenames now reverted back to jquery.qtip. instead of .qtip2. for versionings sake
+- [3964500](http://github.com/qTip2/qTip2/commit/3964500a1702c563b87eedec70ab0087c7313a4a) - Fixed position bug caused my max/min width reset. Moved it to new class and modified calculate method to compensate.
+- [82de9fa](http://github.com/qTip2/qTip2/commit/82de9fa55fb618455f2a26e402bd0422d56d4285) - Updated CSS with some themeroller compatibility classes
+- [6fb9907](http://github.com/qTip2/qTip2/commit/6fb990798113c26d8e94cd8c43e48b67b9ec342e) - Implemented some more ThemeRoller fixes in the CSS and core.js
+- [bc09cb6](http://github.com/qTip2/qTip2/commit/bc09cb6525b7d2e5857e01af9d86eb5f3fdec9e1) - Cleaned up code from previous push
+- [cef2dfa](http://github.com/qTip2/qTip2/commit/cef2dfa7faf3fe1145e90e5eb1208efd08ff4a66) - Fixed classname typo and removed some unused CSS
+- [aad30fa](http://github.com/qTip2/qTip2/commit/aad30facb1ea68ebb38e2113c251b30e03a66207) - Fixed CSS issue with ui-icon button
+- [7308aaf](http://github.com/qTip2/qTip2/commit/7308aaf5ac3c6532864795fe93ee6c9a2215faa1) - Tidied up core checks
+- [7d5ee2b](http://github.com/qTip2/qTip2/commit/7d5ee2b53e5bef6225cda4387f2f6a16102d49d7) - Added additional themeroller compat class
+- [4b6ab65](http://github.com/qTip2/qTip2/commit/4b6ab65fa9443a5cf03101bcd768471d84923167) - Added additional widget check in tips plugin
+- [5030581](http://github.com/qTip2/qTip2/commit/50305810dbead2a4c5539c2ab0bbf466a88fe562) - tips plugin now uses content for border detection if style.widget is enabled
+- [967007b](http://github.com/qTip2/qTip2/commit/967007b01d4424b262c10712db6af76b6840021a) - Fixed problem with previous push implementation
+- [56f51a8](http://github.com/qTip2/qTip2/commit/56f51a846e64fe4136edaf53ea451c7d800b12a5) - Tips plugin will now use titlebar for colour detection if present and tip is located at top of qTip.
+- [064b55c](http://github.com/qTip2/qTip2/commit/064b55c17867fec4f6f44723f93320161dd7db8e) - Fixed problem with tip colour detection
+- [5bedd42](http://github.com/qTip2/qTip2/commit/5bedd42845ffeec0ca93cf2f4a4e9f61ad72c378) - Additional fix to tip colour detection
+- [544d61d](http://github.com/qTip2/qTip2/commit/544d61d2a2af83b2e753980b1f615f6861412b2f) - More tips plugin colour fixes
+- [ceb3508](http://github.com/qTip2/qTip2/commit/ceb35085dada07d0e25c6f43a96d0f47c001edb2) - Fixed some more themeroller related issues
+- [1ca2eb8](http://github.com/qTip2/qTip2/commit/1ca2eb8c9847eba7061279d2ce0c9911ea4a2215) - ThemeRoller fix... again...
+- [310cbfd](http://github.com/qTip2/qTip2/commit/310cbfdbf47e6da3de3c2987fdc2d0abf87df7ab) - Fixed regression from previous pushes
+- [b917872](http://github.com/qTip2/qTip2/commit/b9178723ea96118f9da82c4c918a0644bf7899c6) - Updated extra.css with themeroller fix
+- [03f48f3](http://github.com/qTip2/qTip2/commit/03f48f31ae8e34652e5f972d6255e24a05a1c060) - focus now uses lower-level zIndex property instead of .css() for performance boost
+- [0d785aa](http://github.com/qTip2/qTip2/commit/0d785aa9538051edb4f8127272a03e74fe830292) - Removed $.noop from default events as it was effecting performance
+- [97d0d2e](http://github.com/qTip2/qTip2/commit/97d0d2ec7bc68e906cf4a3eb545c11709b0c0472) - Removed redundant try/catch clauses for performance
+- [60ffcd0](http://github.com/qTip2/qTip2/commit/60ffcd0fe85736a34e61f856c6827b5c366fa734) - Fixed regression from removal of try/catch
+- [95c8130](http://github.com/qTip2/qTip2/commit/95c81303168294ad18401a5baff614dcffd9bdcb) - Introduced more vigorous/performance improved sanitize checks
+- [c6b007f](http://github.com/qTip2/qTip2/commit/c6b007f32dfc22f7ffc3fc17f0090c83579ff243) - Removed content.text: function(){} option as it causes  significant slowdowns for not much enhancement. Use a .each() loop or the content.attr options instead!
+- [3165533](http://github.com/qTip2/qTip2/commit/3165533011e6102a61a48ff1c13f8f5f3f79bc91) - Removed redundant content.text: [] option. Use an each loop instead like a good girl!
+- [9104d4a](http://github.com/qTip2/qTip2/commit/9104d4ae7e09cac5a3c82699dad3ba4b6ebe4fe4) - Fixed regression from previous push
+- [d29d89b](http://github.com/qTip2/qTip2/commit/d29d89b58fe9f7c23533ed4bccdea13c7a6b5ca6) - Juggled round the init() code quite a bit and optimized down the code to rpevent unneeded calls to sanitizeOptions and $e.xtend(). Should be seeing quite a nice performance boost now.
+- [72fd260](http://github.com/qTip2/qTip2/commit/72fd260408c23d2d3bee13f97d467db6abf8a0ac) - Fixed small typing error
+- [3770742](http://github.com/qTip2/qTip2/commit/37707428d997a12403d5cb40cafd55048442e930) - Removed some redundant code in sanitizeOptions method
+- [1ea1e32](http://github.com/qTip2/qTip2/commit/1ea1e32d6b31bd782bf988477b4a91d50fff3721) - Added code to prevent parallel calling of reposition method
+- [68fff4e](http://github.com/qTip2/qTip2/commit/68fff4e3c7af9a2b1baf8bf4665757b25e27d78f) - Added support for Ben Almans resize plugin. position.container is now used for scroll event if valid
+- [e799876](http://github.com/qTip2/qTip2/commit/e799876afe73efab0b95f4d9b469a8569b5325ec) - Updated unassignEvents and minimized it down
+- [4237d63](http://github.com/qTip2/qTip2/commit/4237d633f695954aa0b928445b3d8a8e8864ca7d) - Added y adjustment to reposition overflow calculation to prevent scrollbars appearing
+- [ff90a6a](http://github.com/qTip2/qTip2/commit/ff90a6a095541995431b4ad7939c479afc14c414) - Updated offset() function to be bulletproof. Position will now be correctly determined regardless of container positioning or scroll. adjust.container is now removed as it is no longer needed.
+- [877f061](http://github.com/qTip2/qTip2/commit/877f0618865993ba7a169986c565053ba7586166) - Fixed indentation bug from last commit
+- [2c226e7](http://github.com/qTip2/qTip2/commit/2c226e7bf1484ea18de106a74d25c46a796820e2) - Fixed the flicker detection logic in toggle method
+- [02ebc7a](http://github.com/qTip2/qTip2/commit/02ebc7a397509a446441918c0231462a217b47aa) - Reorganised toggle method
+- [326b569](http://github.com/qTip2/qTip2/commit/326b56910d5eda3d1e86f6cf3d8572f4ca5232f4) - More toggle updates
+- [bb42c6c](http://github.com/qTip2/qTip2/commit/bb42c6c78bd7aa13376d700f37b40e51095e8f21) - Reimplemented apiHash method to be static i.e. changes occur to actual API objects, not a copy
+- [338c913](http://github.com/qTip2/qTip2/commit/338c9135e527cb7375012114cd693cdc2f4b606f) - Removed apiHash completely. Now passes full API reference instead
+- [1b7a791](http://github.com/qTip2/qTip2/commit/1b7a791eb14e3a03312599179a0a78b27339cd8c) - Fixed issue with render event being trigger after show event instead of before
+- [8cb5fa1](http://github.com/qTip2/qTip2/commit/8cb5fa1559085e80b368869fd667238ff64e7ff8) - Fixed conflict with adjust.screen and adjust.mouse
+- [8225f86](http://github.com/qTip2/qTip2/commit/8225f862d52942a0f61781fe830fa3f04331188b) - Fixed issue with hide.fixed causing tooltip to hide it mousing back onto show.target from tooltip
+- [3800089](http://github.com/qTip2/qTip2/commit/380008904c74f68c371d1d4672cc7ad824143091) - Fixed regression from previous mouse target fix
+- [d20ae6a](http://github.com/qTip2/qTip2/commit/d20ae6ae30f6312d1192d3f1cac7de392a4ea32e) - Fixed problem with AJAX plugin caused by previous hash removal
+- [d42e9db](http://github.com/qTip2/qTip2/commit/d42e9dbe40b86f17212c72cb4c75dbab88ef6fce) - Updated screen positioning so we don't make things worse
+- [38ec2c4](http://github.com/qTip2/qTip2/commit/38ec2c4e29cfdd4fb6bf06768498e542ec57d3ae) - Fixed scroll issue with offset() function
+- [24a12b9](http://github.com/qTip2/qTip2/commit/24a12b94953507858cfb4a2dc8fc8930aa9a62b6) - Adjsuted offset() function so it doesn't take container scroll into account twice
+- [04e4bf6](http://github.com/qTip2/qTip2/commit/04e4bf6b2d7d8a11c5600d692aec7edc3b20f94f) - Made the IE drop shadows a bit nicer to look at
+- [031fcf8](http://github.com/qTip2/qTip2/commit/031fcf819b7cb3d1b7d37fb77875597abd983cc1) - Added some more screen-adjustment fixes
+- [cd6c186](http://github.com/qTip2/qTip2/commit/cd6c18626f33a8231fb31c20ee29431842d3404b) - More screen adjustment fixes
+- [dc5bbb8](http://github.com/qTip2/qTip2/commit/dc5bbb895d6e5621fa100cc4771ca16c0c253681) - Fixed issue with event not being passed to hide() on unfocus
+- [cad0ed4](http://github.com/qTip2/qTip2/commit/cad0ed4446a6137d5f4688bb78bb1acc3302ada6) - Fixed regression from previous commit
+- [eda74d7](http://github.com/qTip2/qTip2/commit/eda74d770c03ae527a7367f466647d4f8b9260f0) - Fixed tip border width issue in IE
+- [2e585f1](http://github.com/qTip2/qTip2/commit/2e585f1aa2dc754cbbc96c41f590ce2f5b806647) - Added helper events.toggle option that binds to both tooltipshow and tooltiphide events
+- [dd74088](http://github.com/qTip2/qTip2/commit/dd74088d6dcbc679c8ec69ecf49b0a7f8740d7a0) - Removed some redundant tooltip styles from close icon
+- [e1784bb](http://github.com/qTip2/qTip2/commit/e1784bba75921a1737f1de5a8bb3f666ffaf75e6) - Updated modal plugin with option set() checks. Also updated tips plugin code
+- [bcb0584](http://github.com/qTip2/qTip2/commit/bcb058456beafb946db85e7c1a88e60a9dd76757) - Significant update to tips plugin which should hopefully solve a lot of rendering issues with IE and 'polygon' type rendering. Couple of fixes for modal plugin also
+- [5b59b7c](http://github.com/qTip2/qTip2/commit/5b59b7ce4fbe4696453d5c4277d76b61bb1cbdc1) - Fixed element removal problem that wasn't deleting tooltips properly. Fixed build problem with git-push
+- [5c6388f](http://github.com/qTip2/qTip2/commit/5c6388f6cd239a19be4a9980361bb1e3840c675a) - disable([state]) is now optional i.e. acts as a toggle if no state is provided
+- [87c46ff](http://github.com/qTip2/qTip2/commit/87c46ff1255af44074470f7c32830ee4e73a996d) - Fixed regession in tips plugin colour detection
+- [b7babbd](http://github.com/qTip2/qTip2/commit/b7babbdf25ff396808e0fef33e9e662814f25f01) - Removed some redundant code
+- [bb25b9b](http://github.com/qTip2/qTip2/commit/bb25b9b82bacd363bbe4a3b24afb5b5fc3f77266) - Fixed z-index bug in modal plugin
+- [9c38d8f](http://github.com/qTip2/qTip2/commit/9c38d8fbe6a29a124fe5146b9edabfd2d68c8111) - Fixed typo bug in modal plugin
+- [4c6a0ba](http://github.com/qTip2/qTip2/commit/4c6a0ba1e72289b4b744e0dcc4bfa2b693270249) - Updated AJAX plugin and claned out unnecessary code. When a custom error/success handler is now defined, the default action is completely overridden i.e. content will NOT be set regardless of whether you return false or not. use dataFilter to edit your content before its set instead
+- [b4582ce](http://github.com/qTip2/qTip2/commit/b4582cec08966fee10a398de2c16686eea51f38c) - Cleaned up ajax plugin
+- [b652911](http://github.com/qTip2/qTip2/commit/b65291107d7f988d7382f78d5c9f8427bd587fae) - adjust.screen now transofmred into adjust.viewport, which accepts an jQuery element. The element will be used as the viewport for the adjustment of the tooltip position.
+- [403142b](http://github.com/qTip2/qTip2/commit/403142bb63c10c453bf3163de491c72924d0173a) - position.adjust.viewport is now positon.viewport
+- [b5166ed](http://github.com/qTip2/qTip2/commit/b5166edfbd4f34f93397fe1f975ffd4b24b1c02d) - Added new style.wrapper option that takes a string of classes that are applied to the wrapper element
+- [689a43e](http://github.com/qTip2/qTip2/commit/689a43e8b38de868d3d69b5df7be3c18bc033ff0) - Removed ui-tooltip-wrapper element and updated library code to remvoe all references. Also updated tips plugin code and cleaned up.
+- [6dceaca](http://github.com/qTip2/qTip2/commit/6dceacaaa6a6481a274523aebb5af7140a7a15bd) - CSS has been heavily updated. Tips plugin also gone through overhaul to minize dupilcate code and fix regressions.
+- [7281144](http://github.com/qTip2/qTip2/commit/7281144b9afa9bef7d87b909053795cda891aac3) - Updated CSS to implement background tiling of close-icons. Also updated tip colour detection after further regressions were found.
+- [96d1003](http://github.com/qTip2/qTip2/commit/96d100304068596f769f250cc48698a20360d957) - Added modifiction to fix border-bug in cSS
+- [3f6c09e](http://github.com/qTip2/qTip2/commit/3f6c09e991be95b07edc6cacd71b244d98c6a780) - Fixed ui-tooltip-rounded class
+- [77d68a2](http://github.com/qTip2/qTip2/commit/77d68a250de261544b850928fb43ae8e62270466) - Fixed issue with success/error handlers not being set to right context in AJAX plugin
+- [1c7bea7](http://github.com/qTip2/qTip2/commit/1c7bea7cb596005c5f6d57585d339d4c65f64917) - Fixed some positioning regressions in tips plugin and cleaned up code
+- [6fd026e](http://github.com/qTip2/qTip2/commit/6fd026ea995f04487d430f87cbfc37cd27dccd05) - Few more tip plugin clean ups
+- [b77c99a](http://github.com/qTip2/qTip2/commit/b77c99ae33e8a0939d28accd132d1939ea819154) - Added new style.tip.border = true option that auto detects the border width for you each time the tip is updated (Screen positioning etc)
+- [9e06463](http://github.com/qTip2/qTip2/commit/9e0646399d121d3386f8daa820c01108c406f3c4) - Cleaned up some JSLint errors
+- [45fd2bb](http://github.com/qTip2/qTip2/commit/45fd2bb8708eb3280805de3f8ff423364bd31fe5) - Fixed positioning regression
+- [dc474a4](http://github.com/qTip2/qTip2/commit/dc474a451e428653bd5cea2671f16d37bf4f3a01) - Fixed some test regressions
+- [290d774](http://github.com/qTip2/qTip2/commit/290d7740550c989476098fd48a11c3064fbf18fd) - Made sure titelbar is always directly previous to the content element for styling purposes
+- [0c0c4a8](http://github.com/qTip2/qTip2/commit/0c0c4a80e675bb734399e956e2620fdb9de56b70) - Numerous fixes to the plugin checks. Also updated tips plugin to have border-radius detection and bullet-proof tip positioning
+- [0b2fd65](http://github.com/qTip2/qTip2/commit/0b2fd65b8238576dade2c47a91a7fa5f8b847061) - Few minor fixes here and there
+- [2c06bce](http://github.com/qTip2/qTip2/commit/2c06bcebceeda2bfdf179d6777f8bd06c5f7e838) - Minor adjustments to checks
+- [2c3dd55](http://github.com/qTip2/qTip2/commit/2c3dd553c6232039a169e33544cb56797c865b31) - side-center based tips will now use titlebar background if shifted up into the titlebar area via offset
+- [d12191b](http://github.com/qTip2/qTip2/commit/d12191b55ab2267344db9bfcf2e292f4591a12b4) - Removed some redundant code and cleaned up
+- [e07fd0f](http://github.com/qTip2/qTip2/commit/e07fd0fa8dff6a7f5022f939ee05d008e2c4e0d9) - Clean up
+- [f8322f8](http://github.com/qTip2/qTip2/commit/f8322f81c62cafa14114edafaf35a3149a50c023) - Complete update of the default styles including updated default cream colours, close icon changes and a few themeroller fixes
+- [c347a31](http://github.com/qTip2/qTip2/commit/c347a3107e99be5f3a93a2b8f89dea85a6f00f9f) - Few more style fixes
+- [8330654](http://github.com/qTip2/qTip2/commit/8330654ffdd397995cfc2b5ee709ed076e9fde18) - Moved global vars into (function(){}()) call and fixed problem with color inheritence of border
+- [ee3c63c](http://github.com/qTip2/qTip2/commit/ee3c63c5049245b478cef7f15dc0832b34a72a81) - Fixed some regressions from previous push
+- [7f32cd2](http://github.com/qTip2/qTip2/commit/7f32cd23a22907873b6a0e045008c4bd1e812528) - Remvoed redundant class from tooltip element
+- [8d2d201](http://github.com/qTip2/qTip2/commit/8d2d201bf46b0c49977aef2516a0f71e8ac3ec1d) - Fixed document.body caching issue
+- [9ebb821](http://github.com/qTip2/qTip2/commit/9ebb8210220b6f48f0ed721c723ddcb516bb5233) - Few minor CSS fixes
+- [c96697f](http://github.com/qTip2/qTip2/commit/c96697f51fe7a0ea53d2c55b8c219e6dceab93f1) - More minor CSS updates
+- [62cf5b7](http://github.com/qTip2/qTip2/commit/62cf5b75cdcf47178d86425c310d86245b33259a) - Fixed header typo and README stuff
+- [1cbe950](http://github.com/qTip2/qTip2/commit/1cbe950dc8e3f2272f26a4cc4d4d688db6a49bdc) - Another minor CSS update
+- [2da0669](http://github.com/qTip2/qTip2/commit/2da0669269145b0686d56473d4fd418249916d48) - Fixed small sanitization error
+- [9c8f554](http://github.com/qTip2/qTip2/commit/9c8f554e041d183fb0fb94abb8c90240224ff401) - Tooltips now hide by negative margin, not by display property. This m eans they're always accessible e.g. visible just off the page by a large negative margin
+- [abf0433](http://github.com/qTip2/qTip2/commit/abf0433f2302bc1bdca015d2f6584f0c136fe60d) - Fixed problem with show.solo
+- [5cb9f51](http://github.com/qTip2/qTip2/commit/5cb9f51509afe455eada8994cf37d17f9389e705) - Fixed hide/show effects problem and positioning issues caused by previous push. Removed some redundant code too.
+- [1561dea](http://github.com/qTip2/qTip2/commit/1561dea69838ecfa592240dfbde0cbe73c193e2a) - Fixed problem with hide/show effects
+- [b25c5d7](http://github.com/qTip2/qTip2/commit/b25c5d72a5d133ff4f54a228b3d5d64743b70a6f) - Fixed ARIA issue with missing attributes
+- [2d938e9](http://github.com/qTip2/qTip2/commit/2d938e95d818c1f36f6228fe7aa4419e1cc6fe83) - A position.viewport value of true will now inherit its value from position.container
+- [2c94303](http://github.com/qTip2/qTip2/commit/2c9430319c15f774a8413a967295111becff74bf) - role="alert" instead of tooltip is now applied to tooltips. tabIndex=-1 is also set on the toolti pon focus so screen readers can correctly focus them for reading.
+- [f62768b](http://github.com/qTip2/qTip2/commit/f62768bbe25d620755f7aaf91e211b6c70fca9a8) - Fixed small ID problem
+- [9df8784](http://github.com/qTip2/qTip2/commit/9df87841fe374729d5bb3fda0ee2bebbd2e59aa7) - focus() is now called on tooltip when focussed... duh :P
+- [df9534f](http://github.com/qTip2/qTip2/commit/df9534f469249f0895e094b0fee5e7515d332706) - Close button now correctly passes originalEvent to tooltiphide
+- [ea8e832](http://github.com/qTip2/qTip2/commit/ea8e8326387502a9eabe603fd98a483cc3591d0d) - Fixed z-index bug causing them to dip below the predefined $.fn.qtip.zindex value
+- [00f844d](http://github.com/qTip2/qTip2/commit/00f844dd62803341601ba838b3ec83ff88c4ed49) - Added activeElement handler for upcoming focus update
+- [afc74fe](http://github.com/qTip2/qTip2/commit/afc74fe96ac4ca83816dc9913a03af381a33cfb8) - Newly exposed api.blur(event) method has been revamped along with focus to keep track of focus order. Calling blur will now correctly focus the last focused qTip if possible
+- [d89107d](http://github.com/qTip2/qTip2/commit/d89107d3fdbf6016cd4d6d0559f699471ae0b8a6) - Implemented much more basic and efficient focus/blur engine. Forget the previous commit... blur() now simply removes ui-tooltip-focus class and triggers tooltipblur. b lur is now triggered on hide as well. focus class is removed when the tooltip is moused-out.
+- [976c0ef](http://github.com/qTip2/qTip2/commit/976c0efe59f8c7fb13587593be253cf1f9d6e066) - Updated Makefile and build.xml to remove redundant images build. Also added in new minified CSS file using YUICompressor
+- [9705d0c](http://github.com/qTip2/qTip2/commit/9705d0c8cb5bcb90898a7668b7fad475eca2f2b3) - Moved describedby and labelledby ARIA attributes onto the target instead of the tooltip. Also optimized the code by removing redundant vars
+- [e47acf8](http://github.com/qTip2/qTip2/commit/e47acf891e0d406274469a8cde12d03b506aa180) - Fixed destroy to remove ARIa attributes properly
+- [b27df18](http://github.com/qTip2/qTip2/commit/b27df1888133f0abf88712275c88a12e76a740c5) - Fixed duplicate AJAx request when using ajax.once=false;
+- [ca86666](http://github.com/qTip2/qTip2/commit/ca866660a91bba890c19acda62099c9b2039c1af) - Fixed problem with previous commit
+- [f5174f2](http://github.com/qTip2/qTip2/commit/f5174f20ead36bf38ae4b457b93da408a477f0e5) - Fixed couple of regressions from previous commits
+- [7bde6b7](http://github.com/qTip2/qTip2/commit/7bde6b7976046c41e93ea492b9e064bd21dd642e) - Fixed double AJAX request whilst using ajax.once=false;
+- [697736c](http://github.com/qTip2/qTip2/commit/697736cdf9ff0575d07528278902a566706aab91) - Removed redundant focus call that was causing an error in IE
+- [e4b3ded](http://github.com/qTip2/qTip2/commit/e4b3dede7a969d59d749a64513e283f1b92472fe) - Fixed the CSS3 styles in IE that broke during wrapper removal. Shadows are buggy in IE now... hm. Also fixed border-radius detection algorithm
+- [655b4ac](http://github.com/qTip2/qTip2/commit/655b4ac5b3d965b756301664a88695a4b3cb4057) - Updated with quite a few accessibility enhancements, thanks to Aaron for this
+- [b72d4ea](http://github.com/qTip2/qTip2/commit/b72d4ea0df5b870084821c3349f753caa4ac761d) - Removed some redundant code
+- [ac7cdd4](http://github.com/qTip2/qTip2/commit/ac7cdd43cbe6c19a2ec74e9b6becdcec84dfd11e) - Few more accessibility fixes
+- [aa6343c](http://github.com/qTip2/qTip2/commit/aa6343c37cf3746479426a5b0d00c1767ae943f1) - Small patch that fixes container scroll offset
+- [b68d0fe](http://github.com/qTip2/qTip2/commit/b68d0fe905418c9c8c9e129aa9eb4adc26f204cb) - Fixed some CSS bugs and minimized some styles down
+- [45739bc](http://github.com/qTip2/qTip2/commit/45739bcb9552399632f9be3e678792ec33776181) - API is now passed as first argument to content functions
+- [7f215df](http://github.com/qTip2/qTip2/commit/7f215df67a373a865fbc4cb6b4ce4d78fb55b30b) - Added ability to use function as title.text, with first argument the API
+- [2e93928](http://github.com/qTip2/qTip2/commit/2e9392806aca8ad7f66d26691e9521720b35d312) - Updated sanitizations for title.text
+- [2b72f97](http://github.com/qTip2/qTip2/commit/2b72f9736031f6f232dba8ae7d4b9a9286ba4848) - Fixed problem with sanitization checks
+- [5a7199c](http://github.com/qTip2/qTip2/commit/5a7199cd1b1b52bd9d364bf25508c7b67b8f8cd4) - Fixed style problem with youtube class
+- [812a95c](http://github.com/qTip2/qTip2/commit/812a95cd8fbdde05c4852440b2ed12193b1efdea) - Tips plugin major update. Border is now applied outside the tip, just like regular HTML elements. tip.method removed. Few CSS fixes. Also some border-radius detection fixes
+- [c30373e](http://github.com/qTip2/qTip2/commit/c30373e0896252e437ef345dd56cf6f6b5db34e7) - Fixed problem with isVisible check
+- [7e39675](http://github.com/qTip2/qTip2/commit/7e39675e49802df1a6fa25aa613e01ebf794c8c7) - Added missing minified CSS to dist dir
+- [20cd00f](http://github.com/qTip2/qTip2/commit/20cd00f346ea914410cebe610a1f08f745f60d31) - Fixed a few rounding issues in tips plugin. Should now be pixel perfect (usign canvas at least)
+- [12b34cf](http://github.com/qTip2/qTip2/commit/12b34cf3a9ba2f3c6a8ffe908273540f9f640ddb) - Few IE specific tip position fixes. Should look pixel-perfect in most places now.
+- [56a83d1](http://github.com/qTip2/qTip2/commit/56a83d19015de121d8940328984eecb6737f0348) - Few code cleanups
+- [b31eec8](http://github.com/qTip2/qTip2/commit/b31eec8b47d1420a793b9c1cf7b65b2be8bc0566) - Removes some redundant ARIA attributes
+- [6d38e12](http://github.com/qTip2/qTip2/commit/6d38e1288015470902d39d7242280da0b60c1386) - Implemented some $.data optimizations and caching
+- [e562916](http://github.com/qTip2/qTip2/commit/e562916dcc75494a62d16edb500291a6cad881d0) - Few more optimizations
+- [dc8053a](http://github.com/qTip2/qTip2/commit/dc8053ad58837eee65e8df878131ca3d596ccedb) - clone() will now correctly rab cached title attributes. Also updated .attr() to correctly update qTip content if title attribute was used originally. So calling .attr('title', 'foo') is now equivilent to .qtip('content.text', 'foo') for those tooltips with content.text unset and content.attr set to 'title'.
+- [ec56527](http://github.com/qTip2/qTip2/commit/ec56527c60561a78cc8e1ba2bce5bde7fb80c002) - Introduced a few more optimizations
+- [7e6eb50](http://github.com/qTip2/qTip2/commit/7e6eb504d788a909b5a3a11bfed1736666a68848) - Optimize optimize optimize...
+- [731b9e6](http://github.com/qTip2/qTip2/commit/731b9e6c003770d950b84aeb414cf2762f2e595c) - Fixed a few problems with the .attr() override
+- [d577196](http://github.com/qTip2/qTip2/commit/d5771965ebf520f3620108543caed9a2cad8933e) - Small change to init method's .attr() call so it picks up oldtitle attribute correctly
+- [5064372](http://github.com/qTip2/qTip2/commit/506437217a847215bfa57d2df736e6c418e7b303) - Fixed .clone() bug
+- [fce28f0](http://github.com/qTip2/qTip2/commit/fce28f003fa06588f9e3ed2dfc2e57ef0cc857b3) - qTip will now automatically pull in config options from 'qtipopts' data using .data() if possible. Metadata will override this however.
+- [e58c51f](http://github.com/qTip2/qTip2/commit/e58c51fd57ad70b47a15a45a2656cfcc5fc09902) - Fixed small problem with widget not being set on render
+- [5a91e6f](http://github.com/qTip2/qTip2/commit/5a91e6f07e1f393b9f383a76677713fdabd92ea6) - Added positioning fix for fixed containers
+- [cf13044](http://github.com/qTip2/qTip2/commit/cf130442a6fe585d869e89573bcb51972ef79c5f) - Fixed problem with .attr() override
+- [ed8872c](http://github.com/qTip2/qTip2/commit/ed8872c9a76da1011482becb5cae03a4af49387a) - Another .attr() fix, thanks Aaron
+- [0dac7bf](http://github.com/qTip2/qTip2/commit/0dac7bf69164468db66bf8b6aea71bce7882009d) - More attr fixes
+- [4266487](http://github.com/qTip2/qTip2/commit/4266487ec9ae491baba3b7cb88edad6562973e6a) - Force hide.fixed when position.target is set to mouse. This prevents flickering
+- [5ed56ad](http://github.com/qTip2/qTip2/commit/5ed56ad084cf32a9e59047e1db558a0ea7b785f2) - Tip positioning fix
+- [9f0bd9d](http://github.com/qTip2/qTip2/commit/9f0bd9db19865799abf8b94eaf79193817ea8322) - Fixed problem with first show animation
+- [c3a6cdc](http://github.com/qTip2/qTip2/commit/c3a6cdcc80afac81cad09101039625587476fb85) - Updated isVisible to be more reliable
+- [5fcdae4](http://github.com/qTip2/qTip2/commit/5fcdae4472f602dabe9aaf4189c5a963b45001bf) - Moved from $.css to css in many cases for optimization
+- [5404288](http://github.com/qTip2/qTip2/commit/540428809be6bd28fd0b7ebf8658ddabef9e42ce) - Fixed problem with destroy setting incorrect title
+- [87a23e6](http://github.com/qTip2/qTip2/commit/87a23e634ee0d6c6bc70add8a5284dba44187fd4) - Fixed regression from previous push that killed tips in IE
+- [04804cd](http://github.com/qTip2/qTip2/commit/04804cd738a6225864337abf4cc810d747678d21) - Non-standard HTML5 attribute JSON will be attempt to be parsed. Introduced basic error handler
+- [6f9ac81](http://github.com/qTip2/qTip2/commit/6f9ac8184409211fd92343124e1c8d34a7fb31d2) - Fix to the hide.fixed test. Thanks xzyfer.
+- [be1fdbe](http://github.com/qTip2/qTip2/commit/be1fdbea97c19a08026a54e533e2d77a505a0b85) - Added SVG support. Great thanks to urkle for implementing this.
+- [8383405](http://github.com/qTip2/qTip2/commit/8383405b106eb2f104cdb9b9eff916f6217a93f9) - Added missing SVG file from latest commit.
+- [7d96034](http://github.com/qTip2/qTip2/commit/7d96034dbeeab54b1351a65d16dade8e2f474931) - Fixed problem with minifed CSS file and rendering bug in IE7 due to over-qualified CSS tag.
+- [e292f6d](http://github.com/qTip2/qTip2/commit/e292f6db9511df1d9373e30483f5a4c2fba2f340) - Fixed SVG bug caused by my code re-ordering... perhaps more sleep is needed!
+- [52909a3](http://github.com/qTip2/qTip2/commit/52909a350d20fa9f49ba9e854661b08a5669796e) - Added selector support to AJAX plugin's url, just like .load(). Only works without custom success override however.
+- [7049aa2](http://github.com/qTip2/qTip2/commit/7049aa292e78ec59d496b51d4f1b6887aa6836c7) - Added smaller default font-size/line-height. Few other CSS adjustments as well as fix for border-top issue from previous push
+- [79a7679](http://github.com/qTip2/qTip2/commit/79a7679e686bccb8bda6a5def693ecdeb6812bf5) - Changed default tip size to 6x6
+- [37cffc5](http://github.com/qTip2/qTip2/commit/37cffc53becc2b75228851b0ef05a1276115b656) - Updated README to include svg plugin
+- [81635a8](http://github.com/qTip2/qTip2/commit/81635a8b5576ae2d54009698d787f502bd476b7c) - Small fix to offset calculcation that was causing a bug in IE
+- [1c9bf29](http://github.com/qTip2/qTip2/commit/1c9bf29b126e2140b33c4e57c9c3c5e9450507cd) - SVG scroll fix. Thanks urkle
+- [79ce619](http://github.com/qTip2/qTip2/commit/79ce6191e00fb419b50092e204fc015411943d30) - offset() calculation update
+- [1737da8](http://github.com/qTip2/qTip2/commit/1737da89996013fe66da145f5c414fa098f1f593) - Added margin adjustments to offset() calcs
+- [db53fea](http://github.com/qTip2/qTip2/commit/db53feacc5f9809f1f959b020a95873adf6e0db1) - Margin adjustment fix
+- [f6b386b](http://github.com/qTip2/qTip2/commit/f6b386b1edfb57e044811aedd83392ad2fa5703b) - Adjusted tips.css to rpevent ID style conflicts
+- [cc53e1a](http://github.com/qTip2/qTip2/commit/cc53e1a8a45be30bc2a80eed18e1f7e3c3ae3894) - Additional fix to offset() method. Thanks EyeDreamt
+- [3835fe4](http://github.com/qTip2/qTip2/commit/3835fe4d2510135128a6b78d08b2dfbc9a98a923) - Small fix to last commit
+- [a2733e4](http://github.com/qTip2/qTip2/commit/a2733e418c7318b4efedd26e9099a9a0d2fc2dde) - Fixed show.modal and show.solo conflict, as well as automatic ID issue
+- [d40d518](http://github.com/qTip2/qTip2/commit/d40d518b880e42e4696bc7bd28a24fcb2859b896) - Fixed CSS problem with last commit
+- [c5d0992](http://github.com/qTip2/qTip2/commit/c5d099237f1afb1078d772069ef02231f48a6a5e) - Few updates to option checks so prevent multiple reposition calls if possible. Fixed dist/ folder issue.
+- [39aeb6b](http://github.com/qTip2/qTip2/commit/39aeb6b968b31a1f2bec5014e4944d6bce187d20) - SVG fix. Thanks urkle.
+- [aca1dcb](http://github.com/qTip2/qTip2/commit/aca1dcb22a23688a613c6a088e510b973d2c0a0c) - Updated option checks to prevent multiple reposition calls
+- [e75d3d8](http://github.com/qTip2/qTip2/commit/e75d3d8d7dd2aa41c0558b5fc19badbb1330f4ea) - Implemented object-style .set({}) support, allowing multiple properties to be set. reposition() is now flagged so it cannot be called whilst still processing i.e. never runs concurrently. This also prevents it being called multiple times whilst using .set()
+- [b01d209](http://github.com/qTip2/qTip2/commit/b01d209256b5168a5157f0ec49be0061bc50c74e) - Moved the option checks out into a global $.fn.qtip.checks object for extensibility purposes. Also increases performance considerably when callnig .set() repetitively.
+- [1d60b79](http://github.com/qTip2/qTip2/commit/1d60b79abad318769c8548ada4c45565b20b9b6b) - Clearly that last commit won't work... duh! The checks are now a qTip property rahter than a global one e.g. .qtip('api').checks ! Much better.
+- [89b7c45](http://github.com/qTip2/qTip2/commit/89b7c45eaaf5579b419bbe32b56e4658209b8c04) - Updated offset() function to use jQuerified methods again
+- [0138d82](http://github.com/qTip2/qTip2/commit/0138d828c7b0c00f92ab7a42190570753ba3dc10) - Added iOS scroll fix to new offset() update
+- [44013b0](http://github.com/qTip2/qTip2/commit/44013b0b72b2ff1b1b3dc3e5cbf94855df4f46dd) - Exposed offset() as $.fn.qtip.plugins.offset()
+- [8b5b64d](http://github.com/qTip2/qTip2/commit/8b5b64df97b82af39633bda455328b81a2f01f90) - Removed some old focus/blur code
+- [ab33cfb](http://github.com/qTip2/qTip2/commit/ab33cfbfba131156fcc20622949c04cf4ee55634) - Moved over to NodeJS build system, following jQuery's lead. Seems to work well, although need to look into removing Rhino+packer for a NodeJS based packer if available.
+- [3d8da8f](http://github.com/qTip2/qTip2/commit/3d8da8f8f25ce58df77a3f5f640a6b8b3cbe6579) - Updated the README with correct NodeJS build instructions
+- [1d47798](http://github.com/qTip2/qTip2/commit/1d47798e35665a782104b3e12c9642f72e69f8be) - Another update to the README
+- [b89cf99](http://github.com/qTip2/qTip2/commit/b89cf994b4867fb74fbd8b43b4850fab0f49c39c) - Fixed problem with Makefile. Thanks solsticedhiver
+- [b40321a](http://github.com/qTip2/qTip2/commit/b40321a9618b07163bf50d98dfc6bb6f7bafecf2) - Fixed minor CSS problem with tips
+- [92d2d72](http://github.com/qTip2/qTip2/commit/92d2d72fd68aad38d1dbce2b2cbf95283ad61fcc) - Fixed tip border-radius adjustment
+- [02b983d](http://github.com/qTip2/qTip2/commit/02b983d844655f3c3ac19dcf95c7f86a8639f203) - position.container now defaults to the targets offsetParent() by default.
+- [0299526](http://github.com/qTip2/qTip2/commit/02995265cf7a1ee5bab77607757cae9be27dc2d2) - Added mousedown handler to prevent drag/drop action on modal backdrop
+- [10aefa4](http://github.com/qTip2/qTip2/commit/10aefa4f3d7144fa1e5a5bcf388fe5fbdf0c2eaa) - cursor: pointer is now only applied to the qtip-overlay if blur is enabled
+- [370ebe7](http://github.com/qTip2/qTip2/commit/370ebe7d1e2fabc35190c92c4adfa28e2d2ceb11) - Reverted default contaienr to document.body
+- [90acebc](http://github.com/qTip2/qTip2/commit/90acebc7fda2de745523b8cb75bcc88c29320e12) - Fixed regression from previous push
+- [854edca](http://github.com/qTip2/qTip2/commit/854edca24da370c3a8b32e8a5c0121f5789c57d8) - Moved shortcut enable method into actual API. show/toggle(true) will now render tooltip if called when it isn't rendered
+- [8a7da71](http://github.com/qTip2/qTip2/commit/8a7da7147f25c068292b7795d458de6d4a92a7f6) - Fixed problem with non-rendered tips causing error when setting specific properties
+- [600929e](http://github.com/qTip2/qTip2/commit/600929e35a8feb814a0d1ef2efb41c18a20a28f9) - Fixed problem with isVisible when using non-prerendered tooltips
+- [dd8c63b](http://github.com/qTip2/qTip2/commit/dd8c63b78b762f02ac8d7291762e61ffe98ab4c0) - Added new QTIP and PLUGINS vars to minimize object lookups
+- [2ec40dc](http://github.com/qTip2/qTip2/commit/2ec40dcfc54f21baa2d2ad6c2089f033958e0175) - All non-getter API metods now return the API as expected.
+- [5a662a4](http://github.com/qTip2/qTip2/commit/5a662a47e11e584bce91d6bff43771e7eb84af7f) - Fixed imagemap/svg regression
+- [1a7a29e](http://github.com/qTip2/qTip2/commit/1a7a29e49be57821394cfd0c824d408a522fb03c) - Added tip-size to viewport adjustments
+- [0404cff](http://github.com/qTip2/qTip2/commit/0404cff7f53d1e0da009fefb69d6bd8420fc50be) - Fixed regression from previous push
+- [33d86e1](http://github.com/qTip2/qTip2/commit/33d86e1ca82885e89ec8646bcff2877c961869af) - Fixed problem with modal destroy
+- [f85d1dc](http://github.com/qTip2/qTip2/commit/f85d1dc946f8861f4944d85128a5dc5778c50bf0) - Fixed modal destroy
+- [9396817](http://github.com/qTip2/qTip2/commit/93968177a9bd3e80683049d5385ab5fa9a6524e8) - Small fix to tip adjustments
+- [630a22e](http://github.com/qTip2/qTip2/commit/630a22e72812e243a21f500e6e12e6044483749f) - Added some repositioning fixes
+- [75abd09](http://github.com/qTip2/qTip2/commit/75abd094812565660ad691cb29bea34bbbe40273) - Fixed problem with set() and content.ajax
+- [2037b20](http://github.com/qTip2/qTip2/commit/2037b209a39bf060be7f9ef3742746d81b9942c9) - Fixed bug in notation converter
+- [dc02f68](http://github.com/qTip2/qTip2/commit/dc02f685aae5b898a0cb5a4c3bf0b22ac93c54c2) - Fixed regression of get) from previous push
+- [bd0bf9d](http://github.com/qTip2/qTip2/commit/bd0bf9d4962f630ec541653e9d79fa505bdcec82) - Updated .set() to set all options before upadting the tooltip. Small update to AJAX plugin also
+- [e51af4e](http://github.com/qTip2/qTip2/commit/e51af4e8fdd465d0cf3c4c476b1d61edf8b726e4) - Fixed regression from previous push
+- [d5ba6a4](http://github.com/qTip2/qTip2/commit/d5ba6a4c615db5e60e27afd8c2ebd95c5c97676d) - Fixed issue with mosue tracked qTips sticknig around even after mouseout of show target
+- [9dfb327](http://github.com/qTip2/qTip2/commit/9dfb3270212395e1598c72806f8ba12126d2de2a) - Fixed API enable command
+- [9a1b345](http://github.com/qTip2/qTip2/commit/9a1b3450a89ffd5a7c46fef3a8d13544e6f39902) - Fixed small problem with iPad positioning
+- [b34c4ca](http://github.com/qTip2/qTip2/commit/b34c4ca9331a9cad0de8a9a686d1f272e7e53e38) - Fixed problem with ajax.once option not working
+- [418be2a](http://github.com/qTip2/qTip2/commit/418be2a1aa9c2fbbfdfbc8c903e81bdd6a325c16) - Fixed problem with offset() scroll-fix
+- [e2906c7](http://github.com/qTip2/qTip2/commit/e2906c7ad537118ff7581e8d33258d18a1527e74) - show.solo now allows you to specify a context in which to look for tooltips i.e. show: { solo: $('.containerWithTooltipsToHide') }
+- [0ededb0](http://github.com/qTip2/qTip2/commit/0ededb02e5ac7f2779146a5fd2d922a41f4c3a38) - Hopefully fixed iPad scroll issue
+- [7dd3965](http://github.com/qTip2/qTip2/commit/7dd39657d8a4e2f8aa8f156c89160d8b3ded02b1) - Fixed problem with .set() checking nodeType of non-element values
+- [d6a6d8c](http://github.com/qTip2/qTip2/commit/d6a6d8c2163a7764b389cb7ec85adddb2a00be1c) - Fixed problem with mouseleave on the qTip causing it to hide even when hide.event is set to false
+- [1dede16](http://github.com/qTip2/qTip2/commit/1dede16a91466dc9eb4b7c6af85230ff87aa90a6) - Fixed iPad scroll issue fo' show'!
+- [521f432](http://github.com/qTip2/qTip2/commit/521f432202a9d13c0be7176945587c4438e9dc15) - Fixed major bug in .destroy() that was causing events not to be unbound...
+- [e955510](http://github.com/qTip2/qTip2/commit/e9555105f3413f25d0e0472b6512305088f163bd) - Fixed issue with .nodeType check in .set()
+- [e5942fd](http://github.com/qTip2/qTip2/commit/e5942fd21e1d8987613522500e269f0e5c4abce1) - Fixed issue with .set(). Additional matches argument is now passed to check callbacks.
+- [d26dc19](http://github.com/qTip2/qTip2/commit/d26dc198bef57c68be297cfb520d3b080e8e808c) - Fixed scroll offset problem when using container property
+- [93fbe4c](http://github.com/qTip2/qTip2/commit/93fbe4c417f6ca161f9987fd6a66d399df13053a) - position.container element with boredr will no longer position tooltips incorrectly.
+- [ec11e67](http://github.com/qTip2/qTip2/commit/ec11e6741cbfc5e09b3fae3816a6d54f245fa600) - Fixed bug that caused tooltip to hide when moused over if pos.target was 'mouse'
+- [aed2818](http://github.com/qTip2/qTip2/commit/aed2818762b9b2d6058294eb34317b6a3aa1fa06) - Fixed problem with multiple hide/show event management when using 2+ events
+- [1035bbb](http://github.com/qTip2/qTip2/commit/1035bbb150af18e9609330bdeadbcbbcb354fa56) - redraw is now used on all browsers to ensure proper max/min dimensions and viewport adjustment. Also fixed problem with it being called multiple times
+- [4cc07ce](http://github.com/qTip2/qTip2/commit/4cc07ce2d8c33e5c6243646829f7f4be478bb4a7) - Fixed tip colour detection bug when using [#000](http://github.com/qTip2/qTip2/issues/000) as border colour
+- [cb7787c](http://github.com/qTip2/qTip2/commit/cb7787ce4609b7ebcd5431a971e379a8f9a90d94) - Updated iOS detection to include iPhone's without OS version specified
+- [797bc50](http://github.com/qTip2/qTip2/commit/797bc503e77770303651250ff49c2e2425a814a6) - Quick update to fix iOS detection
+- [3110fb1](http://github.com/qTip2/qTip2/commit/3110fb1752086c7182d7b8def6b4f9a0e227e249) - Fixed the order in which redraw is called to prevent dimension problems
+- [7e80e21](http://github.com/qTip2/qTip2/commit/7e80e215085e93df74fd84b7886c5ea0433d1434) - Tooltips now use regualr display:none; when hidden again. Fixed problem with redraw being called multiple times.
+- [acf9006](http://github.com/qTip2/qTip2/commit/acf9006838832a22a1d095ee0d4be84918944c66) - Fixed issue with animations caused by clearQueue being set in .stop()
+- [80051f5](http://github.com/qTip2/qTip2/commit/80051f5c0d74021033508bae8484327962d503cc) - All API methods now return the API as their value again, except for .get()
+- [2913a65](http://github.com/qTip2/qTip2/commit/2913a65151bbe826650983018a268c4739a9f67e) - No.. NOW they do!
+- [63557f4](http://github.com/qTip2/qTip2/commit/63557f48e03bb071f17fcc6783a63f124158a066) - redraw now uses .height() and .width() not outer.
+- [01ade3a](http://github.com/qTip2/qTip2/commit/01ade3a72f1c6aa6c1ccb797a7544248288f363b) - Fixed issue with non-prerended tips being checked for visibility and causing error
+- [0f5059d](http://github.com/qTip2/qTip2/commit/0f5059d9e3b3a6a4530b51a689a8c7287f28c040) - Removed height from redraw, just simulates width max/min now.
+- [95ce67e](http://github.com/qTip2/qTip2/commit/95ce67e6c194a890ad432f717ce41c9ae50ff096) - Added text-wrapping fix for gecko based mozilla browsers. Thanks Aparajita!
+- [c174c69](http://github.com/qTip2/qTip2/commit/c174c698974ec6be3abbca4b413e46cba6d48324) - oldtitle now stored as an element attribute rather than $.data, so other non-jQuery JS can grab it easily.
+- [aef4b37](http://github.com/qTip2/qTip2/commit/aef4b37a2ce35120ff3a9de8db07e1e82b48869a) - Fixed regression of .clone() override with last push
+- [410d48c](http://github.com/qTip2/qTip2/commit/410d48c27bc2b547d858bf7adddf893f224f818b) - Fixed .clone() override bug
+- [2f11eb5](http://github.com/qTip2/qTip2/commit/2f11eb5f135bc8c2d391d10969f7dc1fe36cbde2) - If unfocus is used as the hide.event, make sure hoverIntent still functions by using mouseleave for it
+- [0a64a01](http://github.com/qTip2/qTip2/commit/0a64a01612d3a7f50d33064b8791cd623203b790) - AJAX: Returning false in show will now stop ajax request as expected. Also added new ajax.loading option that allows you to hide the tooltip until content is loaded (or error occurs) preventing FOUT (flash of unwanted tooltip(?))
+- [ace2e99](http://github.com/qTip2/qTip2/commit/ace2e993fdba6aef772029ed2817c97380f14a50) - Fixed tip alignment issue that was causing a gap to form between content and the tip.
+- [da90d72](http://github.com/qTip2/qTip2/commit/da90d7298da0ed5b2281fc614addd30ddbcb35f8) - Fixed problem with tooltisp not hiding when window loses focus
+- [73b536e](http://github.com/qTip2/qTip2/commit/73b536e5c796eaeac26dbf30170dc821b2148d73) - Fixed AJAX redraw problem that caused content width not to be updated
+- [93dd8f5](http://github.com/qTip2/qTip2/commit/93dd8f51faf0965ad0ef38c12f28d94c19f98a7f) - Small fix to AJAX width bug
+- [436bfd0](http://github.com/qTip2/qTip2/commit/436bfd0aa9611744e97026b9db11ca121dcf09ed) - Long overdue udpate to the bgiframe code.
+- [ecb22ab](http://github.com/qTip2/qTip2/commit/ecb22ab1ac596182776472b7dcecefc2caad08ec) - Fixed IE8 tip border bug (hopefully)
+- [5467a40](http://github.com/qTip2/qTip2/commit/5467a40ceea29c5eba7741af76f57404f01852c3) - Fixed IE border bug (and border colour regression)
+- [55e8a95](http://github.com/qTip2/qTip2/commit/55e8a95e5a2d1a899a9a1430613c73fe616e16ae) - Fixed regression from prior push that fixed non-hiding tooltips
+- [54c41ff](http://github.com/qTip2/qTip2/commit/54c41ff9290fc89eae4472a0ec80bd5afca8bbce) - Adjusted iOS detection regex to be more inclusive
+- [6ed8f67](http://github.com/qTip2/qTip2/commit/6ed8f67584da976244fc7f94cea55d04440143f6) - Added 'options' alias for .qtip('option')
+- [1538c5b](http://github.com/qTip2/qTip2/commit/1538c5bca60d998b392608653f14146fdcfc062b) - Fixed problem with position.effect not being called
+- [2a19f05](http://github.com/qTip2/qTip2/commit/2a19f0567189c8cea33df52d8f7df3b8f5889a39) - Can now pass string as title.button to be used as title and aria-label
+- [c16ba4f](http://github.com/qTip2/qTip2/commit/c16ba4f8a6b01e71eecff2a569c6976b1aa7c01f) - Fixed a rather odd bug in core.js... bleh.
+- [85b59c0](http://github.com/qTip2/qTip2/commit/85b59c073600f47fe991865db27c1d76fa41dbbe) - Build update for previous push
+- [d2a0297](http://github.com/qTip2/qTip2/commit/d2a02978bd43209d1274261378be4bcbeb03b68b) - Hopefully fixed non-hiding tooltips problem when mousing out window
+- [1ab8137](http://github.com/qTip2/qTip2/commit/1ab8137530f95d6e23d9fcb65aef4d2b7347a93f) - .set() no longer requires tooltip to be rendered. Fixed hide/show .set() calls
+- [8aa14c0](http://github.com/qTip2/qTip2/commit/8aa14c05048836619075358c0603884a47f6a813) - Another window mouseout update for Safari
+- [91613d4](http://github.com/qTip2/qTip2/commit/91613d4b5d0885b2fe48c1b42fc055dbe2352295) - Another minor fix to previous push
+- [673938d](http://github.com/qTip2/qTip2/commit/673938d05e69836df6dcd83d084f3e67d4570792) - Fixed window focus issue when hiding tooltip
+- [c40b8d1](http://github.com/qTip2/qTip2/commit/c40b8d11eb19720d574c55fa3309c96aeb4e32ae) - Event binding fix for $(window) elem
+- [147f118](http://github.com/qTip2/qTip2/commit/147f118df4e65ef193daa8ad1d0e9df23a1ad661) - Added new 'basic' build comparised or only core.js. See dist/
+- [e8715bb](http://github.com/qTip2/qTip2/commit/e8715bb268c64bb023415cda1946a35d455ca110) - Updated dist/ with jquery.qtip.basic.js
+- [9c26959](http://github.com/qTip2/qTip2/commit/9c26959e0e0db0bfd78f0fa5a13bd1b918d6b11f) - Updated set() and ajax plugin to minimize redraw() calls. Also fixed redraw bug wher it wasn't fired if you updated content
+- [7643f07](http://github.com/qTip2/qTip2/commit/7643f07a68f4c7844f504bd524a36575f46ae71e) - Removed $(window) load event from mousemove binding
+- [243bf83](http://github.com/qTip2/qTip2/commit/243bf834c29cd51328e4e606baaa11e304ba5dc0) - redraw now leaves tooltips with a preset width alone i.e. width declration in CSS class
+- [7024c2b](http://github.com/qTip2/qTip2/commit/7024c2bead36f85d99d63506242f22cdd1c6251e) - Fixed setTimeout problem in updateContent
+- [04dcf15](http://github.com/qTip2/qTip2/commit/04dcf15d26e3dcf170d5184731fcd63abc8795ab) - Added new hide.leave option that specifies action to take when leaving window/frame.
+- [bc38551](http://github.com/qTip2/qTip2/commit/bc38551162c208e08be9082e587a31d8e5979ee2) - hide.leave is now 'window' only be default
+- [2a68059](http://github.com/qTip2/qTip2/commit/2a68059ed1783a5a5a4559894ca6877300b4ca40) - Build update
+- [75f8c76](http://github.com/qTip2/qTip2/commit/75f8c76783c769bc2fa46b6b5c0fad2cecec1c30) - Fixed canvas tip positioning issue
+- [f9340dd](http://github.com/qTip2/qTip2/commit/f9340ddf75837da5b4e71a6c56878ec7dc0ed6c7) - Added new adjust.method property, with values 'flip' or 'shift'. Can also restrict axis to horizontal or vertical by adding it to end of the string i.e. 'flip horizontal'. Tip adjustment also works well with this afaics.
+- [3123572](http://github.com/qTip2/qTip2/commit/31235724bfb536905118a5180e49f63113a8536e) - Fixed issue with sanitization that broke viewport defaults
+- [67fc37a](http://github.com/qTip2/qTip2/commit/67fc37ab652f87fd58f40b9784e6f42907e33672) - Tips using viewport positioning 'shift' style will now go flush to the edge of the screen properly
+- [5e34916](http://github.com/qTip2/qTip2/commit/5e34916be1aeb385ba6fe290591f155b55ad16fe) - Fixed positioning animation bug
+- [eb99c20](http://github.com/qTip2/qTip2/commit/eb99c20efa1eb0aed8701209550572f1d092e8c9) - Fixed iOS position:fixed bug
+- [15e47e4](http://github.com/qTip2/qTip2/commit/15e47e4a487b32519d01a6200414052c0ed8c004) - .set() will now pass last cached event to reposition if possible
+- [b09a56b](http://github.com/qTip2/qTip2/commit/b09a56b0788d9803a911aea34c596097b66c9df1) - Fixed Opera positioning issue taht was due to largenegative offset values in CSS
+- [a794aea](http://github.com/qTip2/qTip2/commit/a794aea7b739b9f436c4e7d1f5929005581bfe98) - Reverted to a simpler regex for iOS detection
+- [d9af3a9](http://github.com/qTip2/qTip2/commit/d9af3a9643ff95ecc0a97843710588d1a6243403) - Added new style.width attribute that allows you to override the .redraw() functionality and provide a set width for the tooltip
+- [218639b](http://github.com/qTip2/qTip2/commit/218639bf948417a381fc2ca099c9e2b9c5106333) - Removed IE specific tip adjustment that seems not to be needed anymore
+- [3cc2336](http://github.com/qTip2/qTip2/commit/3cc2336efa210a1eb8c1cfb2415e51d243b5913f) - iOS fix now only effects 3.2 -> 4.1
+- [402f199](http://github.com/qTip2/qTip2/commit/402f19927114c6c0abec77d89e1e87e99a5b1970) - Minor iOS regex update
+- [70b749f](http://github.com/qTip2/qTip2/commit/70b749f0f0c28772523449476f2f876f0e8d5fb1) - Modal overlay now darkens all tooltips except the one being shown
+- [af8e45b](http://github.com/qTip2/qTip2/commit/af8e45b0da3b94219e2918addacc09d2141adb93) - Fixed issue with tip.offset not being applied when tip.border was 0
+- [1aabd01](http://github.com/qTip2/qTip2/commit/1aabd011ad18e23ac6fa1111fb53fd68fe04ce23) - Fixed issue with adjust.mouse and show.delay
+- [623c9b3](http://github.com/qTip2/qTip2/commit/623c9b39153c0b4146150c15e9831fde5453f08b) - Woops... got that last push logic backwards!
+- [94801a0](http://github.com/qTip2/qTip2/commit/94801a0ad33d3de321f3bfcff9b6c0b4b8979706) - Added check to make sure tip doesn't extend off the end of the tooltip
+- [4d80659](http://github.com/qTip2/qTip2/commit/4d80659f4b2cd46806c7101f62d16b3c6121e0fa) - Final iOS fix... FUUUUUUUUUU iPhone!
+- [f13bdc6](http://github.com/qTip2/qTip2/commit/f13bdc6dabc8e4d33b9e1a1e26e445e1b83cf1e8) - Lulz maybe not...
+- [488d484](http://github.com/qTip2/qTip2/commit/488d484691d36e756e2071c5017f12a0a6b55af4) - Fixed modal minification issue
+- [b5c6938](http://github.com/qTip2/qTip2/commit/b5c6938145e55e7110c5651f153caa76d8456c5a) - Fixed mouse positioning issue
+- [3ea20d3](http://github.com/qTip2/qTip2/commit/3ea20d3872886c86b4ae641559112503b68b3be6) - Fixed adjust.mouse: false issue with positioning
+- [1adfef1](http://github.com/qTip2/qTip2/commit/1adfef14c9c97f89d43189facc9f04bf93ae1ecd) - Fixed shift positioning and tip.offset bug
+- [39d4933](http://github.com/qTip2/qTip2/commit/39d4933b702f0f1819f0741926655553dfb4ac21) - Fixed issue with viewport containers left hand side not being respected
+- [404f8be](http://github.com/qTip2/qTip2/commit/404f8be4b4940b38d3f8beb8c4352cb242b8efcd) - Several shift/tip bugs fixed
+- [9e3e9cd](http://github.com/qTip2/qTip2/commit/9e3e9cdd3af6252894a861414f3b4927872812fa) - Major viewport adjustment refactoring. Includes much better 'shift' support and new adjust.method = 'horizontal vertical' notation i.e. 'flip shift' for flipping on horizontal but shifting on vertical axis.
+- [6821b5f](http://github.com/qTip2/qTip2/commit/6821b5faa6bfdf70cce337263334be324c14a5f1) - Fixed ajax.once option
+- [b4e1c1e](http://github.com/qTip2/qTip2/commit/b4e1c1ea4589aa94eece4de8933b24d18c39d533) - AJAX plugin code cleanup
+- [78c2ff7](http://github.com/qTip2/qTip2/commit/78c2ff7cde5ace01bba5be12cf16f0705714bcf0) - Content functions are now called every time the tooltip is toggled (shown)
+- [94614f5](http://github.com/qTip2/qTip2/commit/94614f54e5c4b64cf3aac3f1b98d76d0a7a584eb) - Cleaned up modal plugin and added new "escape" button option to hide modal
+- [65492dd](http://github.com/qTip2/qTip2/commit/65492ddf820282800b7059a610fd6407f01f456f) - Small fix to the AJAX plugin
+- [f969d09](http://github.com/qTip2/qTip2/commit/f969d0996d0e68e85a926caa8c915991e535f708) - Added new hide.distance option that lets you hide the tooltip when the mouse is moved a certain distance from the point it triggered the tooltip
+- [8be249b](http://github.com/qTip2/qTip2/commit/8be249b7232af0a769ed2f046d0e7fb36a9b291e) - IE6-7 drop shadow fix
+- [c189bf1](http://github.com/qTip2/qTip2/commit/c189bf16d7c4a9402633de9086c70adb05475fe0) - Fixed modalpreventDefault()
+- [84857d7](http://github.com/qTip2/qTip2/commit/84857d70c3d47b77086bdb019db9e5e5ad7b5a29) - Sync update
+- [e644244](http://github.com/qTip2/qTip2/commit/e6442444f3927d37b0b0e56758345da15bfdfb14) - Minor push updates
+- [22f0781](http://github.com/qTip2/qTip2/commit/22f07810ded850e753bf3639106d9757449f8a5a) - Added new ui-tooltip-hover class. ui-tooltip-focus class no longer gets removed on mouseleave, only on blur by another tooltip
+- [fa4e97c](http://github.com/qTip2/qTip2/commit/fa4e97c55a40e9a3e062e919f65e098bb52cf355) - Fixed reposition problem when accounting for tip dimensions
+- [7294503](http://github.com/qTip2/qTip2/commit/7294503804fcb577bf180d23d59fdac3ef132b6a) - Added support for percentage max/min widths in redraw
+- [96fb6a0](http://github.com/qTip2/qTip2/commit/96fb6a00a79bbf3344d4220079323b6765c75aaf) - Few adjust.shift and viewport fixes
+- [4430dfa](http://github.com/qTip2/qTip2/commit/4430dfa25eefc39fd17af1e3b7769009c9750010) - Fixed issue with position: fixed; tooltip positioning
+- [c8f20dc](http://github.com/qTip2/qTip2/commit/c8f20dc15278216bd8d2c332835ad635792ee574) - Fixed adjust.mouse/ajax positioning problem and optimized hide.distance functionality
+- [faa87ad](http://github.com/qTip2/qTip2/commit/faa87ad7a6eb043710060b9d4c93ba0280c95292) - Tipsy style update
+- [27379ac](http://github.com/qTip2/qTip2/commit/27379acfe74c8c25df10be396f763f8d656585c3) - Few reposition clean ups and optimizations
+- [8e40228](http://github.com/qTip2/qTip2/commit/8e40228873c8ccf4637f6f78d38594e0f602ee03) - Few more reposition updates
+- [b69e978](http://github.com/qTip2/qTip2/commit/b69e978dc82a7efc2bd4583471b1f7f2b17f0a1e) - Boundary fix for adjust.method 'shift'
+- [21b622d](http://github.com/qTip2/qTip2/commit/21b622d3a03f4a0512822ee592aff0bc854b5d40) - Fixedbugwhen using show.delay and hide.distance/adjust.mouse=false
+- [fdd36f8](http://github.com/qTip2/qTip2/commit/fdd36f81d32fc70ca13cbdc00256de8eb9c3a034) - Updated redraw method to fix undefined bug on max/min width
+- [1bc1d02](http://github.com/qTip2/qTip2/commit/1bc1d020c27b4d8e7c8f3043ab363773d8b7ceea) - Fixed issue with min/max width not working in redraw method
+- [903617f](http://github.com/qTip2/qTip2/commit/903617fc566d46c67c2045a091f6f779bf8c2089) - adjust shift method update for viewport positioning
+- [331ffe4](http://github.com/qTip2/qTip2/commit/331ffe4917a0e6f068014717fe176e77decfb173) - Smallfix in reposition method for tooltips without tips
+- [86580cd](http://github.com/qTip2/qTip2/commit/86580cdaea742ff2cb38fb4d05d7943951b390a2) - Fixed unfocus hoverIntent bug
+- [6a51bc5](http://github.com/qTip2/qTip2/commit/6a51bc5a55016a8111f002e74639befaa9057a4b) - Further hoverIntent fix for unfocus
+- [3c5d6c7](http://github.com/qTip2/qTip2/commit/3c5d6c763386eeeecb7d9630f04b3258a73227e3) - Fixed problem with last commits logic
+- [b875b6a](http://github.com/qTip2/qTip2/commit/b875b6a34871e642e9dbd7fc26f52a8728d9065e) - Fixed issue with viewport positioning being enabled no matter what
+- [d7fe7a9](http://github.com/qTip2/qTip2/commit/d7fe7a95796d7dbd840eec53403ffac5af0d22ba) - Fixed merge problem
+- [64c359f](http://github.com/qTip2/qTip2/commit/64c359f7c8f84eee1b57210a6532420d2ccc5e60) - iOS positioning fix
+- [774557d](http://github.com/qTip2/qTip2/commit/774557d29253fe675e7afaea54079a54f0b61835) - Fixed viewport scrollTop/scrollLeft issue
+- [cdc2b4b](http://github.com/qTip2/qTip2/commit/cdc2b4b431279e3cbaa3abfea592f5eaa0802185) - scrollTop/scrollLeft fix optimization
+- [6c3bcb3](http://github.com/qTip2/qTip2/commit/6c3bcb3e91ff2132d9042a41beb267c728f613e2) - style.width added on each redraw now
+- [e4b091e](http://github.com/qTip2/qTip2/commit/e4b091ed78df3946134b4be823f5dca45a2d932a) - jQuery 1.6 VML tip fix
+- [bd6c090](http://github.com/qTip2/qTip2/commit/bd6c0901d0ea3a67543b64305bc112eb8b1cb693) - Removed redundant debug() in favour of $.error. qTip now requires 1.4.1 and above.
+- [e34e454](http://github.com/qTip2/qTip2/commit/e34e4549bc0f38a9baf9ce714ba4cd9cf1df0b50) - Fixed tip canvas colour issue
+- [5a4c67f](http://github.com/qTip2/qTip2/commit/5a4c67f1d9aec8c9e24b21f1141b302de81827f3) - Fixed regression in tip colour detection
+- [cadc79d](http://github.com/qTip2/qTip2/commit/cadc79d3967490bc6872f79a571ae0d5af93b2a1) - Updated tip canvas detection
+- [198cdcb](http://github.com/qTip2/qTip2/commit/198cdcb61c9eb1ba6b11a68c2df34199f99b562c) - Another tip colour detection update
+- [694d5d6](http://github.com/qTip2/qTip2/commit/694d5d66b7f0b75c04af81fc414631e84c500bfb) - Added jQuery object check to the imagemap plugin
+- [1488806](http://github.com/qTip2/qTip2/commit/148880602234a8b6eb461c773465c2a15351ae1c) - Fixed IE bug with made links inside tooltips unclickable
+- [de15bb7](http://github.com/qTip2/qTip2/commit/de15bb76c0892d34e2d36226292beee471e8f04a) - Fixed positioning bug when using position:fixed on target element
+- [3d8ecf3](http://github.com/qTip2/qTip2/commit/3d8ecf36370eb054b99ccbc54c826b77c98afdb6) - Fixed issue with style.width only being applied first time
+- [1f3b56b](http://github.com/qTip2/qTip2/commit/1f3b56bf03201bd2aa863f01e33245beea2855a5) - Fixed some long standing event re-binding issues.
+- [bf1c053](http://github.com/qTip2/qTip2/commit/bf1c0534724bcbf054dba73a5f3a0131a8de0296) - Cleaned up some redundant code
+- [c119703](http://github.com/qTip2/qTip2/commit/c119703248f74b89d158e6a6e351d9e810330daa) - Fixed indexOf exception issue
+- [c6f217e](http://github.com/qTip2/qTip2/commit/c6f217e19dd365877fa8bd635612c35e80c9d6e2) - Moved "use strict" into function rather than globally so minification works nicely with other, less-strict scripts
+- [51e4e67](http://github.com/qTip2/qTip2/commit/51e4e678ac2ac57ec76a8e206fb28515018a622d) - Removed upper argument limit
+- [8425ac2](http://github.com/qTip2/qTip2/commit/8425ac229a8dc74725f103a9e935eea9d9fac9be) - Moved non-default styles into separate styles.css file.
+- [1b12406](http://github.com/qTip2/qTip2/commit/1b12406508c24356f9ef7eaee8b8e6c213f8e4e4) - Added whitespacing to prevent code overlapping
+- [4c2ae4f](http://github.com/qTip2/qTip2/commit/4c2ae4fab891bf9de47f106986f80948b36d3455) - Few stylesheet comment updates
+- [3649caf](http://github.com/qTip2/qTip2/commit/3649caf9333dc65522cb7ab2f63e65c9ca2bdd3c) - Fixed issue with mouse positioning on first show
+- [e636378](http://github.com/qTip2/qTip2/commit/e6363780bb2aad0be7fb2885b565c3628576a137) - Fixed unfocus bug
+- [f6cbf34](http://github.com/qTip2/qTip2/commit/f6cbf345cd77b21caab5f93004e40613ee7d2789) - Fixed issue with tooltip hiding when hovering select/option elements
+- [e083fde](http://github.com/qTip2/qTip2/commit/e083fde9a4460e20b6e0f3c0e0d8d410fc9f33b1) - Fixed issue with modal and mouseout. Modal now prevents focusing of elements outside the tooltip
+- [61078c7](http://github.com/qTip2/qTip2/commit/61078c791e0c7a5f59c8852436497a2782214568) - Added default reposition animation and fixed problem with multiple hide/show targets not updating tooltip position
+- [c9319d1](http://github.com/qTip2/qTip2/commit/c9319d1281bf4f7a380702ce64f5da21010c3ed8) - Minor update to previous push
+- [f167542](http://github.com/qTip2/qTip2/commit/f167542b428eb023c0011f869bfbfc96977f4dd7) - Added missing styles.css file
+- [3252bd4](http://github.com/qTip2/qTip2/commit/3252bd457cc6f2d74527de1580293fad07222f49) - Fixed metadata removal problem
+- [7043856](http://github.com/qTip2/qTip2/commit/70438566578dfbe3d7c0fbae2f623134145050b0) - Fixed small issue with prerender not firing events
+- [57d87c4](http://github.com/qTip2/qTip2/commit/57d87c4e239ce72ec945046ce5b587facad88683) - Fixed issue with multiple show/hide targets
+- [6bb8bba](http://github.com/qTip2/qTip2/commit/6bb8bba069dd8334bbb49cb7c958e2401182d717) - Removed initial fly-in animation... annoying!
+- [e41ea9d](http://github.com/qTip2/qTip2/commit/e41ea9d964608c0c159fe0476e31a04b12befedd) - Fixed issue when calling show without event
+- [e448766](http://github.com/qTip2/qTip2/commit/e448766ddda81108d36e56ab746a465de252959a) - Fixed issue with hide/show effect disappearing
+- [985041c](http://github.com/qTip2/qTip2/commit/985041c17b14bed0b584b8903364a91b977b510c) - Fixed problem with mouse tracking
+- [64c180f](http://github.com/qTip2/qTip2/commit/64c180fb42cc79418a7b01ace677316d1acc845f) - Fixed issue with event detection in reposition()
+- [c0c8ab3](http://github.com/qTip2/qTip2/commit/c0c8ab376dbcf491c62090412d2e774439088f3f) - Fixed issue with modal sticking
+- [ec19a26](http://github.com/qTip2/qTip2/commit/ec19a263ebd0e633e6623b217eaa09573787d290) - Can now pass an array to id option in regular qtip calls. Also fixed multiple non-unique id issue
+- [7afc126](http://github.com/qTip2/qTip2/commit/7afc126980a466193d22d4b251939759314a3325) - offset function now correctly takes into account non-static body
+- [5762f7d](http://github.com/qTip2/qTip2/commit/5762f7d97df5cf40299841d127a1f8461ba883e9) - Fixed problem with reposition and mouse event detection
+- [397be22](http://github.com/qTip2/qTip2/commit/397be228c56819115f94c70861b63af55c58069c) - Fixed viewport positioning issue when tip enabled
+- [0de4738](http://github.com/qTip2/qTip2/commit/0de473805feaa54700160a19b7104127785abf10) - Fixed modal .qtip('hide') error
+- [3fd0bbe](http://github.com/qTip2/qTip2/commit/3fd0bbea05764699e3c705892e9b9bbf9eae1697) - Fixed issue with mouse tracking
+- [809817f](http://github.com/qTip2/qTip2/commit/809817fc563e1539dfb53ba9320ea5a985fea3be) - Title.text function now updated on every tooltip show, just as content is
+- [67fd072](http://github.com/qTip2/qTip2/commit/67fd0725e015f7538b03417fd43fdec698e6cc94) - Modal plugin now reads opacity from CSS stylesheet
+- [034d854](http://github.com/qTip2/qTip2/commit/034d8541494e1a88ecc0d3462894c15c34607123) - Read CSS opacity now passed to custom modal show effect callbacks
+- [d76d399](http://github.com/qTip2/qTip2/commit/d76d399cc9672e84d311bb87cdc0f6be17618504) - Fixed modal overlay resize issue
+- [c086d8f](http://github.com/qTip2/qTip2/commit/c086d8f3250e2f007f62cfcfa670368fb97b9211) - Removed redundant modal code CSS setting. Use stylesheet instead
+- [76f75d8](http://github.com/qTip2/qTip2/commit/76f75d8882210412a2a0f11cfa8ef8a8ce3c7cef) - Fixed for modal plugin caused by regression in previous push
+- [3635196](http://github.com/qTip2/qTip2/commit/363519677042c8edd725838b71d83d561f0ad8da) - Removed duplicate position statement in modal css
+- [4f8c23b](http://github.com/qTip2/qTip2/commit/4f8c23b5d0ca98aa14d967638b9ce0cabdf548d5) - Added debug message when content is unable to be located
+- [1e2b0e3](http://github.com/qTip2/qTip2/commit/1e2b0e34ab323ccbff44f9a65d5e18f12ea7bd1c) - Added ability to pass absolute position as position.target using [x,y] array.
+- [404d866](http://github.com/qTip2/qTip2/commit/404d866292c15208309d2389cbdabefbbd392106) - Removed use of $.error in favour of custom log function
+- [3b56bca](http://github.com/qTip2/qTip2/commit/3b56bcae3f90e086da4fc0e3863c72d0266d32cd) - Fixed logic issue with log function
+- [21e69be](http://github.com/qTip2/qTip2/commit/21e69befbd0c33dea8f535d8cbf15b74240f9818) - Added element to 'no content' debug message
+- [45a0905](http://github.com/qTip2/qTip2/commit/45a09058b8fde01449825da54da5be37d05b85c7) - Append tooltip to body when redrawing so we don't get weird style issues
+- [68693c1](http://github.com/qTip2/qTip2/commit/68693c1de4fd091fefd4c673079bb6ef26cbe251) - Remove width reset in after-effect callback
+- [c3cc057](http://github.com/qTip2/qTip2/commit/c3cc0578e3d72b15e655d30927808b0458ddf7bb) - Fixed show issue when using blank images in content, and fixed modal z-index issue
+- [6ab4b33](http://github.com/qTip2/qTip2/commit/6ab4b33fcbbbb977c8d2f060030f98320ecb361c) - Show event now passed to content.text/content.title.text functions as first parameter
+- [1c2345a](http://github.com/qTip2/qTip2/commit/1c2345a1f16383205f90fa1bfb4b47dd3e2b9b0d) - Fixed modal opacity problem in IE. Updated modal.css to allow changing of opacity directly
+- [8a7ecc3](http://github.com/qTip2/qTip2/commit/8a7ecc36b245b6bd4581141e1c6b3c12142fb8b8) - Moved modal cursor declaration into stylesheet via new .blurs class
+- [32b9e13](http://github.com/qTip2/qTip2/commit/32b9e13bfd710cc852aba0a297529f1410af2feb) - Extended text-wrapping fix in redraws to all browsers to keep width consistent
+- [0677857](http://github.com/qTip2/qTip2/commit/06778570ecbe33f3f1b6abf0bfc127e7e0c64000) - IE9 CSS fix that removes unwanted filters.
+- [f5a04d6](http://github.com/qTip2/qTip2/commit/f5a04d6eb0e152b1102e4561107fc58d903e7187) - Fixed border-width tip detection in IE9
+- [0a8540c](http://github.com/qTip2/qTip2/commit/0a8540c1597898d6cdce4f11b1f701beb09852f2) - Fixed tip.border = 0 bug. When set to zero, tip uses 1.0 style (border color used as fill)
+- [899f701](http://github.com/qTip2/qTip2/commit/899f7017e8ff0e6561e2610535974a547c845d43) - More tip plugin fixes. Better IE support
+- [4c44169](http://github.com/qTip2/qTip2/commit/4c44169f6308b0007a5348fb0677db96bc6012ae) - Fix for tip.corner: false
+- [5184d08](http://github.com/qTip2/qTip2/commit/5184d08e19fa4c2596d48fed2a935dce9822d8fc) - Fixed consol.log problem in Chrome
+- [d5f9b47](http://github.com/qTip2/qTip2/commit/d5f9b47c9903023b013948a90f4d201abba0fb27) - Fixed tip issue
+- [24415af](http://github.com/qTip2/qTip2/commit/24415afb4ce84b89f8bf6ab7360acf47edf23aa2) - Fixed issuewith viewport effect stopping tooltip show/hide
+- [0f7cf83](http://github.com/qTip2/qTip2/commit/0f7cf83e374bde9904623db6155d2c144a8abacf) - log() fix
+- [ede1cf6](http://github.com/qTip2/qTip2/commit/ede1cf63212aff94ac75ed1c072245f733e1f41d) - Log fixy fix
+- [17b816b](http://github.com/qTip2/qTip2/commit/17b816bac948536dadeb16ac3159ab32e293e479) - Fied issue with tooltips sticking in multiple browsers
+- [2b2e0c6](http://github.com/qTip2/qTip2/commit/2b2e0c604f84f8300c3d0c18b0e0e3606e079cd5) - Fixed log() issue, now using Paul Irish's solution
+- [418bc5e](http://github.com/qTip2/qTip2/commit/418bc5e47f2543d8139d9a97361493a356a584d1) - Fixed custom log function in all browsers.
+- [7957709](http://github.com/qTip2/qTip2/commit/7957709e4e43b266b77a8e3ac9180f319192eba8) - Ok, log is ACTUALLY fixed now
+- [64b4bd0](http://github.com/qTip2/qTip2/commit/64b4bd07216ae153a53032d4b59c08e67bea85ca) - Removed console .join() call to allow html objects to print properly
+- [e00165b](http://github.com/qTip2/qTip2/commit/e00165be7d246c47c1ad9de235b4b9431d9459ed) - Mega-console fix. It actually works this time!!!
+- [4ecfda1](http://github.com/qTip2/qTip2/commit/4ecfda1c388836da3767dd0bd55faa0b480908b8) - Small console check fix for IE
+- [5c951f3](http://github.com/qTip2/qTip2/commit/5c951f3c60be349516897c892db858584a0eabad) - Returning false in content.title.text function now removes the title all together rather than hides it
+- [5e4fdd1](http://github.com/qTip2/qTip2/commit/5e4fdd1dc6231a0fe5c96a81680838267a94ce70) - Modal event binding fix
+- [9518353](http://github.com/qTip2/qTip2/commit/9518353135cea41fffc803673bfade5413461405) - Modal fix
+- [677b825](http://github.com/qTip2/qTip2/commit/677b825550a989e14544991814092ef2a79ac6c0) - Fixed core issue with jQuery 1.6.2
+- [0b55cd6](http://github.com/qTip2/qTip2/commit/0b55cd6b8cb2e8706bb6af8e33a422c37f80317f) - Minor core fix
+- [c16ec86](http://github.com/qTip2/qTip2/commit/c16ec8672c595c287b3a59d81a3254acda8f380a) - Hide.leave regression fix
+- [ca4c80a](http://github.com/qTip2/qTip2/commit/ca4c80a69502ec5b51f17eb2ee8ea72acd91695e) - Removed need to update event bindings on hide.inactive change
+- [bf0cf11](http://github.com/qTip2/qTip2/commit/bf0cf1107544f9de958d759df221a5de83b76fcd) - Woops, maybe not
+- [d18ea6b](http://github.com/qTip2/qTip2/commit/d18ea6b3c2d10ce2c6d25a7b0afedd976d90016b) - Removed hide.leave 'frame' functionality
+- [e6e1e22](http://github.com/qTip2/qTip2/commit/e6e1e220eb5696514752cb643d4ec2bb6fdb7877) - Fixed container positioning when within scrolling container
+- [0c59b4d](http://github.com/qTip2/qTip2/commit/0c59b4d3caef6e818322b6fdd1eb14ba876180b9) - Fixed title removal on function(){ return false; }
+- [66bd0e7](http://github.com/qTip2/qTip2/commit/66bd0e7ebfcc90038cab4a5335534666dda403dd) - Title callback: false fix
+- [fcb2c85](http://github.com/qTip2/qTip2/commit/fcb2c85d32404b3fa31c26fa59a112cc49aa840d) - Fixed issue with mouse positioning
+- [9f195e0](http://github.com/qTip2/qTip2/commit/9f195e062b705f364d6fda3dfecf3ac8c0effc2a) - Fixed content.title.text issue
+- [c244805](http://github.com/qTip2/qTip2/commit/c244805360127900e3e98f9421ac006c8469acc6) - Added new show.autofocus option, which takes a selector, elements within the tooltip that match which will focus when the tooltip is fully shown
+- [0e5b0ee](http://github.com/qTip2/qTip2/commit/0e5b0eeecf18b09b3144c9e11fd2508a332e740d) - Fixed removeAttribute error
+- [a47684f](http://github.com/qTip2/qTip2/commit/a47684f4040768eab480b457e33950e075cc6057) - Fixed modal z-index problem
+- [fe0488e](http://github.com/qTip2/qTip2/commit/fe0488ed2ae20d175949c1114a4a3b7542690d9c) - Fixed another content.title.text  callback issue
+- [8f540e6](http://github.com/qTip2/qTip2/commit/8f540e6abade76ff786d3a630ea6a962a3c628f9) - Further content.title.text callback updates
+- [c1809f8](http://github.com/qTip2/qTip2/commit/c1809f82841267d7c9ab945e5fb230b04655283a) - Ensure reposition and redraw are only called once during initial render
+- [b772f04](http://github.com/qTip2/qTip2/commit/b772f044e51396855fbb9618bc79523f7799300b) - Fixed unfocus bug that hid tooltip when clicking something within it
+- [94ceb31](http://github.com/qTip2/qTip2/commit/94ceb314e48e3fc3290a4b242d70e368c90d18f4) - Few small fixes to hideMethod that prevent hiding issues when repositioning and event propagation
+- [64337d7](http://github.com/qTip2/qTip2/commit/64337d78a7b54cf8eda593a26dc20931473a289d) - Small fix to the hide.distance code
+- [d96c192](http://github.com/qTip2/qTip2/commit/d96c1927782c6cf6fb9677aca0ddd55d7296a116) - Updated image preloader script and fixed a bug in IE9 where content with multiple, identical-source images caused the tooltip to never show
+- [4f343bb](http://github.com/qTip2/qTip2/commit/4f343bbbd57a394da19e9facd96d4cbfe0ec82f6) - Small mouse positioning fix
+- [8e67905](http://github.com/qTip2/qTip2/commit/8e679052b88c3ccd68c072f365d5b9328cb353ca) - Fixed overwrite logic
+- [afa4883](http://github.com/qTip2/qTip2/commit/afa4883c555fa6fee75e077e79885b2a10eeef17) - Added new suppress option that can turn 'title' attribute replacement off on a per-element basis. $.fn overrides also updated to prevent recursion problems and other issues
+- [5ca7237](http://github.com/qTip2/qTip2/commit/5ca723760ef38233af45d59fe4db4df5979061bc) - Fixed issue with prrevious push
+- [d729266](http://github.com/qTip2/qTip2/commit/d7292668bf59004fde10a2361f10aa3d98a828a0) - Fixed mouse positioning issue
+- [6eb14dd](http://github.com/qTip2/qTip2/commit/6eb14dde697a931910f46275545c3f2a60884de8) - border colour dewtection fix for tips plugin
+- [51fd41d](http://github.com/qTip2/qTip2/commit/51fd41dd8c14499bc1ce855bc1b909195517616a) - Added new 'visible' event callback, which fires when the tooltip becomes fully visible (after the show effect is triggered)
+- [fc4ded0](http://github.com/qTip2/qTip2/commit/fc4ded06bb266cff6416fa236780907447a2f996) - Fixed buggy toggle after-effect logic
+- [74bf2cd](http://github.com/qTip2/qTip2/commit/74bf2cd9f42dc3bc0500b0387815572923eeb2ae) - Added style.height to accompany style.width
+- [5455190](http://github.com/qTip2/qTip2/commit/54551909111ed9c17d69a160320a9a72457d53be) - Added new $.fn.plugins.modal.zindex property, which defines the base z-index of all modal tooltips, keeping them from causing overlapping problems with regular tooltips.
+- [f176fbf](http://github.com/qTip2/qTip2/commit/f176fbfd83df204fcb8e6dbdd876725e60c0c41a) - Removed duplicate src directory
+- [257a08f](http://github.com/qTip2/qTip2/commit/257a08fbd1911712998566a6640c7cec262f7936) - Push fix
+- [657671d](http://github.com/qTip2/qTip2/commit/657671dbe110ef5aefcdc1d7a855a0d684b1adcd) - filter upgrade for modal plugin. Thanks texel
+- [aabff01](http://github.com/qTip2/qTip2/commit/aabff01079c8b5a6258f758cb074cf2d3471b864) - Changed old modal selector to new filter
+- [f5a856c](http://github.com/qTip2/qTip2/commit/f5a856c2452b2c79c577efc01efdc9b8eb47a79b) - Updated build system and src restructuring.
+- [ef7bc9d](http://github.com/qTip2/qTip2/commit/ef7bc9ddb6b25f6b1686a4b3a60ed7a8f441d8b9) - Added ability for positioning plugins to return flipoffsets and optimized pos-class replacement.
+- [ee955f4](http://github.com/qTip2/qTip2/commit/ee955f4b2e0fe84c57b5b0387f3db5d18fd4b9ca) - Basic sanity check to make sure dimension polling doesn't wait forever.
+- [12f2776](http://github.com/qTip2/qTip2/commit/12f2776793e893bade67332ac5e870c25f0991b9) - Added timer fix into core.js
+- [149c85e](http://github.com/qTip2/qTip2/commit/149c85e4db945dfdcbbd8d9f0b8bfb8b8ff52b02) - Build, still missing the basic dist
+- [7a611de](http://github.com/qTip2/qTip2/commit/7a611dea7a7597744056f362cdb66770c89a28ea) - Fixed viewport flip positioning bug thanks tiritas
+- [d537562](http://github.com/qTip2/qTip2/commit/d537562b2ec2c1f10e1d2a0704606f0c6c357307) - Modal IE plugin fix
+- [118c8ba](http://github.com/qTip2/qTip2/commit/118c8ba3726a3311bbb1bf65c2cc07525fc6e5cd) - Added hooks isntead of the symlink... heh
+- [516fd6b](http://github.com/qTip2/qTip2/commit/516fd6b03252b3080ab26041d121cbc6c6ffbca0) - Added missing hooks
+- [688558c](http://github.com/qTip2/qTip2/commit/688558cfdc460abf433437361754f7eeeebfe484) - Make sure we don't replace the $.fn overrides multiple times
+- [4a4068c](http://github.com/qTip2/qTip2/commit/4a4068c9e520355ec7e9cbebc0703436b499aa78) - Quick attr fix
+- [5257521](http://github.com/qTip2/qTip2/commit/5257521ebc4659f1901a0c0ee12c042b331add15) - Fixed missing build files
+- [8e997d7](http://github.com/qTip2/qTip2/commit/8e997d7ddc1b1801bc57a67bd44c723d130a3104) - Re-built with new build script
+- [cf537c5](http://github.com/qTip2/qTip2/commit/cf537c5e9a87fffcae65aa249b80fb0d0016d572) - Merge pull request [#228](http://github.com/qTip2/qTip2/issues/228) from texel/infinite-timer
+- [3a118d3](http://github.com/qTip2/qTip2/commit/3a118d3862aa9784bb32ccfa52167d5d4c53fcff) - Fixed SVG positioning issue
+- [4ecef81](http://github.com/qTip2/qTip2/commit/4ecef8138ac3ab91289952610427bbf3ffc74e03) - Fixed problem with iOS positioning
+- [0149094](http://github.com/qTip2/qTip2/commit/0149094eb532a6832aef9b5ac36dc2e304825648) - Code cleanup from previous commit
+- [5bbd832](http://github.com/qTip2/qTip2/commit/5bbd832c57c0dd14cfb0083b2bedfa9dd4eb7a4a) - Commit fix
+- [7d96e59](http://github.com/qTip2/qTip2/commit/7d96e599f9003c7f6a672776fc83cfefaaf30d5c) - Modal tooltip z-index fix wshen using containers
+- [e70220b](http://github.com/qTip2/qTip2/commit/e70220bfa196b61d71efc88eb66d2b03c1ac1d4d) - Better modal z-index fix
+- [6aca6ce](http://github.com/qTip2/qTip2/commit/6aca6ce79fac4ddd50195c4c873f6c8a215181d3) - event.preventDefault() try/catch fix for IE
+- [e16454e](http://github.com/qTip2/qTip2/commit/e16454e3771949d388e4707d2eb1ea235037ba90) - Fixed modal input focus prevention issue. Thanks texel
+- [694390b](http://github.com/qTip2/qTip2/commit/694390b3d00afb6f6da3dfc489421ddb995f8d2e) - Fixed problem with content.text callbacsk firing twice on first render
+- [437b5af](http://github.com/qTip2/qTip2/commit/437b5af4e8ef738e6b0436442d510b6f134d9e83) - Added some .destory() upgrades to prevent memory leaks and add better multi-tooltip support
+- [0d36d3e](http://github.com/qTip2/qTip2/commit/0d36d3e8fd366aba5d1aa61b726c808ee2c78264) - Small fix to the ajax.loading functionality to ensure there's no problem with custom effects
+- [2c2921f](http://github.com/qTip2/qTip2/commit/2c2921f17d76bd4c6c492f33c49f0bdbb6874957) - Fixed offset issue with overflow containers
+- [2a67050](http://github.com/qTip2/qTip2/commit/2a670502b93d59d09ae7690810f7923b1d46f477) - Prevent navigating away from the page causing tooltip contents being updated in AJAX request
+- [dd9c7ae](http://github.com/qTip2/qTip2/commit/dd9c7ae2aea2a866efc1f26ba65761793831f51e) - show.modal and show.solo conflict fix
+- [8623b09](http://github.com/qTip2/qTip2/commit/8623b09ae5e50f7e6ec5d8a7fe7280d928b9ebf1) - Fixed minifier to add semi-colon for concat scripts
+- [e0b43fd](http://github.com/qTip2/qTip2/commit/e0b43fdad3d077499c89892cc05c9aca1f90b85c) - Change button events to delegation instead of bind for extra buttons
+- [8576534](http://github.com/qTip2/qTip2/commit/8576534b00d47c37c8dfd07b7ef504a1193852d2) - Prevent unfocus from firing on disabled elements
+- [1ca79f5](http://github.com/qTip2/qTip2/commit/1ca79f57a24a547a86873797a275995ecddb5235) - Fork for issue [#250](http://github.com/qTip2/qTip2/issues/250) https://github.com/Craga89/qTip2/issues/250
+- [56a9b4d](http://github.com/qTip2/qTip2/commit/56a9b4de0028699d853d52e4261990b5e85a7a57) - hooks executed
+- [3027fc9](http://github.com/qTip2/qTip2/commit/3027fc94bfba8e35ef304826844518e82f582bd3) - hooks executed
+- [eba4b24](http://github.com/qTip2/qTip2/commit/eba4b24e08ddd05b81b8fa0f53db9eda83235597) - Merge pull request [#251](http://github.com/qTip2/qTip2/issues/251) from nigel-v-thomas/patch-1
+- [cddb242](http://github.com/qTip2/qTip2/commit/cddb2420f30b91234fe6bc606b5c5570e4a4bc94) - Fixed button selector problem with jQuery UI
+- [a4e57d6](http://github.com/qTip2/qTip2/commit/a4e57d67f70daed57eab0a54b8234b0e201dfa40) - Fixed Makefile node detection
+- [71d8b11](http://github.com/qTip2/qTip2/commit/71d8b11e480dd74efdba154a71e4ceeeeb5e14d4) - Fixed tip colour bugs
+- [7d7391d](http://github.com/qTip2/qTip2/commit/7d7391deaa2aa8ca94792d9855df2af591ea9313) - Fixed jQuery UI .remove() conflict
+- [03ca3a3](http://github.com/qTip2/qTip2/commit/03ca3a30a7541ce695b23397d898c7808d57dacb) - Further enhancement to UI detection
+- [7b7720d](http://github.com/qTip2/qTip2/commit/7b7720d0cb444168925ff7f5b3d5fb1bd0431a26) - Fixed AdnvancedBrowserDetection plugin conflict. Cheers bartrail!
+- [9e9818a](http://github.com/qTip2/qTip2/commit/9e9818a092bb60c2946e0a3f668ff2fa086c10a8) - Fixed modal issue that caused backdrop to not hide when calling .hide()
+- [5301c9b](http://github.com/qTip2/qTip2/commit/5301c9bf738ea82a55ca3f116b0bb3e0351ec8f0) - Removed console call
+- [54112ca](http://github.com/qTip2/qTip2/commit/54112ca8fa387b9fd13ee3491c677ad437f97de0) - Fixed multiple show calls when showing tooltip that isn't rendered
+- [4de198b](http://github.com/qTip2/qTip2/commit/4de198b8a38575a457c6f00c6ffa79687e1a705b) - Fixed jQuery UI compatibility issue with titlebar delegation
+- [1bf4467](http://github.com/qTip2/qTip2/commit/1bf4467ebe396bdac36f8b8325f0d470ef7f664c) - Removed unncessary tip stylings
+- [808e124](http://github.com/qTip2/qTip2/commit/808e12462f3b4a344e897e3c0d9a178d2f815df9) - Fixed bug with show.inactive not working when calling .show() manually
+- [750bc73](http://github.com/qTip2/qTip2/commit/750bc73cf4278cd953ff83ffd20c843adf779a91) - Fixed IE6 tip border color issue
+- [4db5bb3](http://github.com/qTip2/qTip2/commit/4db5bb3b07afbfcfc33c836875b2ec349de5936b) - Fixed viewport adjustment to adjust for container offset
+- [98c67ae](http://github.com/qTip2/qTip2/commit/98c67ae15536239a61a2ab93b0cb9f0e2421c420) - Fixed problem with passing NULL in shorthand notation
+- [428040a](http://github.com/qTip2/qTip2/commit/428040a7410eff2d91f7c28b81dd25cd7654b2bb) - Fixed a position:fixed bug
+- [e6fa3ed](http://github.com/qTip2/qTip2/commit/e6fa3ede1871db01a05e8977677f792d6f2a9b44) - .qtip('disable') now acts as a "toggle". Use .qtip('disable', true) instead.
+- [8762f5c](http://github.com/qTip2/qTip2/commit/8762f5cb058d77127c632e3ed2a754190bff4b25) - Fixed bug in tips plugin when viewport was set. Added new .clone() function to corner plugin
+- [af8d88c](http://github.com/qTip2/qTip2/commit/af8d88c157b72d827af1a55b35fc70a5edf002cf) - Ensure hide.leave works by using blur along with mouseout
+- [92bb74f](http://github.com/qTip2/qTip2/commit/92bb74f223cfa1a6f8d5f575e3ae788f8e81284e) - Fixed IE6/7 imagemap plugin issue
+- [3946871](http://github.com/qTip2/qTip2/commit/394687177dc6982b3ed2951a8e24e51de1e51065) - Fixed small issue with 'rect' type imagemap positioning
+- [8bdb12b](http://github.com/qTip2/qTip2/commit/8bdb12bee97e2c141208d6bc00fd6b783b6adb65) - Fixed .live() delegation handling VML issue
+- [562472d](http://github.com/qTip2/qTip2/commit/562472de04da9ab5d40f93ff6701e53c0690f2a5) - Ensure tooltip positioning animation doesn't occur on first show
+- [bb01174](http://github.com/qTip2/qTip2/commit/bb01174ae9e031376e0a25c718bb909c373e1dcb) - Ensure document.body is used when empty jQuery object passed for position.container
+- [689a3b2](http://github.com/qTip2/qTip2/commit/689a3b2a17e6d9bbf8e63d9a754b796fbf199a65) - Removed CSS z-index property and stopped modal plugin from changing zindex property directly.
+- [433c536](http://github.com/qTip2/qTip2/commit/433c536d2701d1ecacf85b2fe54e3ebdaf649e9d) - Added new style.default property to enable/disable ui-tooltip-default style, and added exception to js-lint check
+- [23f9055](http://github.com/qTip2/qTip2/commit/23f905505aeb94aecffbf6a68b77c948d054287b) - Encapsulate 'default' in single quotes to ensure IE compatibility
+- [ceba974](http://github.com/qTip2/qTip2/commit/ceba9741a0b7971bddddb763b62965d36ae7bb24) - Fixd IE issue with new 'default' property
+- [3defc6f](http://github.com/qTip2/qTip2/commit/3defc6f6a05cd549b6e73e4a7b30165054133138) - Fixed problem with modal plugin firing a resize event
+- [bd19bc9](http://github.com/qTip2/qTip2/commit/bd19bc93f975a93c77d5d297ee3a5e8f5c625381) - Indentation fix
+- [0ab828b](http://github.com/qTip2/qTip2/commit/0ab828b72ce31d803d202ec8a0bf06295504a754) - Fixed issue with tip corner getting wrongly initialised
+- [a25def5](http://github.com/qTip2/qTip2/commit/a25def53ea94cfef912641457298632bcf1070b7) - Added spacing to extra.css
+- [09ae299](http://github.com/qTip2/qTip2/commit/09ae299446abdd3503ededad5623afc95585c49e) - Fixed issue when using adjust.mouse and non-mouse orientated events in show/hide
+- [547d1b4](http://github.com/qTip2/qTip2/commit/547d1b4b0460b6644b65af6f8a904e660ed52a69) - Fixed positioning bug in last update
+- [6b05b6f](http://github.com/qTip2/qTip2/commit/6b05b6ffb159fb70d4aedeab4831cde807c431f0) - Fixed positioning bug introduced in a previous commit fixed
+- [59a68c8](http://github.com/qTip2/qTip2/commit/59a68c8ae03b724eaeaafac71afe47670d40e8ab) - Further fixed positionging fix
+- [733eac8](http://github.com/qTip2/qTip2/commit/733eac87ec416159e1409900def98a3c75d5463e) - Fixed bug in a previous commit that broke mouse positioning on first hover
+- [317922e](http://github.com/qTip2/qTip2/commit/317922e59bc21802a81e0d91e3b1e73f7a15eee7) - Fixed center positioning bug
+- [7eeaf24](http://github.com/qTip2/qTip2/commit/7eeaf242ee21f2d369dffac84dba465b8b486757) - Fixed problem with modal code and contained tooltips hiding overlay
+- [da025ef](http://github.com/qTip2/qTip2/commit/da025efe0085304d2bc890b079befa020819af80) - Fixed mouse positioning bug
+- [41e9a84](http://github.com/qTip2/qTip2/commit/41e9a84060723bf380fabe6b7cd988a6377fa7f6) - Remove console call left from previous revision
+- [df63eaa](http://github.com/qTip2/qTip2/commit/df63eaaf93ca04437a36b01a80c105363a5b8bdf) - Make sure child elements of a tooltip target don't trigger an unfocus call
+- [f7b9f1f](http://github.com/qTip2/qTip2/commit/f7b9f1f67717a51f5e59b72b05f059c3606a8bab) - Standardised the offset plugin and fixed bug with overflow containers
+- [e53519f](http://github.com/qTip2/qTip2/commit/e53519f6422d003cad624cfa0786bd25af6cd021) - Ensure only images with a set src attribute are checked for loading
+- [6ff3d1e](http://github.com/qTip2/qTip2/commit/6ff3d1e17f1fb25e7a0f1e547d41a0f7578369ba) - Tidy up core.js code
+- [14b8b7d](http://github.com/qTip2/qTip2/commit/14b8b7de61624c161f465a01f823eb079aa7c95a) - Added fix to unfocus by yshaul to allow it to work with nested tooltips
+- [a0390be](http://github.com/qTip2/qTip2/commit/a0390be4a450b97160f3cd571bddbe56ab0c6a5f) - Use document instead of document.body for unfocus event
+- [7862f79](http://github.com/qTip2/qTip2/commit/7862f7941235c01592e3051d70ed6ae2c8d3db2e) - Make returning false/null/undefined in content.title funtction remove the title
+- [667a7b6](http://github.com/qTip2/qTip2/commit/667a7b649088680b51e978e6ee07b4fa92b7d548) - Add AMD support as per TimTucker's request.
+- [27f6e16](http://github.com/qTip2/qTip2/commit/27f6e1684d1f696ca12302e567d95ba272a1b921) - Optimize offset() calculation
+- [04cc93a](http://github.com/qTip2/qTip2/commit/04cc93a73fa0d13636e3c812f42c05b41c246875) - Ensure show.solo works when using iframe contents as position.container
+- [17b3f93](http://github.com/qTip2/qTip2/commit/17b3f9347653d75d412465c807d63215380a9cfc) - Fix 'unfocus' functionalit when using iframe contents as position.container
+- [dda65be](http://github.com/qTip2/qTip2/commit/dda65be4f144e5dd2e64286d16e5dd04a9aa8803) - Ensure all qtips are destroyed when elements are removed in any manor (.html/.empty/.remove)
+- [384c70a](http://github.com/qTip2/qTip2/commit/384c70aad6d86dc16141678874a08ee1be09ca0d) - Use .has() instead of .closest() to fix 'unfocus' event in jQuery 1.4.4 (Thanks m4olivei)
+- [d6404e1](http://github.com/qTip2/qTip2/commit/d6404e1db4d76e46baa39f326015442bb78eba59) - Rename style.default to style.def to prevent reserved keyword issues
+- [d358b00](http://github.com/qTip2/qTip2/commit/d358b00c0c92ba555b9d6a69328fc0e365fed990) - Added valid package.json f or new jQuery plugins site
+- [2cf9c27](http://github.com/qTip2/qTip2/commit/2cf9c27d79e225fa58c1d0603627efae545b7f75) - Fixed minor oerror in package.json
+- [346596b](http://github.com/qTip2/qTip2/commit/346596bbe7fc220d89b7866ae74f8434d88c6b90) - Ensure AJAX plugin accounts for .destroy() call correctly. Also re-add basic dist js
+- [8cb328c](http://github.com/qTip2/qTip2/commit/8cb328c75b4bb57f588afd0542fe4221ee2743f0) - Ensure to stop the tooltip animation on destroy
+- [b0b49df](http://github.com/qTip2/qTip2/commit/b0b49dfc57b3dabca13e70f3a755947aaf494690) - Use latest UglifyJS and Node.js stuff. Fix sameTarget bug.
+- [e9a17f4](http://github.com/qTip2/qTip2/commit/e9a17f43c65a8e9e351dfc46414a2508c9d73b6b) - Add missing files and make sure to only use first element of a jquery object passed to position.container
+- [3ec5cd8](http://github.com/qTip2/qTip2/commit/3ec5cd8cf929974fb6a64e4b801ae7ad9ac4eb8a) - Fixed tooltip not showing bug.
+- [eca86a1](http://github.com/qTip2/qTip2/commit/eca86a1e3588712519289916c014839fb6d34408) - Add new events.hidden event to compliment event.visible
+- [e29c7c6](http://github.com/qTip2/qTip2/commit/e29c7c6bbe46b64feca98ebe2937632205b85e70) - Fix tooltip display issues from previous commits. Remove slow :visible selector check in favour of checking offsetWidth. Also ensured that reposition() won't use animation whe nsetting position if the tooltip isn't visible.
+- [993e010](http://github.com/qTip2/qTip2/commit/993e010c97e7734d9b21d71d4a98d561014e27f9) - Fixed ajax.once/loading conflict issue
+- [b4e7652](http://github.com/qTip2/qTip2/commit/b4e765215b302856df2cee86593de8be426968c0) - Ensure tooltip is rendered before checking offsetWidth
+- [c490380](http://github.com/qTip2/qTip2/commit/c4903807f7d4dce561850113a1e831a8d602abc6) - Add new api.destroyed flag. Make sure AJAX plugin allows global ajax.success/error handlers to be defined, and any url selectors are always parsed before success() is called.
+- [bb7fdd3](http://github.com/qTip2/qTip2/commit/bb7fdd3e6060934370dd977fdf3a9401d4ebf2ac) - Add new flipinvert option to position.adjust.method that will flip the adjust.x/y values on flip
+- [f4dcdfe](http://github.com/qTip2/qTip2/commit/f4dcdfe13e1d9a359effd17d6f3d15ec1ec5020c) - Fix to previous ajax commit
+- [7b276b6](http://github.com/qTip2/qTip2/commit/7b276b62a591146e0ed45d72dee2b6f32d4da3c3) - Optimize the code a little
+- [bde0a94](http://github.com/qTip2/qTip2/commit/bde0a94cb7ab040282ccc38135d2599f0218abb0) - Ensure tip plugin .destroy() call removes and delets the tip element completely
+- [7f13a0a](http://github.com/qTip2/qTip2/commit/7f13a0aa7006e415a06166710159c49900eabb26) - Rebuild
+- [970cfab](http://github.com/qTip2/qTip2/commit/970cfabacd0511feb516eb3b632f6cc2bfa337e2) - Fix tip height/width consistency when changing tooltip position
+- [1ba3d2a](http://github.com/qTip2/qTip2/commit/1ba3d2ad085f1ed1bb2cef0075cd03f24f547b66) - Start implementing Twitter Bootstrap style
+- [5664845](http://github.com/qTip2/qTip2/commit/5664845493cd3b0d1f0a403ed9f23f70598b7d24) - Twitter Bootstrap style
+- [2c6ec90](http://github.com/qTip2/qTip2/commit/2c6ec9091ef99cc087bd524dfe07f38c92885e79) - Twitter Bootstrap style: refactoring + documentation
+- [62d716a](http://github.com/qTip2/qTip2/commit/62d716a549a4c34bd675051a700eaf2ab094ca43) - Remove echo in favour of printf in Makefile
+- [2203d66](http://github.com/qTip2/qTip2/commit/2203d665ab950db675909eaa91bf01fc3e3db258) - Further Makefile fixes to printf statements
+- [7d1d91a](http://github.com/qTip2/qTip2/commit/7d1d91ad8e7ef191c9966b07715eb5361877af36) - Ensure rgba() border colours are supported fully. Thanks to Tanguy Krotoff for pointing this ommision out
+- [e8a939b](http://github.com/qTip2/qTip2/commit/e8a939b466e5a13a8a98c60846c8d5456ffc6fc8) - Merge pull request [#341](http://github.com/qTip2/qTip2/issues/341) from tkrotoff/master
+- [95c9451](http://github.com/qTip2/qTip2/commit/95c94517e39002fec4076cf0489bced1fd98ea45) - Slim down new Boostrap style comments
+- [1e7b27a](http://github.com/qTip2/qTip2/commit/1e7b27ab7b4d674d5befcea7079077eaa737059f) - Fix inconsistent border-radius on extra styles and fix bootsrap border-radius on content
+- [563329f](http://github.com/qTip2/qTip2/commit/563329f7198708c7c4d4ab28b41d4c6642275796) - BREAKAGES: Simplified all extra and basic styles, moving titlebar and content borders to the outside ui-tooltip element. This will possibly break some custom styling in stylesheets.
+- [efd97a4](http://github.com/qTip2/qTip2/commit/efd97a4908ae912b3544a7e5840e255c06b8e73a) - Removed redundant console .log
+- [2f172c4](http://github.com/qTip2/qTip2/commit/2f172c4bef8aa4c401dbbf919a0f35da4b210478) - Remove filter from ui-tooltip-shadow and it is now IE9+ only unfortunately. Also updated the YouTube style to the latest carnation of.
+- [bdb31d3](http://github.com/qTip2/qTip2/commit/bdb31d3f67e41c1eb460ed9b03ad6cdaa40757d7) - Update: line 1627 Change: $(this).removeAttr('title').attr(oldtitle, title).attr('title',''); Dynamic/Ajax loaded tooltips in IE show the default browser title attribute and tooltip on initial mouseover. Adding .attr('title','') fixes the issue.
+- [36d317e](http://github.com/qTip2/qTip2/commit/36d317e5c02421432fa09a2110068e586a47e987) - Merge pull request [#348](http://github.com/qTip2/qTip2/issues/348) from movemaine/patch-1
+- [a8e0801](http://github.com/qTip2/qTip2/commit/a8e08017185937a4aaf4ca967172133401136d49) - Fix IE default tooltip visiblity problem when using live/delegate/on
+- [3785d11](http://github.com/qTip2/qTip2/commit/3785d110c7a359388345c2c9f3162f7cd1d37c12) - Fix IE7 modal z-index issue. Thanks to epcse for this fix.
+- [cb6f64a](http://github.com/qTip2/qTip2/commit/cb6f64a027b2b502e75c41025c8af88a268bf803) - Fixed IE modal key bindings
+- [2d4f050](http://github.com/qTip2/qTip2/commit/2d4f05051b4949d5857c85880920317a15b37f5d) - Fix problem with getBBox SVG function on tspan and similar elements
+- [8de6aa1](http://github.com/qTip2/qTip2/commit/8de6aa1670953cc288db68ec27cef6f2d40a8058) - Start moving documentation to repo using Markdown syntax
+- [4af8218](http://github.com/qTip2/qTip2/commit/4af82188faad8db9d4c3fec0ee5cededccd8d58d) - More docs...
+- [480df15](http://github.com/qTip2/qTip2/commit/480df15160c28469b89b964465c3e78eba6588ed) - Added position docs
+- [4dca4d8](http://github.com/qTip2/qTip2/commit/4dca4d81817b41a12fa4f24db777dcf6ab5e9442) - Fix anchor links and update default value layout
+- [6cfacd0](http://github.com/qTip2/qTip2/commit/6cfacd0832fea782ce859627d71e8dedd34cec87) - Further documentation updates
+- [d767c68](http://github.com/qTip2/qTip2/commit/d767c68cf73275a84e9e8fe87837614a6080df89) - Small anchor fixes to the docs
+- [488e2fb](http://github.com/qTip2/qTip2/commit/488e2fb00681d59f69faaa8f1004a4e8aa762974) - Fix iOS 4.3.3 and above positioning issues
+- [0021618](http://github.com/qTip2/qTip2/commit/0021618f07fbbf8d8499028511151cb11d3e2d0a) - Update dist with new iOS fix
+- [f61a615](http://github.com/qTip2/qTip2/commit/f61a61520bcdd79319189724b1a7d5fb8b2bb2e0) - Add new modal.stealfocus option to let the modal prevent focusing on elements outside it during show
+- [014e2da](http://github.com/qTip2/qTip2/commit/014e2dabade6f4a046fc0976e4c6f1bc535496f7) - Fix modal focus issue
+- [e5c89fe](http://github.com/qTip2/qTip2/commit/e5c89fed0c3e42dcdd06ede9d42e2f7cd372c09d) - Ensure tip takes border into account when positioning
+- [b8bf128](http://github.com/qTip2/qTip2/commit/b8bf1283c4c9cf072b3efb9eb982b29558fe6e96) - Fix IE6 modal prerender issue
+- [733468e](http://github.com/qTip2/qTip2/commit/733468e2452cff1927651abfaa67a42edbf13ec4) - Added exclamation mark to header.txt comment block to prevent YUI compressor removing it
+- [5d9e315](http://github.com/qTip2/qTip2/commit/5d9e315a88dbc0b4e7cdea4b0ad4e53b6cf17d54) - Added more docs
+- [ce1ac8d](http://github.com/qTip2/qTip2/commit/ce1ac8d64778117e86801317bbdfabdb28cac402) - Added core docs
+- [90418db](http://github.com/qTip2/qTip2/commit/90418dbb151a553cc5e3f6503792a2c28a6212b2) - Few changes
+- [ff4312e](http://github.com/qTip2/qTip2/commit/ff4312e37b2334a91d84c1529f737da381556290) - Small docs update
+- [86948f8](http://github.com/qTip2/qTip2/commit/86948f843a28f113850bf31b5e5a4b28cfcb0d66) - Add global docs
+- [4ce0b82](http://github.com/qTip2/qTip2/commit/4ce0b82bbe6d4ee6882302dee716ff94211cdd0c) - Fix code issue
+- [df0c7e1](http://github.com/qTip2/qTip2/commit/df0c7e1e4ba1e9d7acf0e6760d0841b22f7e22e7) - Events docs fix
+- [c337a75](http://github.com/qTip2/qTip2/commit/c337a75435993ce125ab7af9c852f9e1dd11312a) - Small docs fixes
+- [80e9ef3](http://github.com/qTip2/qTip2/commit/80e9ef309900ae95f64a41c78f0448b5076fb790) - Further docs updates
+- [05eaa60](http://github.com/qTip2/qTip2/commit/05eaa60baf51aec80a0b51819d21426aa266a45e) - Fix modal blur issue with IE and pop-out windows
+- [43b8fa2](http://github.com/qTip2/qTip2/commit/43b8fa2f39e93a1bf3002e5accd64565e5440c78) - Fix modal plugin IE body.blur() call problem
+- [07e7411](http://github.com/qTip2/qTip2/commit/07e7411ab5404e0b12d72a409291378b67bbdc21) - Add missing plugins docs and fix up existing ones
+- [7bca05c](http://github.com/qTip2/qTip2/commit/7bca05c0fa54179484b44d0d22437e0c96981980) - Further docs updates
+- [53b39a2](http://github.com/qTip2/qTip2/commit/53b39a2ad4502cd3bd1e307e32397b004090e95a) - Fix syntax issue
+- [bc83fa7](http://github.com/qTip2/qTip2/commit/bc83fa71d92505680796884917bc7e7efd30c7c9) - Move build instructions to separate build.md file and updated README
+- [05a7be1](http://github.com/qTip2/qTip2/commit/05a7be1f7669e5a865cff3fcf972177c57654cf6) - Fix README links
+- [11a61cc](http://github.com/qTip2/qTip2/commit/11a61ccfbcd7b751784eea330fd185e12e4925e8) - Further url fix
+- [a23b869](http://github.com/qTip2/qTip2/commit/a23b8692b3932637b5a7f8f9837d06b04b6733da) - Small super fix for qTip2 text
+- [8261d72](http://github.com/qTip2/qTip2/commit/8261d728399c49f274e677466febb10beb1734e2) - More URL fixes
+- [6f766be](http://github.com/qTip2/qTip2/commit/6f766be8e71c39b312064100a43dadfd34440f78) - Add hr to styles docs
+- [07f8759](http://github.com/qTip2/qTip2/commit/07f87598b2df0778d7f0e75f4eac69e3b1e009e5) - Fix docs error
+- [46e4fb2](http://github.com/qTip2/qTip2/commit/46e4fb23df9a3d19c6d035fadb5dcf312fcb3c70) - Fix missing code block end
+- [17eb088](http://github.com/qTip2/qTip2/commit/17eb0887b76cd1f7f70acf944270586939c2d558) - Fix content headers
+- [b4761ba](http://github.com/qTip2/qTip2/commit/b4761ba238f1a3fa2acfafb913fa5189f6c508a3) - Various docs fixes
+- [53ebde2](http://github.com/qTip2/qTip2/commit/53ebde2a14ecd280ccfa94f59c163438679b1e15) - Various docs fixes
+- [1d04091](http://github.com/qTip2/qTip2/commit/1d04091072f26a7e7137e3aaa61fc47f27b58b02) - Show docs fixes
+- [49bd097](http://github.com/qTip2/qTip2/commit/49bd097cdff683242e91326ebba5f2c0e928e17f) - Further fixes
+- [ae76d8b](http://github.com/qTip2/qTip2/commit/ae76d8b43c511158ad03eb0ed1a31da24a95094f) - Spelling mistake
+- [85fe7ea](http://github.com/qTip2/qTip2/commit/85fe7eaa06a3859e1a6206a758c35e8b669fb81c) - Tip docs fixes
+- [53528fa](http://github.com/qTip2/qTip2/commit/53528fae7c2d6ca3c498c3cf46288570e5d8f7b5) - Further fix
+- [099bc58](http://github.com/qTip2/qTip2/commit/099bc5892db62873d4ab21cb6aaf5b932d55e90e) - README fix
+- [3fde838](http://github.com/qTip2/qTip2/commit/3fde8380a577e25beaa7c3f3b962f71bce53444c) - Better focus stealing support in modal plugin
+- [26cf20a](http://github.com/qTip2/qTip2/commit/26cf20a9184869e8f29c050ffccbc3cead972d33) - Added missing modal plugin docs
+- [0e09f24](http://github.com/qTip2/qTip2/commit/0e09f24891fe50367d82ceafd14b947969621ae4) - Removed underline from link element in icons (e.g. the "Close" icon in the title bar)
+- [707c541](http://github.com/qTip2/qTip2/commit/707c5418b2ee33d2144e6abf8e0be109e5f4177c) - Update master
+- [3b1b14a](http://github.com/qTip2/qTip2/commit/3b1b14a5385bbc31f98c47bc84d74d1dd4085d14) - Merge pull request [#360](http://github.com/qTip2/qTip2/issues/360) from riker09/master
+- [fc2bc4f](http://github.com/qTip2/qTip2/commit/fc2bc4fc3377508398671a3d034c0f2c1869d6ba) - Re-build to include previous merge
+- [9de9508](http://github.com/qTip2/qTip2/commit/9de95086109b96d31787b87eba92aabb8379d3c3) - Fix issue with tips dimensions switching unnecessarily.
+- [0fa806e](http://github.com/qTip2/qTip2/commit/0fa806eb76e91dbf2609cd85e12d0a71d668a58f) - Fix flipinvert in IE8/7 due to minus index in substr() call
+- [a9465a7](http://github.com/qTip2/qTip2/commit/a9465a71c0d571bf264d8aea17fa3568f5a0574c) - Optimize viewport positioning code and generalize into single method for space saving. Allow flip(invert) to change tooltip class based on new position. Munge more strings for better compression.
+- [262d1c1](http://github.com/qTip2/qTip2/commit/262d1c1a811170d0b061c34cabe7e28d343b5f8b) - Fixed viewport adjustment. Moved Viewport into it's own plugin. Optimized Imagemap plugin. Few more optimizations.
+- [9254082](http://github.com/qTip2/qTip2/commit/92540827a1d1cfbe148b6c049be82924e28e8afa) - Fix hide.leave
+- [aad5feda](http://github.com/qTip2/qTip2/commit/aad5fedafa1a40f340e18c1f16a64d60add23737) - Add missing viewport.md docs
+- [1fa51d9](http://github.com/qTip2/qTip2/commit/1fa51d9ae4ecd84d59f60f7a3aa244d57ffa42a4) - Update master
+- [2c87c2e](http://github.com/qTip2/qTip2/commit/2c87c2e54d732e33e53d0667a5c0c5b08d7e2d79) - Merge pull request [#370](http://github.com/qTip2/qTip2/issues/370) from styfle/patch-1
+- [5da8841](http://github.com/qTip2/qTip2/commit/5da8841dc64965412c6884fd4bf95840ba2127da) - Ensure qTip2 only defines itself once, even when multiple qTip2 scripts included. Fixes recursion error.
+- [c1237b8](http://github.com/qTip2/qTip2/commit/c1237b87ef5e40a706dc04010f86416029f9455c) - Add missing semi-colon to the end of the line for PLUGINS.modal.focusable. Thanks timtucker
+- [a72870a](http://github.com/qTip2/qTip2/commit/a72870a87a783aea136a2f796674019cfdca6ff2) - Update dist/
+- [6d2e366](http://github.com/qTip2/qTip2/commit/6d2e3662ed791676c1bcafe8174d7b4ad768950f) - Fixed issue with non-poly shapes not correctly getting coordinates. Thanks sambowler.
+- [dbdf182](http://github.com/qTip2/qTip2/commit/dbdf182d4aa00801c71a672e17005aa95d7c6d96) - Add some more documentation
+- [6f76e21](http://github.com/qTip2/qTip2/commit/6f76e214480dc1c134daf5d75d3214d432317bf2) - Remove old Makefile system in favou of grunt.js and update documentation
+- [85abd46](http://github.com/qTip2/qTip2/commit/85abd46a703fa0a976cbda332c119d80c171fcd2) - Update docs/guide-content.md
+- [69f501c](http://github.com/qTip2/qTip2/commit/69f501cc6b60a2602b4a74aa7a28628f7979cb78) - Update docs/toc.md
+- [a4ab8b1](http://github.com/qTip2/qTip2/commit/a4ab8b1b380e3c6377df81b9b3318b9fc231b3c1) - Update docs/toc.md
+- [2cf2aa0](http://github.com/qTip2/qTip2/commit/2cf2aa0b9b2af3b3045b9d8722d88afa7273072b) - Added node_modules and updated grunt file with more tasks
+- [2c20288](http://github.com/qTip2/qTip2/commit/2c20288b417631e2b4732391364f556ec7d6dd50) - Update grunt.js tasks and README file
+- [0061150](http://github.com/qTip2/qTip2/commit/0061150416746cf56863241b2984c6ed889f757a) - Further doumentation fixes
+- [733e11e](http://github.com/qTip2/qTip2/commit/733e11e753322459f1f39fa2d75ad83405f27a1f) - More documentation updates
+- [fc5c46e](http://github.com/qTip2/qTip2/commit/fc5c46e8dae700abc21038d19560d013f136a712) - Add minssing dist files and upate pre-commit hook to use dev grunt task
+- [ee07820](http://github.com/qTip2/qTip2/commit/ee0782010e9a7261f1b49047bdc687938f65d169) - Update grunt with dirs object for easy changing for directory structure
+- [1bb2beb](http://github.com/qTip2/qTip2/commit/1bb2beb640dff3bf1c45bbafda6ee9ce5b3a0109) - Remove node_modules and need for grunt-css. Update grunt.js with compress task and documentation
+- [50bf02d](http://github.com/qTip2/qTip2/commit/50bf02d5cde2dee6cd5d6ee8431916158f4a35f1) - Fixed missing styles.css in grunt.js file
+- [1db8af0](http://github.com/qTip2/qTip2/commit/1db8af0fad62e18b4c66ebf3c92ca551331dee8d) - Remove version.txt as it isn't needed
+- [11fe3b1](http://github.com/qTip2/qTip2/commit/11fe3b1cafdab6263dc0534cf889882ee8b71e76) - Fix cleand/mincss grunt tasks and add post-commit hook to generate gzip/commit message files
+- [deb07a7](http://github.com/qTip2/qTip2/commit/deb07a747a2d43a94a92593aa2fa504dbfe56cfd) - Better border-radius detection for tips plugin. Made post-commit hook executable
+- [c041401](http://github.com/qTip2/qTip2/commit/c041401983e187d11ca6219a6782d0f9aeb63cc8) - Remove errant console.log statement
+- [7dd2887](http://github.com/qTip2/qTip2/commit/7dd288756513425e4e5f660e2fa07b6db2bf0067) - Add ability to set dist/ dir in grunt
+- [9ba46c5](http://github.com/qTip2/qTip2/commit/9ba46c55e70860c6daca318dbfa26cb2dae9e7a6) - CSS file cleanup and grunt.js upgrade with new --styles option
+- [cc938ee](http://github.com/qTip2/qTip2/commit/cc938ee449fc96c1cdd54465ed61d0dd81d9c36f) - Fixed wrong Viewport plugin path and recompile dist
+- [e784b2c](http://github.com/qTip2/qTip2/commit/e784b2cec34306088c90c41e0b162226165fd94e) - Fixed grunt file issue when providing no plugins/styles
+- [1593be0](http://github.com/qTip2/qTip2/commit/1593be036ab926cffad0ebfed44b802a5b741f35) - Fix Safari 6 issue when setting .corner attribute
+- [f77eb90](http://github.com/qTip2/qTip2/commit/f77eb9051938fd3593cd8ef20094ec9394dd0e71) - Tidy up option sanitization code
+- [f4c69d3](http://github.com/qTip2/qTip2/commit/f4c69d3085fa396b2a1a015f1b57f343dcd0fc47) - Tidy up option sanitization code
+- [92bb1d9](http://github.com/qTip2/qTip2/commit/92bb1d92474767593baa7603ee1867c8f2c700e5) - Fix to previous tidy up
+- [bbb88cf](http://github.com/qTip2/qTip2/commit/bbb88cfbe0c074fb2b26f32bc4b122c3c6131c09) - Fix issue with mouseleave on window element in jQuery 1.8
+- [21e5cbf](http://github.com/qTip2/qTip2/commit/21e5cbf901fc878aa51799d1500b983ece623578) - Fix plugin docs
+- [e89b954](http://github.com/qTip2/qTip2/commit/e89b954268dcff094d8d8a68f214c44d9bef50b0) - Fix model plugin base z-index
+- [9e44b0b](http://github.com/qTip2/qTip2/commit/9e44b0bbc3660638f956d60940a91d630d0c7f30) - Docs update
+- [527a651](http://github.com/qTip2/qTip2/commit/527a6519dd27da25439be848526537939a0eff96) - Fix 'unfocus can't be unbound' bug
+- [c3bcb2a](http://github.com/qTip2/qTip2/commit/c3bcb2ac6fdebc123da2ad197327435f58ccfda1) - Update src/intro.js
+- [fa37450](http://github.com/qTip2/qTip2/commit/fa37450b419f6e3bfdceb343f79c9f631420900b) - Update src/outro.js
+- [f8f41a4](http://github.com/qTip2/qTip2/commit/f8f41a46f494ca8ef4c756b3ceaee1e4fbf25e78) - Update src/intro.js
+- [e16d9f2](http://github.com/qTip2/qTip2/commit/e16d9f2266a7c49ad164dd0d8269509354cab4bb) - Update src/intro.js
+- [76936f0](http://github.com/qTip2/qTip2/commit/76936f03811bee9eea1ee3e2a3b6972b2eb7812e) - Update src/outro.js
+- [f4791d2](http://github.com/qTip2/qTip2/commit/f4791d2a7edd0643fad5475376b5ea77205ddd19) - Merge pull request [#398](http://github.com/qTip2/qTip2/issues/398) from timtucker/patch-2
+- [00288f5](http://github.com/qTip2/qTip2/commit/00288f538c62a6466c39e75462cd6f59dbd9ce81) - Remove unneeded grunt tasks and remove "use strict" for now
+- [6307a40](http://github.com/qTip2/qTip2/commit/6307a403fae4f000c773019b0b1bcd917b755314) - Remove unneeded post-commit hook
+- [1f74243](http://github.com/qTip2/qTip2/commit/1f742438b10982f1876c6cfde683200a65aa23c3) - Fix selector-in-URL issue in AJAX plugin
+- [53090ef](http://github.com/qTip2/qTip2/commit/53090ef58944b8616908458e270622ebc667e0ff) - Use document.activeElement instead of grabbing all body elements in model
+- [544aee7](http://github.com/qTip2/qTip2/commit/544aee72cd903b32b48394d7d102f6653b5b89dd) - Fix redraw() issues when body has complex flows
+- [17ba888](http://github.com/qTip2/qTip2/commit/17ba888c15c66f90b08d1a4afb01d743d5abee7e) - Fix redraw() issues when body has complex flows
+- [a4725ed](http://github.com/qTip2/qTip2/commit/a4725edfd99d78eb9754501c086db1ccd4cd53df) - Tidy up tip plugin and fix the jQuery UI support
+- [040878e](http://github.com/qTip2/qTip2/commit/040878e5f3dfbc86c2eebc4ddeb2a3301c786f43) - Use :focus instead of document.activeElement
+- [7f9f7af](http://github.com/qTip2/qTip2/commit/7f9f7af12e0c479be6583b6a384a8d8e41e7b35c) - Fix null reference error inside setWidget. Thanks N3RD
+- [30fdc8a](http://github.com/qTip2/qTip2/commit/30fdc8a4ec820a6a92ddf347a19b5cd3690fcee2) - Update src/intro.js
+- [b24ae65](http://github.com/qTip2/qTip2/commit/b24ae65ae3c0de6f631111f2cf216a99d2dd99ee) - Update src/outro.js
+- [5b469e4](http://github.com/qTip2/qTip2/commit/5b469e43dec455c99c8893a993ec208832ebd8c0) - Update src/outro.js
+- [73d82a6](http://github.com/qTip2/qTip2/commit/73d82a68b05c034242df4c8420e92da95f711d52) - Update src/core.js
+- [1bdc6f3](http://github.com/qTip2/qTip2/commit/1bdc6f39052d19ba829f195c5d65ff5ede770b6e) - Merge pull request [#400](http://github.com/qTip2/qTip2/issues/400) from timtucker/patch-4
+- [5f10282](http://github.com/qTip2/qTip2/commit/5f10282c29c00a3de7beae9dab7281b9ee2eb79b) - Merge pull request [#399](http://github.com/qTip2/qTip2/issues/399) from timtucker/patch-3
+- [9f72cbc](http://github.com/qTip2/qTip2/commit/9f72cbc61b380babdb5f6ed78c16094faf1f50d7) - dist/ rebuild
+- [e810268](http://github.com/qTip2/qTip2/commit/e810268db2229057a42cbc360c5f4ba9af15c8eb) - Add transparent border-color to default .qtip class
+- [092cebe](http://github.com/qTip2/qTip2/commit/092cebe475dfd0918b49a3a82c0fb8902ed87665) - Move border properties into ui-tooltip-default instead
+- [adbae21](http://github.com/qTip2/qTip2/commit/adbae211ba701be444a7d2e79a37d8d8d3d91e2c) - Ensure we parse colorElem before elems.content so jQuery Themeroller styles work properly with tips plugin
+- [d675719](http://github.com/qTip2/qTip2/commit/d6757193e20ac3dcacce8ebc01046f6e552e4eaf) - Fix Viewport error that was setting newMy to undefined
+- [8856445](http://github.com/qTip2/qTip2/commit/885644565a3afb702020c85e62a27d23cec8623d) - Fix IE tip not showing bug and cleanup tip/core.js source.
+- [9261898](http://github.com/qTip2/qTip2/commit/9261898ce650018e7ed383e37c112b9e3b1efcd1) - Ensure we only do VML fix in IE
+- [9c5d215](http://github.com/qTip2/qTip2/commit/9c5d21517dcc7c579a0dce5f446fb03c02712cf3) - Use triggerHandler instead of trigger for API events
+- [5919608](http://github.com/qTip2/qTip2/commit/59196082917a90cda32bacf98b70022486b0cc25) - Fix show.solo hide() callbacks which regressed in previous commit
+- [13d5a6a](http://github.com/qTip2/qTip2/commit/13d5a6ab421e0868b92c884c04c7cac18fd585e5) - Small fix to previous commit
+- [4f2e25b](http://github.com/qTip2/qTip2/commit/4f2e25b0bc658b9693d052bc48158e695cb57606) - Fix originalEvent set in triggerEvent and use tooltipsolo event when hiding via tooltiphide so it's easily detected
+- [29ed30d](http://github.com/qTip2/qTip2/commit/29ed30d94a63b4306dd95074e0f2105145a30aa4) - Add 1 to width if even to prevent text wrapping
+- [5f0fb54](http://github.com/qTip2/qTip2/commit/5f0fb545a3ffe00e96ab9d5af420fd4170b5915c) - Fix error in previous commit
+- [bfcc9ef](http://github.com/qTip2/qTip2/commit/bfcc9efe6c5cb26cd9bd3fbfc691bbd9382de77c) - Revert back to trigger instead of triggerHandler to fix <1.7 support
+- [b2605d1](http://github.com/qTip2/qTip2/commit/b2605d1e316debde290264ade86496959ccbe6b8) - Re-add the comments for the Bootstrap style See https://github.com/Craga89/qTip2/pull/341#issuecomment-8398827
+- [11f449e](http://github.com/qTip2/qTip2/commit/11f449e5539080ef98f3b8c622a3f2f1b97ee411) - Fix Bootstrap style Match Bootstrap version 2.1.0 See http://twitter.github.com/bootstrap/javascript.html#popovers
+- [f667a14](http://github.com/qTip2/qTip2/commit/f667a14653c5bf8ef256b2a3b2af93017b0e0ec5) - Fix Bootstrap style Update dist/
+- [b32623d](http://github.com/qTip2/qTip2/commit/b32623d3d435d76acc36629ff4126d0cea5fc566) - Merge pull request [#407](http://github.com/qTip2/qTip2/issues/407) from tkrotoff/master
+- [bb844ed](http://github.com/qTip2/qTip2/commit/bb844ed65cdd126a9dc80252abea9d34d387a1c7) - Update docs/guide-content.md
+- [68acb48](http://github.com/qTip2/qTip2/commit/68acb480e4692464977ae31d560c3da3c9962208) - Add villeys fix for jQuery 1.8 support by passing false to outerWidth/outerHeight calls.
+- [141f50b](http://github.com/qTip2/qTip2/commit/141f50b47d36a95c533b80d834fec2031314150e) - Add touchstart to unfocus binding for better touchscreen support on iOS and Android etc.
+- [c35afc5](http://github.com/qTip2/qTip2/commit/c35afc5e60f82c1abf0c016537e49e61c891c7c5) - Fix problem when setting show/hide targets on non-rendered tooltips, causing tooltip to only show on second show event firing. Thanks @kabel
+- [8852fb7](http://github.com/qTip2/qTip2/commit/8852fb7638fab45a866387fc996ea8f861c3ba19) - Fix spelling mistake in namespace binding
+- [d7dd6e3](http://github.com/qTip2/qTip2/commit/d7dd6e3385598bc400e7d1dbac4b65ad8fac644e) - Update docs/toc.md
+- [c21970d](http://github.com/qTip2/qTip2/commit/c21970d2c96066978c7497be812f789e245f2804) - Update docs/toc.md
+- [1fa7983](http://github.com/qTip2/qTip2/commit/1fa7983d060b0c77a4cfc8934e56bbb74f302947) - Update docs/toc.md
+- [30fde88](http://github.com/qTip2/qTip2/commit/30fde88cb0781d56a8ae0998fce43b498d0cf8d1) - Update docs/gettingstarted.md
+- [c1ac7a3](http://github.com/qTip2/qTip2/commit/c1ac7a3f283fcb069f3ee3c66828aefd8ba70f8f) - Fix window-scroll positiong bug when using mouse tracking
+- [5b4b786](http://github.com/qTip2/qTip2/commit/5b4b7865986d2591ea2847b2668b843a41eb4cf8) - Rename BGIFrame plugin to generic IE6 plugin, and move redraw() into it, as everything ie7+ supports max/min width.
+- [b210209](http://github.com/qTip2/qTip2/commit/b210209977e845155014a6adfd912308814a4dc0) - Remove jQuery UI classes. Why did I use them again...
+- [25c30b0](http://github.com/qTip2/qTip2/commit/25c30b0d6065ad59652165143a056bf4965d3a55) - Remove ui-tooltip references from the docs
+- [6ad2028](http://github.com/qTip2/qTip2/commit/6ad202886e0d2453af13192e6f6cf0f5fe895bf6) - Add IE6 modal fix as per tmorehouse's advice
+- [30ed702](http://github.com/qTip2/qTip2/commit/30ed702b3064b369774c8c06fb5e2e97137482cf) - Fix issue with previous IE6 commit
+- [3c0e14b](http://github.com/qTip2/qTip2/commit/3c0e14bb965fc5d659c90b70b6dd14e22f67e2d7) - Latest master merge
+- [75f1250](http://github.com/qTip2/qTip2/commit/75f12509c8b9c898d532239195bec35f32dd4762) - Fix jQuery UI support
+- [263aa53](http://github.com/qTip2/qTip2/commit/263aa533db9caf2b14ac404f722aec9de5f116cc) - Add support for title.button without title.text
+- [988d4ba](http://github.com/qTip2/qTip2/commit/988d4ba9c20eabd5468d208a19ad7538ae09c855) - Merge master
+- [c7a1bf0](http://github.com/qTip2/qTip2/commit/c7a1bf0d03d1f7b441ab0142bd5b41a4c3a760aa) - Update documentation
+- [e984e90](http://github.com/qTip2/qTip2/commit/e984e90a14cad7354246b9b9746cf08db0654a09) - Add deferred support via content.deferred
+- [7e6cc23](http://github.com/qTip2/qTip2/commit/7e6cc231462278d071bcdf602e4a425887f15364) - Fix IE6 modal fix
+- [4e6c8bc](http://github.com/qTip2/qTip2/commit/4e6c8bce167715af7644a013f7904e6da750c990) - Add deferred support via content.deferred
+- [6d5e1ca](http://github.com/qTip2/qTip2/commit/6d5e1ca72e4913046f5def13675cb90ae2be4d38) - Add data-hasqtip attribute to elements with a qTip as a helpful indicator.
+- [92e9719](http://github.com/qTip2/qTip2/commit/92e971959905769abe85497a6a6a183353ac3d04) - Add new replace task using grunt-text-replace to correctly insert VERSION number and DATE
+- [ca7441a](http://github.com/qTip2/qTip2/commit/ca7441a7a2959ee5330487d46cafe4c1a8c56f00) - Update build documentation
+- [e613daa](http://github.com/qTip2/qTip2/commit/e613daa6e6ec74277638343fbf0f14e6e88dd268) - Fix persistent title.button issue
+- [0d9a109](http://github.com/qTip2/qTip2/commit/0d9a109aef9602252262086fffadcec3171fe2b2) - Add better versioning support to grunt via new version task. Fix up package.json
+- [e084761](http://github.com/qTip2/qTip2/commit/e084761cd34524406daf7e4913c6f219cb3de014) - Ensure we set line-height directly, rather than using 0.1px. Fixes [#405](http://github.com/qTip2/qTip2/issues/405)
+- [e207e47](http://github.com/qTip2/qTip2/commit/e207e474cea1982b76d3c2a5cb30a88c437dd4ea) - Check for ownerSVGElement instead of xmlbase, more reliable
+- [1a9cfc6](http://github.com/qTip2/qTip2/commit/1a9cfc6c1c4a7ad69373e6a9f146e31b3a3968ca) - Fix quirksmode scroll offset issue. Fixes [#437](http://github.com/qTip2/qTip2/issues/437)
+- [4cb5ebb](http://github.com/qTip2/qTip2/commit/4cb5ebb0645fcbb34de3c7a9b7e4314e1faeeec2) - Set default Viewport method to flipinvert
+- [d3816ee](http://github.com/qTip2/qTip2/commit/d3816eed2564062e02fcfa42c55da1b0f47960df) - Bind scroll event when mouse tracking is enabled. Fixes [#414](http://github.com/qTip2/qTip2/issues/414)
+- [3ae6507](http://github.com/qTip2/qTip2/commit/3ae6507a51355f92f7d64a4290ac057ea6102cc6) - Fixed mouse positioning when scrolling. Fixes [#414](http://github.com/qTip2/qTip2/issues/414)
+- [0c86625](http://github.com/qTip2/qTip2/commit/0c866254ff8b9d3f7a83d9b09825dad60e37445b) - Fix modal hiding when using modal-in-modals
+- [76fea8a](http://github.com/qTip2/qTip2/commit/76fea8a32ed72afe0a9f7552d805e65a50952d85) - Remove console trace in modal .Fixes [#441](http://github.com/qTip2/qTip2/issues/441)
+- [38befcb](http://github.com/qTip2/qTip2/commit/38befcbbf9dee0c20b8539a1655a2e02dfb29f37) - fixed issue with modal stealing input even after it is destroyed
+- [c0d1447](http://github.com/qTip2/qTip2/commit/c0d144719d24370e5d033d0df71db64fbf5f39e7) - Merge pull request [#444](http://github.com/qTip2/qTip2/issues/444) from maciejk/fix_focusin_undelegate
+- [365741f](http://github.com/qTip2/qTip2/commit/365741f309105b2cf13bff81a005febd70c4f0bd) - Update dist/ files. Closes [#444](http://github.com/qTip2/qTip2/issues/444)
+- [e150552](http://github.com/qTip2/qTip2/commit/e1505529737043f3e35f645b745fa17bee1277e0) - Fix mouse tracking container offset bug - Fixes [#448](http://github.com/qTip2/qTip2/issues/448)
+- [ff65e4c](http://github.com/qTip2/qTip2/commit/ff65e4c40eae36cec0271c402bf8f54eae15c1e1) - Remove errant console.log. Fixes [#449](http://github.com/qTip2/qTip2/issues/449). Thanks vitorbaptista
+- [b076696](http://github.com/qTip2/qTip2/commit/b07669652686f64c68fcce81f585f1ff1f30deb2) - Move documentation into the wiki
+- [2180204](http://github.com/qTip2/qTip2/commit/21802042a67a544faf0cd070891f512ae2a8d853) - Update README.md
+- [7bcf9af](http://github.com/qTip2/qTip2/commit/7bcf9afbcda37b9319ffe8045cf75c2faaf1d982) - Official v2.0
