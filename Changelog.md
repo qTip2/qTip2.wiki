@@ -282,6 +282,7 @@ Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/)
 ## 2.0.1
 
 <a name="2.0.1-changelog"></a>
+
 - [7e0c3a8](http://github.com/qTip2/qTip2/commit/7e0c3a8d7c0c5c7296c5e12c858c9a482929bd35) - Reference availability on CDNJS
 - [b5360ad](http://github.com/qTip2/qTip2/commit/b5360ad7623b36c29d1814c7d1867eab6cd40fe1) - Merge pull request [#450](http://github.com/qTip2/qTip2/issues/450) from mariusbutuc/master
 - [9186d48](http://github.com/qTip2/qTip2/commit/9186d488a98d636ee72cf7f3f6ceac5818609623) - Much better versioning and hooks removal.
@@ -291,6 +292,7 @@ Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/)
 ## 2.0.0
 
 <a name="2.0.0-changelog"></a>
+
 - [ff44bf5](http://github.com/qTip2/qTip2/commit/ff44bf500b1bfc1f2cded72a1c8c38956df91dd8) - First commit from Launchpad transfer
 - [36f42cd](http://github.com/qTip2/qTip2/commit/36f42cdb6b2e5e31147ac51cdd04729750cb0a12) - Fixed README format
 - [328906d](http://github.com/qTip2/qTip2/commit/328906dcdf730805ad7d690b341c64d1bd6d23b6) - Amended README with thank you message
