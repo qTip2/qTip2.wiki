@@ -125,7 +125,7 @@ qTip2 now supports both jQuery 1.9.x and 2.x releases natively, with removal of 
 
 <a name="2.1.0-dependancies"></a>
 ### [imagesLoaded](https://github.com/desandro/imagesloaded) dependency
-2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 3.0](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of it's [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
+2.1 has removed the use of the custom image load detection script and replaced it with the standard [imagesLoaded 3.0](https://github.com/desandro/imagesloaded) plugin by [Desandro](https://github.com/desandro), making use of its [Deferred Object](http://api.jquery.com/category/deferred-object/) implementation to good effect.
 
 If you're using the imagesLoaded plugin on your page already, either within your own code or as a dependency for another plugin, qTip2 will tabke advantage of it. If you're not, make sure to include it,
 with instructions available here: https://github.com/Craga89/qTip2/wiki/Getting-Started
@@ -134,7 +134,7 @@ with instructions available here: https://github.com/Craga89/qTip2/wiki/Getting-
 
 <a name="2.1.0-ajax"></a>
 ### AJAX plugin removal
-The [AJAX plugin](./AJAX) has now been removed and it's functionality deprecated. AJAX requests can (and should) now be made via a regular [$.ajax()](http://api.jquery.com/jQuery.ajax/) call within a function call. 
+The [AJAX plugin](./AJAX) has now been removed and its functionality deprecated. AJAX requests can (and should) now be made via a regular [$.ajax()](http://api.jquery.com/jQuery.ajax/) call within a function call. 
 
 Please consult the [Content Guide](./Content-Guide#xmlhttprequest-ajax) for further information and demonstrations.
 
@@ -1149,7 +1149,7 @@ Added qTip2 to the [bower repository](http://sindresorhus.com/bower-components/)
 - [9de9508](http://github.com/qTip2/qTip2/commit/9de95086109b96d31787b87eba92aabb8379d3c3) - Fix issue with tips dimensions switching unnecessarily.
 - [0fa806e](http://github.com/qTip2/qTip2/commit/0fa806eb76e91dbf2609cd85e12d0a71d668a58f) - Fix flipinvert in IE8/7 due to minus index in substr() call
 - [a9465a7](http://github.com/qTip2/qTip2/commit/a9465a71c0d571bf264d8aea17fa3568f5a0574c) - Optimize viewport positioning code and generalize into single method for space saving. Allow flip(invert) to change tooltip class based on new position. Munge more strings for better compression.
-- [262d1c1](http://github.com/qTip2/qTip2/commit/262d1c1a811170d0b061c34cabe7e28d343b5f8b) - Fixed viewport adjustment. Moved Viewport into it's own plugin. Optimized Imagemap plugin. Few more optimizations.
+- [262d1c1](http://github.com/qTip2/qTip2/commit/262d1c1a811170d0b061c34cabe7e28d343b5f8b) - Fixed viewport adjustment. Moved Viewport into its own plugin. Optimized Imagemap plugin. Few more optimizations.
 - [9254082](http://github.com/qTip2/qTip2/commit/92540827a1d1cfbe148b6c049be82924e28e8afa) - Fix hide.leave
 - [aad5feda](http://github.com/qTip2/qTip2/commit/aad5fedafa1a40f340e18c1f16a64d60add23737) - Add missing viewport.md docs
 - [1fa51d9](http://github.com/qTip2/qTip2/commit/1fa51d9ae4ecd84d59f60f7a3aa244d57ffa42a4) - Update master
