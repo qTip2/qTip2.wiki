@@ -12,7 +12,7 @@ Deferred, function(){}, jQuery([ ]), "String", true *(Default: true)*
 Content which will appear inside the tooltip initially. If set to *true* the title attribute of the target will be used, if available.
 
 You can also specify an `function` that returns the content, which will be run on **each consecutive show event**. This function can return
-both static textual content (text or HTML), or a Deferred object (see below) The function is executed with it's scope as the target element, 
+both static textual content (text or HTML), or a Deferred object (see below) The function is executed with its scope as the target element, 
 along with both an `event` and `api` argument(s) respectively.
 
 ### Deferred content
@@ -123,7 +123,7 @@ Deferred, function(){}, jQuery([ ]), "String", true *(Default: true)*
 Content which will appear inside the tooltip initially. If set to *true* the title attribute of the target will be used, if available.
 
 You can also specify an `function` that returns the content, which will be run on **each consecutive show event**. This function can return
-both static textual content (text or HTML), or a Deferred object (see below) The function is executed with it's scope as the target element, 
+both static textual content (text or HTML), or a Deferred object (see below) The function is executed with its scope as the target element, 
 along with both an `event` and `api` argument(s) respectively.
 
 ### Deferred content
