@@ -106,7 +106,7 @@ $('.selector').qtip({
 Used in conjunction with [style.tip.corner](#corner), this option overrides what corner type is rendered. Specifying a [corner string](../position#basic) here will
 cause the tip to render as this corner type, regardless of its position in relation to the tooltip.
 
-You can also specify a single corner property e.g. &quot;left&quot; or &quot;center&quot;, which will cause the tip to inherit it's other properties from the corner string. This is
+You can also specify a single corner property e.g. &quot;left&quot; or &quot;center&quot;, which will cause the tip to inherit its other properties from the corner string. This is
 primarily useful when using mimic with the [position.viewport](../position#viewport) functionality.
 
 ### Examples
