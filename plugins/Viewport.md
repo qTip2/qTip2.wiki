@@ -5,7 +5,7 @@ The Viewport plugin allows your qTip's to adjust their positioning to keep withi
 <a name="classes"></a>
 ## Position-dependant classes
 When the [position.adjust.method](#adjustmethod) is set to either "flip" or "flipinvert" *on one or both directions* an appropriate class is applied
-to the qTip which denotes it's current [Corner](../position#basics) position. The following list details the [corner values](../position#basics)
+to the qTip which denotes its current [Corner](../position#basics) position. The following list details the [corner values](../position#basics)
 along with their associated class:
 
 * top left - *qtip-pos-tl*
