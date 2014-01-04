@@ -13,7 +13,7 @@ var tooltips = $('.selector').qtip({
 	/* configuration options here */
 });
 
-// Grab the first element in the tooltips array and access it's qTip API
+// Grab the first element in the tooltips array and access its qTip API
 var api = tooltips.qtip('api');
 ```
 
@@ -140,7 +140,7 @@ Sets the value of the specified option (represented in [dot notation](#dotnotati
 		<p>
 			<b>options</b><br />
 			Type: <a href="http://api.jquery.com/Types/#PlainObject">PlainObject</a><br />
-			A map of key/value pairs, with the key representing an option in (<a href="#dotnotation">dot notation</a>), and it's value being the value to set the option to.
+			A map of key/value pairs, with the key representing an option in (<a href="#dotnotation">dot notation</a>), and its value being the value to set the option to.
 		</p>
 	</div>
 </div>
