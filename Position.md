@@ -177,7 +177,7 @@ $('.selector').qtip({
 jQuery([ ]), false *(Default:  document.body)*
 
 ### Overview
-Determines the HTML element which the tooltip is appended to e.g. it's containing element.
+Determines the HTML element which the tooltip is appended to e.g. its containing element.
 
 ### Examples
 Let's append our tooltip to a custom 'tooltips' container:
@@ -203,7 +203,7 @@ $('.selector').qtip({
 ## position.viewport
 
 ### Overview
-Allows the tooltip to adjust it's position to keep within a set viewport element. See the [plugin documentation](./viewport) for more information.
+Allows the tooltip to adjust its position to keep within a set viewport element. See the [plugin documentation](./viewport) for more information.
 
 
 ***
