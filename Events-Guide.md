@@ -46,7 +46,7 @@ $('#qtip-multibind').bind('tooltipshow', function() {
 
 <a name="events.stop" data-type="group"></a>
 ## Stopping events
-Stopping the event before it's outcome occurs… possible? Sure! Just like regular events assigned using `.bind()` or `.delegate()`, using the [event.preventDefault()](./events#preventDefault) method will cause the event to be stopped e.g. not proceed or 'bubble'. This is similar to the old 1.x before callbacks. Example:
+Stopping the event before its outcome occurs… possible? Sure! Just like regular events assigned using `.bind()` or `.delegate()`, using the [event.preventDefault()](./events#preventDefault) method will cause the event to be stopped e.g. not proceed or 'bubble'. This is similar to the old 1.x before callbacks. Example:
 
 ```js
 $('.selector').qtip({
@@ -119,7 +119,7 @@ $(document).on('mouseover', '.selector', function(event) {
 });
 ```
 
-Ok so let's break down the code in it's constituent parts...
+Ok so let's break down the code in its constituent parts...
 
 ### Event handler
 ```js
