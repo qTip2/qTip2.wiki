@@ -15,9 +15,9 @@ $('.selector').qtip({
 			// Grab the content
 			var content = api.elements.content;
  
-			// Now it's is rendered, we can...
+			// Now it's rendered, we can...
 			content.otherPlugin(); // ...Call our other plugins to act on its contents
-			$('a', content).otherPlugin(); // ...or a subset of it's contents!
+			$('a', content).otherPlugin(); // ...or a subset of its contents!
 		}
 	}
 });
