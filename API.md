@@ -379,7 +379,7 @@ Completely removes the tooltip from the page, including all related event handle
 ### Examples
 ```js
 api.destroy(); // Destroy the tooltip, animating out nicely first
-api.destroy(); // Destroy immediately without hide effect
+api.destroy(true); // Destroy immediately without hide effect
 ```
 
 
