@@ -102,7 +102,7 @@ $document->addStyleSheet('/path/to/jquery.qtip.min.css'); // Change the path
 For more information see [this Joomla Wiki article](http://docs.joomla.org/Adding_JavaScript_and_CSS_to_the_page)
 
 <a name="gettingstarted.bower" data-type="group"></a>
-## [Bower](https://github.com/bower/bower)
+## Bower
 To install qTip2 using Twitter's Bower package mananagement, simply type...
 ```
 bower install qtip2 // lowercase!
@@ -110,7 +110,7 @@ bower install qtip2 // lowercase!
 ...into the terminal, where it will be installed into the `bower_components/` directory.
 
 <a name="gettingstarted.nuget" data-type="group"></a>
-## [Nuget](https://www.nuget.org/packages/qTip2/)
+## Nuget
 To install qTip2 using Nuget, the package manager for the Microsoft development platform, simply type...
 ```
 Install-Package qTip2
