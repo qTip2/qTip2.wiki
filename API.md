@@ -1,6 +1,7 @@
 # API <font>A full reference of the libraries inner workings</font>
 
-The API features extensive methods and attributes for use with non-basic implementations, and relates well with the [Events](#events) documentation.
+The API features extensive methods and attributes for interacting with the inner workings of qTip2! Especially useful
+when in use with other 3rd party plugins.
 
 
 <a name="access"></a>
