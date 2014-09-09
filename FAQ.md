@@ -7,7 +7,7 @@ donating. You know you want to deep down! For more information on donations chec
 
 ## Are you SURE it's free?
 Absolutely! qTip2 is free and will always be free, unless of course I become homeless and have to live out of a box... then we'll see. But until then, don't worry your pretty little head.
-qTip<sup>2</sup> is dual licensed under the MIT and GPLv2 licenses, so you can do whatever you want with it... as long as you include
+qTip<sup>2</sup> is dual licensed under the MIT license, so you can do whatever you want with it... as long as you include
 a copy of the license! Check out the [jQuery licensing page][license] for more details.
 
 ## Who else works on qTip2?
