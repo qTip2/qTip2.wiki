@@ -1,4 +1,4 @@
-# Global properties <font>settings which influence all tooltips on the page</font>
+# Global options <font>settings which influence all tooltips on the page</font>
 
 This section covers qTips **global options**, which effect every qTip created on the page, both past and future.
 
