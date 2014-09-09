@@ -2,12 +2,12 @@
 
 This section covers qTips **global options**, which effect every qTip created on the page, both past and future.
 
-***
+
 <a name="version"></a>
 ## $.fn.qtip.version
 Stores the version of qTip<sup>2</sup> library included on the page in the format "2.x.x".
 
-***
+
 <a name="defaults"></a>
 ## $.fn.qtip.defaults
 Holds all the default qTip<sup>2</sup> values inherited by your .qtip() calls.
@@ -99,7 +99,6 @@ $.fn.qtip.defaults = {
 * Take a look at the [Override defaults](http://craigsworks.com/projects/qtip2/tutorials/advanced#override) tutorial for details on how to edit this object properly.
 
 
-***
 <a name="nextid"></a>
 ## $.fn.qtip.nextid
 
@@ -132,7 +131,6 @@ $('.selector').qtip({
 
 
 
-***
 <a name="inactiveEvents"></a>
 ## $.fn.qtip.inactiveEvents
 
@@ -168,7 +166,6 @@ $('.selector').qtip({
 * This effects all qTips on the page, included those already created (but only if you happen to update a setting which cause the event handlers to be rebound).
 
 
-***
 <a name="zindex"></a>
 ## $.fn.qtip.zindex
 
