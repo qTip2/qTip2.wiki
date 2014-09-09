@@ -1,4 +1,4 @@
-# API Methods <font>A full reference of qTip2's API methods</font>
+# API Methods <font>A full reference of API methods</font>
 
 The API features extensive methods for use with non-basic implementations, and relates well with the [Events](#events) documentation.
 

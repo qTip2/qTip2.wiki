@@ -1,4 +1,4 @@
-# API <font>A full reference of qTip2's inner workings</font>
+# API <font>A full reference of the libraries inner workings</font>
 
 The API features extensive methods and attributes for use with non-basic implementations, and relates well with the [Events](#events) documentation.
 

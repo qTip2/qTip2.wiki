@@ -1,4 +1,4 @@
-# API Properties <font>A full reference of qTip2's API properties</font>
+# API Properties <font>A full reference of API properties</font>
 
 The API features a helpful amount of properties for use with the [API Methods](./API-Methods).
 
