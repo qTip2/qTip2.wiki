@@ -3,7 +3,7 @@
 The API features extensive methods for use with non-basic implementations, and relates well with the [Events](#events) documentation.
 
 
-<a name="api.get" data-type="group"></a>
+<a name="get" data-type="group"></a>
 ## .get()
 
 Gets the current value of the specified option (represented in [dot notation](#dotnotation)).
@@ -21,7 +21,7 @@ Gets the current value of the specified option (represented in [dot notation](#d
 	</div>
 </div>
 
-<a name="api.dotnotation" data-type="group"></a>
+<a name="dotnotation" data-type="group"></a>
 ### Dot notation
 Dot notation is a specific format of [String](http://api.jquery.com/Types/#Sting) used to reference nested object attributes.
 
@@ -41,7 +41,7 @@ api.get('content.text'); // Returns 'My content'
 api.get('content.title'); // Returns 'Sample tooltip'
 ```
 
-<a name="api.set" data-type="group"></a>
+<a name="set" data-type="group"></a>
 ## .set()
 
 Sets the value of the specified option (represented in [dot notation](#dotnotation)) and updates all of the tooltip's relevant properties. An object may also be used to set multiple options at once.
@@ -84,7 +84,7 @@ api.set({
 ```
 
 
-<a name="api.toggle" data-type="group"></a>
+<a name="toggle" data-type="group"></a>
 ## .toggle()
 
 Toggles the current visibility state of the tooltip.
@@ -121,7 +121,7 @@ $('.selector').click(function(event) {
 })
 ```
 
-<a name="api.show" data-type="group"></a>
+<a name="show" data-type="group"></a>
 ## .show()
 
 Helper method for calling `.toggle(true)`.
@@ -139,7 +139,7 @@ Helper method for calling `.toggle(true)`.
 </div>
 
 
-<a name="api.hide" data-type="group"></a>
+<a name="hide" data-type="group"></a>
 ## .hide()
 
 Helper method for calling `.toggle(false)`.
@@ -157,7 +157,7 @@ Helper method for calling `.toggle(false)`.
 </div>
 
 
-<a name="api.disable" data-type="group"></a>
+<a name="disable" data-type="group"></a>
 ## .disable()
 
 Toggles the current interactive state of the tooltip i.e. whether it's disabled or not.
@@ -186,13 +186,13 @@ api.disable(false);
 * When disabled, the tooltip *will not respond to any DOM events*
 
 
-<a name="api.enable" data-type="group"></a>
+<a name="enable" data-type="group"></a>
 ## .enable()
 
 Helper method for calling `.disable(false)`.
 
 
-<a name="api.reposition" data-type="group"></a>
+<a name="reposition" data-type="group"></a>
 ## .reposition()
 
 Updates the tooltip's position relative to the [position.target](./Position#target) element.
@@ -226,7 +226,7 @@ $('.selector').mouseover(function(event) {
 ```
 
 
-<a name="api.focus" data-type="group"></a>
+<a name="focus" data-type="group"></a>
 ## .focus()
 
 Focuses the tooltip by moving it above all others in the z-index stack. This is the functional equivalent of focusing a window on your desktop, raising it above all others whilst *preserving the stacking order*.
@@ -257,7 +257,7 @@ $('.selector').click(function(event) {
 * This function triggers a [tooltipblur](./Events#blur) event on the currently focused tooltip (the one highest in the z-index stack).
 
 
-<a name="api.blur" data-type="group"></a>
+<a name="blur" data-type="group"></a>
 ## .blur()
 
 Blurs the tooltip i.e. removes the focus class and triggers the [tooltipblur](./Events#blur) event on the tooltip.
@@ -285,7 +285,7 @@ $('.selector').click(function(event) {
 ```
 
 
-<a name="api.destroy" data-type="group"></a>
+<a name="destroy" data-type="group"></a>
 ## .destroy()
 
 Completely removes the tooltip from the page, including all related event handlers and rendered DOM elements, freeing up used memory.
