@@ -66,7 +66,7 @@ var config = {
 	}
 };
 
-// Exampe dot notations
+// Example dot notations
 api.get('id'); // Returns 'sampletooltip'
 api.get('content.text'); // Returns 'My content'
 api.get('content.title'); // Returns 'Sample tooltip'
