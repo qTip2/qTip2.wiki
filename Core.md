@@ -70,14 +70,14 @@ $('.selector').qtip({
 ## overwrite
 
 ### Values
-true, false *(Default: false)*
+true, false *(Default: true)*
 
 ### Overview
 Determines if, when the .qtip() method is called on an element with a qTip already present, the new one overrides (i.e. destroys) the old one. By default this is true i.e.
-calling .qtip() on an element will always destory any previous bound qTips by default.
+calling .qtip() on an element will always destroy any previous bound qTips by default.
 
 ### Examples
-Create a tooltip that will not overridde (destroy) the previous qTip, but fail silently:
+Create a tooltip that will not override (destroy) the previous qTip, but fail silently:
 
 ```js
 /* First tooltip, grabs its content from the title attribute */
